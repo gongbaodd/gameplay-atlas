@@ -1,0 +1,230 @@
+{
+  "region": "CN",
+  "currency": "CNY",
+  "lastUpdated": "2026-12-09T18:14:20.816Z",
+  "atlasAssetHash": "fe93b4be8ae4079e",
+  "totalGames": 214,
+  "totalMechanics": 280,
+  "totalSystems": 28,
+  "steamMatchedGames": 200,
+  "cnAvailableGames": 198,
+  "onSaleCount": 42,
+  "freeCount": 11,
+  "nonSteamCount": 14,
+  "systems": [
+    {
+      "id": "farming",
+      "nameEn": "Farming & growth",
+      "nameZh": "种田与生长",
+      "icon": "sprout",
+      "count": 4
+    },
+    {
+      "id": "fishing",
+      "nameEn": "Fishing & catching",
+      "nameZh": "钓鱼与捕获",
+      "icon": "fish",
+      "count": 5
+    },
+    {
+      "id": "cooking",
+      "nameEn": "Cooking & food",
+      "nameZh": "烹饪与料理",
+      "icon": "flame",
+      "count": 9
+    },
+    {
+      "id": "gathering",
+      "nameEn": "Gathering & mining",
+      "nameZh": "采集与挖矿",
+      "icon": "pick",
+      "count": 10
+    },
+    {
+      "id": "automation",
+      "nameEn": "Crafting & automation",
+      "nameZh": "制造与自动化",
+      "icon": "gear",
+      "count": 3
+    },
+    {
+      "id": "building",
+      "nameEn": "Building & space",
+      "nameZh": "建造与空间",
+      "icon": "blocks",
+      "count": 7
+    },
+    {
+      "id": "inventory",
+      "nameEn": "Inventory & resources",
+      "nameZh": "背包与资源",
+      "icon": "bag",
+      "count": 15
+    },
+    {
+      "id": "puzzles",
+      "nameEn": "Puzzles & deduction",
+      "nameZh": "解谜与推理",
+      "icon": "puzzle",
+      "count": 19
+    },
+    {
+      "id": "combat",
+      "nameEn": "Combat & tactics",
+      "nameZh": "战斗与对抗",
+      "icon": "swords",
+      "count": 20
+    },
+    {
+      "id": "exploration",
+      "nameEn": "Exploration & routes",
+      "nameZh": "探索与通路",
+      "icon": "compass",
+      "count": 5
+    },
+    {
+      "id": "relationships",
+      "nameEn": "Social & relationships",
+      "nameZh": "社交与关系",
+      "icon": "people",
+      "count": 12
+    },
+    {
+      "id": "commerce",
+      "nameEn": "Business & trade",
+      "nameZh": "经营与交易",
+      "icon": "chart",
+      "count": 14
+    },
+    {
+      "id": "deckbuilding",
+      "nameEn": "Decks & synergies",
+      "nameZh": "卡组与效果构筑",
+      "icon": "bag",
+      "count": 9
+    },
+    {
+      "id": "progression",
+      "nameEn": "Progression & legacy",
+      "nameZh": "成长与跨局继承",
+      "icon": "chart",
+      "count": 19
+    },
+    {
+      "id": "survival",
+      "nameEn": "Survival & needs",
+      "nameZh": "生存与身体状态",
+      "icon": "flame",
+      "count": 10
+    },
+    {
+      "id": "stealth",
+      "nameEn": "Stealth & identity",
+      "nameZh": "潜行与身份",
+      "icon": "compass",
+      "count": 7
+    },
+    {
+      "id": "defense",
+      "nameEn": "Defense & waves",
+      "nameZh": "防守与波次",
+      "icon": "blocks",
+      "count": 11
+    },
+    {
+      "id": "cooperation",
+      "nameEn": "Cooperation & social play",
+      "nameZh": "合作与多人博弈",
+      "icon": "people",
+      "count": 13
+    },
+    {
+      "id": "ecology",
+      "nameEn": "Breeding & ecology",
+      "nameZh": "繁育与生态",
+      "icon": "sprout",
+      "count": 7
+    },
+    {
+      "id": "matching",
+      "nameEn": "Matching & merging",
+      "nameZh": "消除与合并",
+      "icon": "puzzle",
+      "count": 13
+    },
+    {
+      "id": "projectiles",
+      "nameEn": "Aiming & projectiles",
+      "nameZh": "瞄准与投射",
+      "icon": "swords",
+      "count": 11
+    },
+    {
+      "id": "movement",
+      "nameEn": "Movement & traversal",
+      "nameZh": "移动与穿越",
+      "icon": "compass",
+      "count": 14
+    },
+    {
+      "id": "command",
+      "nameEn": "Unit coordination",
+      "nameZh": "单位调度",
+      "icon": "people",
+      "count": 14
+    },
+    {
+      "id": "allocation",
+      "nameEn": "Drafting & allocation",
+      "nameZh": "轮选与争夺",
+      "icon": "blocks",
+      "count": 12
+    },
+    {
+      "id": "narrative",
+      "nameEn": "Dialogue & event choices",
+      "nameZh": "对话与事件选择",
+      "icon": "people",
+      "count": 14
+    },
+    {
+      "id": "incremental",
+      "nameEn": "Income & accumulation",
+      "nameZh": "收益与积累",
+      "icon": "chart",
+      "count": 10
+    },
+    {
+      "id": "rhythm",
+      "nameEn": "Beats & timing",
+      "nameZh": "节拍与时序",
+      "icon": "gear",
+      "count": 6
+    },
+    {
+      "id": "driving",
+      "nameEn": "Vehicle handling",
+      "nameZh": "载具操控",
+      "icon": "compass",
+      "count": 5
+    }
+  ],
+  "tags": [
+    "cooperation",
+    "creativity",
+    "dexterity",
+    "discovery",
+    "economy",
+    "information",
+    "narrative",
+    "optimization",
+    "planning",
+    "precision",
+    "progression",
+    "randomness",
+    "risk",
+    "spatial",
+    "time",
+    "timing"
+  ]
+}

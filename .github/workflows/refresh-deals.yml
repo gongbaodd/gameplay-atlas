@@ -1,0 +1,58 @@
+name: Refresh Gameplay Atlas Steam CN Deals
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      recrawl:
+        description: 'Re-crawl Gameplay Atlas mechanics before enriching Steam CN prices'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-deals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Crawl Gameplay Atlas (if requested or catalog missing)
+        if: ${{ inputs.recrawl == true || hashFiles('data/atlas-catalog.json') == '' }}
+        run: node scripts/crawl-atlas.mjs
+
+      - name: Enrich Steam CN pricing, reviews, and player stats
+        run: node scripts/enrich-steam.mjs --no-cache
+
+      - name: Validate dataset invariants
+        run: node scripts/validate-data.mjs
+
+      - name: Build production app
+        run: npm run build
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/atlas-deals.json public/data/meta.json data/atlas-catalog.json data/steam-overrides.json
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore(data): refresh Steam CN Gameplay Atlas deals"
+            git push
+          fi
