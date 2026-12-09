@@ -73,9 +73,10 @@ export function App() {
       setLoading(true);
       setError(null);
       try {
+        const baseUrl = import.meta.env.BASE_URL || './';
         const [dealsRes, metaRes] = await Promise.all([
-          fetch('/data/atlas-deals.json'),
-          fetch('/data/meta.json'),
+          fetch(`${baseUrl}data/atlas-deals.json`),
+          fetch(`${baseUrl}data/meta.json`),
         ]);
         if (!dealsRes.ok) {
           throw new Error(`Failed to load atlas-deals.json (${dealsRes.status})`);
