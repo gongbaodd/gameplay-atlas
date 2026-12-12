@@ -1,14 +1,14 @@
 {
   "region": "CN",
   "currency": "CNY",
-  "lastUpdated": "2026-12-11T08:53:28.116Z",
+  "lastUpdated": "2026-12-12T05:02:25.260Z",
   "atlasAssetHash": "fe93b4be8ae4079e",
   "totalGames": 214,
   "totalMechanics": 280,
   "totalSystems": 28,
   "steamMatchedGames": 200,
   "cnAvailableGames": 198,
-  "onSaleCount": 44,
+  "onSaleCount": 41,
   "freeCount": 11,
   "nonSteamCount": 14,
   "systems": [
