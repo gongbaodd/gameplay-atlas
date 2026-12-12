@@ -121,13 +121,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 3983,
+      "avgPlayers30d": 4059,
       "peakPlayers30d": 12616,
-      "currentPlayers": 4594,
+      "currentPlayers": 3300,
       "ccuYesterdayPeak": 9961,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "dying-light-2-stay-human",
@@ -257,13 +257,13 @@
       "summaryLabel": "Mostly Positive"
     },
     "players": {
-      "avgPlayers30d": 3293,
-      "peakPlayers30d": 13040,
-      "currentPlayers": 7969,
+      "avgPlayers30d": 3497,
+      "peakPlayers30d": 19435,
+      "currentPlayers": 9996,
       "ccuYesterdayPeak": 12749,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "hitman-world-of-assassination",
@@ -459,13 +459,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2819,
-      "peakPlayers30d": 5099,
-      "currentPlayers": 2707,
+      "avgPlayers30d": 2850,
+      "peakPlayers30d": 5111,
+      "currentPlayers": 3983,
       "ccuYesterdayPeak": 4050,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "astroneer",
@@ -525,13 +525,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1133,
-      "peakPlayers30d": 6973,
-      "currentPlayers": 5659,
+      "avgPlayers30d": 1331,
+      "peakPlayers30d": 13087,
+      "currentPlayers": 11425,
       "ccuYesterdayPeak": 7013,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "crypt-of-the-necrodancer",
@@ -615,79 +615,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 97,
+      "avgPlayers30d": 99,
       "peakPlayers30d": 240,
-      "currentPlayers": 141,
+      "currentPlayers": 147,
       "ccuYesterdayPeak": 170,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
-  },
-  {
-    "slug": "trine-2",
-    "name": "Trine 2",
-    "nameZh": "三位一体2",
-    "steamAppId": 35720,
-    "steamUrl": "https://store.steampowered.com/app/35720/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35720/header.jpg",
-    "systems": [
-      "cooperation"
-    ],
-    "tags": [
-      "cooperation",
-      "planning",
-      "creativity"
-    ],
-    "mechanicCount": 1,
-    "mechanics": [
-      {
-        "id": "cooperation-complementary-abilities",
-        "nameEn": "Combine different character abilities",
-        "nameZh": "角色能力互补",
-        "system": "cooperation",
-        "tags": [
-          "cooperation",
-          "planning",
-          "creativity"
-        ],
-        "summaryEn": "Different strengths make the order of teamwork more important than individual power.",
-        "summaryZh": "每个人擅长不同事情，搭配顺序比谁单独最强更重要。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/cooperation-complementary-abilities/",
-        "implementationEn": "The wizard conjures boxes and planks, the knight tackles obstacles, and the thief uses rope and arrows; players can switch alone or share roles in co-op.",
-        "implementationZh": "法师召唤箱子与木板，骑士处理正面障碍，盗贼使用绳索和弓箭；玩家可单人切换或多人分别操作。",
-        "observationEn": "Notice the character on the left and the giant frog forming a horizontal obstacle; this level reference does not show all three abilities at once.",
-        "observationZh": "观察左侧角色与右侧巨蛙形成的横向障碍；这是关卡环境参考，并未同时展示三种角色能力。",
-        "source": "https://store.steampowered.com/app/35720/",
-        "sourceLabel": "Official Steam store",
-        "image": "https://images.loopyhop.com/gameplayatlas/c5ae093f3f5bef07f97229c4.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 6800,
-      "final": 680,
-      "discountPercent": 90,
-      "initialFormatted": "¥ 68.00",
-      "finalFormatted": "¥ 6.80",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 14571,
-      "negative": 740,
-      "total": 15311,
-      "positivePercent": 95,
-      "summaryLabel": "Overwhelmingly Positive"
-    },
-    "players": {
-      "avgPlayers30d": 36,
-      "peakPlayers30d": 151,
-      "currentPlayers": 52,
-      "ccuYesterdayPeak": 49,
-      "ownersEstimate": "2,000,000 .. 5,000,000"
-    },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "brewmaster-beer-brewing-simulator",
@@ -747,13 +681,13 @@
       "summaryLabel": "Mostly Positive"
     },
     "players": {
-      "avgPlayers30d": 7,
-      "peakPlayers30d": 26,
+      "avgPlayers30d": 8,
+      "peakPlayers30d": 27,
       "currentPlayers": 20,
       "ccuYesterdayPeak": 4,
       "ownersEstimate": "50,000 .. 100,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "battle-chef-brigade-deluxe",
@@ -815,11 +749,11 @@
     "players": {
       "avgPlayers30d": 5,
       "peakPlayers30d": 15,
-      "currentPlayers": 15,
+      "currentPlayers": 13,
       "ccuYesterdayPeak": 9,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "my-time-at-portia",
@@ -949,13 +883,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 257,
-      "peakPlayers30d": 515,
-      "currentPlayers": 340,
+      "avgPlayers30d": 261,
+      "peakPlayers30d": 535,
+      "currentPlayers": 271,
       "ccuYesterdayPeak": 421,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "gemcraft-chasing-shadows",
@@ -1042,11 +976,11 @@
     "players": {
       "avgPlayers30d": 88,
       "peakPlayers30d": 149,
-      "currentPlayers": 88,
+      "currentPlayers": 135,
       "ccuYesterdayPeak": 91,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "the-walking-dead-season-two",
@@ -1155,11 +1089,11 @@
     "players": {
       "avgPlayers30d": 49,
       "peakPlayers30d": 116,
-      "currentPlayers": 53,
+      "currentPlayers": 98,
       "ccuYesterdayPeak": 96,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "slay-the-spire",
@@ -1490,13 +1424,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 5515,
-      "peakPlayers30d": 9676,
-      "currentPlayers": 7354,
+      "avgPlayers30d": 5553,
+      "peakPlayers30d": 10432,
+      "currentPlayers": 4567,
       "ccuYesterdayPeak": 9530,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "the-long-dark",
@@ -1713,13 +1647,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2945,
+      "avgPlayers30d": 2962,
       "peakPlayers30d": 5172,
-      "currentPlayers": 2806,
+      "currentPlayers": 4173,
       "ccuYesterdayPeak": 4078,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "planet-zoo",
@@ -1871,13 +1805,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1520,
+      "avgPlayers30d": 1522,
       "peakPlayers30d": 3177,
-      "currentPlayers": 1218,
+      "currentPlayers": 1922,
       "ccuYesterdayPeak": 1731,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "phoenix-wright-ace-attorney-trilogy",
@@ -1937,13 +1871,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 750,
-      "peakPlayers30d": 2431,
-      "currentPlayers": 1857,
+      "avgPlayers30d": 783,
+      "peakPlayers30d": 3210,
+      "currentPlayers": 1489,
       "ccuYesterdayPeak": 2340,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "desperados-iii",
@@ -2095,13 +2029,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 97,
-      "peakPlayers30d": 191,
-      "currentPlayers": 91,
+      "avgPlayers30d": 99,
+      "peakPlayers30d": 218,
+      "currentPlayers": 148,
       "ccuYesterdayPeak": 118,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "viewfinder",
@@ -2161,13 +2095,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 37,
-      "peakPlayers30d": 113,
-      "currentPlayers": 89,
+      "avgPlayers30d": 39,
+      "peakPlayers30d": 153,
+      "currentPlayers": 135,
       "ccuYesterdayPeak": 40,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "invisible-inc",
@@ -2275,11 +2209,11 @@
     "players": {
       "avgPlayers30d": 19,
       "peakPlayers30d": 46,
-      "currentPlayers": 30,
+      "currentPlayers": 33,
       "ccuYesterdayPeak": 14,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "monster-hunter-world",
@@ -2363,13 +2297,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 9439,
-      "peakPlayers30d": 20491,
-      "currentPlayers": 12541,
+      "avgPlayers30d": 9563,
+      "peakPlayers30d": 22556,
+      "currentPlayers": 7920,
       "ccuYesterdayPeak": 19630,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "northgard",
@@ -2450,13 +2384,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 989,
+      "avgPlayers30d": 996,
       "peakPlayers30d": 1801,
-      "currentPlayers": 855,
+      "currentPlayers": 1588,
       "ccuYesterdayPeak": 1454,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "gloomhaven",
@@ -2518,11 +2452,11 @@
     "players": {
       "avgPlayers30d": 262,
       "peakPlayers30d": 546,
-      "currentPlayers": 297,
+      "currentPlayers": 451,
       "ccuYesterdayPeak": 243,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "deep-rock-galactic",
@@ -2791,13 +2725,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 7546,
+      "avgPlayers30d": 7730,
       "peakPlayers30d": 25544,
-      "currentPlayers": 9864,
+      "currentPlayers": 13333,
       "ccuYesterdayPeak": 15591,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "hardspace-shipbreaker",
@@ -2857,13 +2791,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 177,
+      "avgPlayers30d": 180,
       "peakPlayers30d": 406,
-      "currentPlayers": 232,
+      "currentPlayers": 365,
       "ccuYesterdayPeak": 222,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "megaquarium",
@@ -2972,11 +2906,11 @@
     "players": {
       "avgPlayers30d": 33,
       "peakPlayers30d": 62,
-      "currentPlayers": 42,
+      "currentPlayers": 52,
       "ccuYesterdayPeak": 23,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "patrician-iv",
@@ -3081,79 +3015,13 @@
       "summaryLabel": "Mixed"
     },
     "players": {
-      "avgPlayers30d": 24,
+      "avgPlayers30d": 25,
       "peakPlayers30d": 55,
-      "currentPlayers": 9,
+      "currentPlayers": 51,
       "ccuYesterdayPeak": 23,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
-  },
-  {
-    "slug": "the-bridge",
-    "name": "The Bridge",
-    "nameZh": "桥",
-    "steamAppId": 204240,
-    "steamUrl": "https://store.steampowered.com/app/204240/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204240/header.jpg",
-    "systems": [
-      "puzzles"
-    ],
-    "tags": [
-      "spatial",
-      "dexterity",
-      "planning"
-    ],
-    "mechanicCount": 1,
-    "mechanics": [
-      {
-        "id": "puzzles-gravity",
-        "nameEn": "Changing gravity direction",
-        "nameZh": "重力方向切换",
-        "system": "puzzles",
-        "tags": [
-          "spatial",
-          "dexterity",
-          "planning"
-        ],
-        "summaryEn": "Redefine down to turn obstacles into footholds.",
-        "summaryZh": "重新定义下方，把障碍变成落脚点。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/puzzles-gravity/",
-        "implementationEn": "Players rotate the environment to manipulate gravity, turning architecture, hazards and character positions into a physics puzzle.",
-        "implementationZh": "玩家旋转场景改变重力方向，建筑、危险物与角色位置共同参与物理谜题。",
-        "observationEn": "Observe the character, spheres and sloped passages to predict what slides first after rotation; only one state is shown.",
-        "observationZh": "观察人物、圆球与倾斜通道的相对位置，推想旋转后谁会先滑落；本图只展示一个状态。",
-        "source": "https://store.steampowered.com/app/204240/",
-        "sourceLabel": "Official Steam store",
-        "image": "https://images.loopyhop.com/gameplayatlas/9b83ec083b967d6f5667981c.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 3600,
-      "final": 1080,
-      "discountPercent": 70,
-      "initialFormatted": "¥ 36.00",
-      "finalFormatted": "¥ 10.80",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 3010,
-      "negative": 416,
-      "total": 3426,
-      "positivePercent": 88,
-      "summaryLabel": "Very Positive"
-    },
-    "players": {
-      "avgPlayers30d": 1,
-      "peakPlayers30d": 4,
-      "currentPlayers": 1,
-      "ccuYesterdayPeak": 1,
-      "ownersEstimate": "200,000 .. 500,000"
-    },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "no-mans-sky",
@@ -3263,13 +3131,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 8077,
+      "avgPlayers30d": 8059,
       "peakPlayers30d": 15033,
-      "currentPlayers": 7021,
+      "currentPlayers": 10362,
       "ccuYesterdayPeak": 8110,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "melvor-idle",
@@ -3353,13 +3221,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2885,
+      "avgPlayers30d": 2881,
       "peakPlayers30d": 3687,
-      "currentPlayers": 2908,
+      "currentPlayers": 2492,
       "ccuYesterdayPeak": 3161,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "dredge",
@@ -3443,13 +3311,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 577,
+      "avgPlayers30d": 580,
       "peakPlayers30d": 1044,
-      "currentPlayers": 673,
+      "currentPlayers": 1005,
       "ccuYesterdayPeak": 822,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "phantom-brigade",
@@ -3509,13 +3377,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 72,
+      "avgPlayers30d": 73,
       "peakPlayers30d": 136,
-      "currentPlayers": 86,
+      "currentPlayers": 110,
       "ccuYesterdayPeak": 48,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "superliminal",
@@ -3575,13 +3443,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 57,
+      "avgPlayers30d": 58,
       "peakPlayers30d": 156,
-      "currentPlayers": 100,
+      "currentPlayers": 129,
       "ccuYesterdayPeak": 107,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "rust",
@@ -3641,13 +3509,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 77187,
+      "avgPlayers30d": 77597,
       "peakPlayers30d": 136865,
-      "currentPlayers": 70086,
+      "currentPlayers": 118929,
       "ccuYesterdayPeak": 124637,
       "ownersEstimate": "50,000,000 .. 100,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "hollow-knight",
@@ -3849,13 +3717,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 6217,
-      "peakPlayers30d": 16269,
-      "currentPlayers": 11905,
+      "avgPlayers30d": 6421,
+      "peakPlayers30d": 18854,
+      "currentPlayers": 11832,
       "ccuYesterdayPeak": 16136,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "dead-cells",
@@ -3962,13 +3830,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 2005,
-      "peakPlayers30d": 4076,
-      "currentPlayers": 2599,
+      "avgPlayers30d": 2020,
+      "peakPlayers30d": 4241,
+      "currentPlayers": 1656,
       "ccuYesterdayPeak": 3782,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "coffee-talk",
@@ -4029,12 +3897,12 @@
     },
     "players": {
       "avgPlayers30d": 22,
-      "peakPlayers30d": 44,
-      "currentPlayers": 24,
+      "peakPlayers30d": 45,
+      "currentPlayers": 40,
       "ccuYesterdayPeak": 8,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "touhou-luna-nights",
@@ -4094,13 +3962,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 15,
-      "peakPlayers30d": 49,
-      "currentPlayers": 50,
+      "avgPlayers30d": 16,
+      "peakPlayers30d": 63,
+      "currentPlayers": 40,
       "ccuYesterdayPeak": 6,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "project-zomboid",
@@ -4291,13 +4159,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 32256,
+      "avgPlayers30d": 32478,
       "peakPlayers30d": 54329,
-      "currentPlayers": 34451,
+      "currentPlayers": 46424,
       "ccuYesterdayPeak": 43393,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "astrea-six-sided-oracles",
@@ -4359,11 +4227,11 @@
     "players": {
       "avgPlayers30d": 16,
       "peakPlayers30d": 35,
-      "currentPlayers": 24,
+      "currentPlayers": 14,
       "ccuYesterdayPeak": 17,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "satisfactory",
@@ -4649,13 +4517,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 13834,
+      "avgPlayers30d": 13916,
       "peakPlayers30d": 25976,
-      "currentPlayers": 12192,
+      "currentPlayers": 22861,
       "ccuYesterdayPeak": 19479,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "chained-together",
@@ -4715,13 +4583,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2176,
-      "peakPlayers30d": 8845,
-      "currentPlayers": 1419,
+      "avgPlayers30d": 2223,
+      "peakPlayers30d": 9821,
+      "currentPlayers": 2102,
       "ccuYesterdayPeak": 6935,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "caves-of-qud",
@@ -4781,13 +4649,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 340,
+      "avgPlayers30d": 354,
       "peakPlayers30d": 1558,
-      "currentPlayers": 1124,
+      "currentPlayers": 1262,
       "ccuYesterdayPeak": 244,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "stardew-valley",
@@ -5567,13 +5435,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 44723,
+      "avgPlayers30d": 44868,
       "peakPlayers30d": 86350,
-      "currentPlayers": 42296,
+      "currentPlayers": 40577,
       "ccuYesterdayPeak": 62406,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "baldurs-gate-3",
@@ -5774,13 +5642,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 32446,
+      "avgPlayers30d": 32664,
       "peakPlayers30d": 58352,
-      "currentPlayers": 34161,
+      "currentPlayers": 47059,
       "ccuYesterdayPeak": 38166,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "valheim",
@@ -6140,13 +6008,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 29635,
+      "avgPlayers30d": 29521,
       "peakPlayers30d": 70328,
-      "currentPlayers": 23144,
+      "currentPlayers": 41044,
       "ccuYesterdayPeak": 34486,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "the-elder-scrolls-v-skyrim-special-edition",
@@ -6231,13 +6099,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 26352,
+      "avgPlayers30d": 26356,
       "peakPlayers30d": 46442,
-      "currentPlayers": 22386,
+      "currentPlayers": 33768,
       "ccuYesterdayPeak": 28570,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "dont-starve-together",
@@ -6367,13 +6235,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 25018,
+      "avgPlayers30d": 25159,
       "peakPlayers30d": 57631,
-      "currentPlayers": 25185,
+      "currentPlayers": 14175,
       "ccuYesterdayPeak": 45734,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "rimworld",
@@ -6658,13 +6526,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 25004,
+      "avgPlayers30d": 25096,
       "peakPlayers30d": 38819,
-      "currentPlayers": 25395,
+      "currentPlayers": 28706,
       "ccuYesterdayPeak": 30157,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "terraria",
@@ -6865,13 +6733,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 23550,
+      "avgPlayers30d": 23676,
       "peakPlayers30d": 42820,
-      "currentPlayers": 23953,
+      "currentPlayers": 25372,
       "ccuYesterdayPeak": 32727,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "elden-ring",
@@ -7001,13 +6869,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 19936,
+      "avgPlayers30d": 20072,
       "peakPlayers30d": 33325,
-      "currentPlayers": 20858,
+      "currentPlayers": 24343,
       "ccuYesterdayPeak": 26086,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "crusader-kings-iii",
@@ -7091,13 +6959,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 17967,
+      "avgPlayers30d": 18065,
       "peakPlayers30d": 35135,
-      "currentPlayers": 13654,
+      "currentPlayers": 19892,
       "ccuYesterdayPeak": 18516,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "age-of-empires-ii-definitive-edition",
@@ -7177,13 +7045,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 16599,
+      "avgPlayers30d": 16685,
       "peakPlayers30d": 25861,
-      "currentPlayers": 16317,
+      "currentPlayers": 24348,
       "ccuYesterdayPeak": 21601,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "factorio",
@@ -7492,13 +7360,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 13997,
+      "avgPlayers30d": 14011,
       "peakPlayers30d": 23742,
-      "currentPlayers": 11287,
+      "currentPlayers": 18616,
       "ccuYesterdayPeak": 16203,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "brotato",
@@ -7558,13 +7426,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 11570,
+      "avgPlayers30d": 11477,
       "peakPlayers30d": 25933,
-      "currentPlayers": 9480,
+      "currentPlayers": 7167,
       "ccuYesterdayPeak": 15088,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "bloons-td-6",
@@ -7647,172 +7515,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 9004,
+      "avgPlayers30d": 9117,
       "peakPlayers30d": 22073,
-      "currentPlayers": 10848,
+      "currentPlayers": 14213,
       "ccuYesterdayPeak": 12532,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
-  },
-  {
-    "slug": "cookie-clicker",
-    "name": "Cookie Clicker",
-    "nameZh": "饼干点点乐",
-    "steamAppId": 1454400,
-    "steamUrl": "https://store.steampowered.com/app/1454400/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454400/header.jpg",
-    "systems": [
-      "progression",
-      "incremental"
-    ],
-    "tags": [
-      "progression",
-      "economy",
-      "time",
-      "optimization",
-      "planning",
-      "timing"
-    ],
-    "mechanicCount": 5,
-    "mechanics": [
-      {
-        "id": "progression-prestige-reset",
-        "nameEn": "Reset progress for lasting acceleration",
-        "nameZh": "主动重置换永久加速",
-        "system": "progression",
-        "tags": [
-          "progression",
-          "economy",
-          "time",
-          "optimization"
-        ],
-        "summaryEn": "Trade this cycle’s progress for a faster next cycle.",
-        "summaryZh": "主动放弃这一轮积累，换下一轮更快起步。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/progression-prestige-reset/",
-        "implementationEn": "Ascension resets a production cycle for prestige and heavenly chips, which fund upgrades for later cycles. Players choose when to cash out their current accumulation.",
-        "implementationZh": "飞升会重置一轮生产进度，换取威望和天堂筹码，并可购买影响以后轮次的天堂升级。玩家主动决定何时结束当前积累。",
-        "observationEn": "System reference: the cookie and purchase column show basic growth, not an ascension preview.",
-        "observationZh": "系统参考图：左侧饼干和右侧购买栏展示基础增长；此图没有飞升收益预览。",
-        "source": "https://cookieclicker.wiki.gg/wiki/Heavenly_Chips",
-        "sourceLabel": "Community wiki",
-        "image": "https://images.loopyhop.com/gameplayatlas/99c4a3931d85082aa20b115b.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "incremental-manual-to-passive",
-        "nameEn": "Earn by hand, then buy passive output",
-        "nameZh": "先亲手赚，再买自动收益",
-        "system": "incremental",
-        "tags": [
-          "economy",
-          "progression",
-          "time"
-        ],
-        "summaryEn": "Turn the first manual earnings into a continuing income, then reconsider where to spend attention.",
-        "summaryZh": "把第一笔劳动换成持续收入，重新决定时间该花在哪里。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-manual-to-passive/",
-        "implementationEn": "Click the big cookie for cookies, then spend them on buildings such as cursors that supply continuing production.",
-        "implementationZh": "点击大饼干取得饼干，用饼干购买游标等建筑，建筑持续提供每秒产量。",
-        "observationEn": "System reference: the cookie and purchase column show the growth interface; a still image cannot establish the full timed interaction.",
-        "observationZh": "系统参考图：饼干和购买栏呈现基础增长界面；截图不能证明本条玩法随时间变化的完整过程。",
-        "source": "https://cookieclicker.wiki.gg/wiki/Cookies_per_Click",
-        "sourceLabel": "Community game wiki",
-        "image": "https://images.loopyhop.com/gameplayatlas/99c4a3931d85082aa20b115b.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "incremental-offline-window",
-        "nameEn": "Set up earnings before leaving",
-        "nameZh": "离开前安排收益，回来后结算",
-        "system": "incremental",
-        "tags": [
-          "time",
-          "planning",
-          "economy"
-        ],
-        "summaryEn": "Offline rewards depend on the setup left behind and may have a time limit.",
-        "summaryZh": "离线收益取决于离开时的安排，也可能受到时间上限约束。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-offline-window/",
-        "implementationEn": "The PC version unlocks and improves offline production through heavenly upgrades, affecting efficiency and the optimal production window. Mobile rules differ.",
-        "implementationZh": "PC版通过天堂升级获得并强化离线生产；升级影响离线产量比例与高效生产时长，不能把移动版规则直接套过来。",
-        "observationEn": "System reference: the cookie and purchase column show the growth interface; a still image cannot establish the full timed interaction.",
-        "observationZh": "系统参考图：饼干和购买栏呈现基础增长界面；截图不能证明本条玩法随时间变化的完整过程。",
-        "source": "https://cookieclicker.wiki.gg/wiki/Offline_Cookie_Production",
-        "sourceLabel": "Community game wiki",
-        "image": "https://images.loopyhop.com/gameplayatlas/99c4a3931d85082aa20b115b.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "incremental-escalating-copy-price",
-        "nameEn": "Each additional copy costs more",
-        "nameZh": "同一种买得越多，下一份越贵",
-        "system": "incremental",
-        "tags": [
-          "economy",
-          "optimization",
-          "planning"
-        ],
-        "summaryEn": "An earlier choice grows more expensive, forcing each next investment to be reconsidered.",
-        "summaryZh": "旧选择的价格会改变，逼着玩家反复比较下一笔投资。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-escalating-copy-price/",
-        "implementationEn": "The next base price of a building type rises with the number owned, encouraging repeated comparison of marginal production from buildings and upgrades.",
-        "implementationZh": "同类建筑的下一份基础价格随拥有数量递增，玩家需要持续比较不同建筑与升级的新增产量。",
-        "observationEn": "System reference: the cookie and purchase column show the growth interface; a still image cannot establish the full timed interaction.",
-        "observationZh": "系统参考图：饼干和购买栏呈现基础增长界面；截图不能证明本条玩法随时间变化的完整过程。",
-        "source": "https://cookieclicker.wiki.gg/wiki/Buildings",
-        "sourceLabel": "Community game wiki",
-        "image": "https://images.loopyhop.com/gameplayatlas/99c4a3931d85082aa20b115b.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "incremental-overlap-income-bursts",
-        "nameEn": "Overlap temporary income boosts",
-        "nameZh": "让短时加成在同一窗口重叠",
-        "system": "incremental",
-        "tags": [
-          "timing",
-          "economy",
-          "planning"
-        ],
-        "summaryEn": "A short overlap of two boosts can be worth more than using each separately.",
-        "summaryZh": "两个加成一起生效的短时间，可能比各自开满更值钱。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-overlap-income-bursts/",
-        "implementationEn": "Compatible golden-cookie effects such as Frenzy and Click Frenzy can overlap for a large earning window; not every effect stacks freely.",
-        "implementationZh": "黄金饼干的Frenzy与Click Frenzy等可兼容效果能形成重叠收益窗口，但并非所有效果都可任意叠加。",
-        "observationEn": "System reference: the cookie and purchase column show the growth interface; a still image cannot establish the full timed interaction.",
-        "observationZh": "系统参考图：饼干和购买栏呈现基础增长界面；截图不能证明本条玩法随时间变化的完整过程。",
-        "source": "https://cookieclicker.wiki.gg/wiki/Frenzy",
-        "sourceLabel": "Community game wiki",
-        "image": "https://images.loopyhop.com/gameplayatlas/99c4a3931d85082aa20b115b.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 2200,
-      "final": 2200,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 22.00",
-      "finalFormatted": "¥ 22.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 86462,
-      "negative": 3214,
-      "total": 89676,
-      "positivePercent": 96,
-      "summaryLabel": "Overwhelmingly Positive"
-    },
-    "players": {
-      "avgPlayers30d": 8122,
-      "peakPlayers30d": 9727,
-      "currentPlayers": 7056,
-      "ccuYesterdayPeak": 7986,
-      "ownersEstimate": "2,000,000 .. 5,000,000"
-    },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "oxygen-not-included",
@@ -7965,13 +7674,172 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 8052,
+      "avgPlayers30d": 8122,
       "peakPlayers30d": 16180,
-      "currentPlayers": 7866,
+      "currentPlayers": 6593,
       "ccuYesterdayPeak": 10856,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
+  },
+  {
+    "slug": "cookie-clicker",
+    "name": "Cookie Clicker",
+    "nameZh": "饼干点点乐",
+    "steamAppId": 1454400,
+    "steamUrl": "https://store.steampowered.com/app/1454400/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1454400/header.jpg",
+    "systems": [
+      "progression",
+      "incremental"
+    ],
+    "tags": [
+      "progression",
+      "economy",
+      "time",
+      "optimization",
+      "planning",
+      "timing"
+    ],
+    "mechanicCount": 5,
+    "mechanics": [
+      {
+        "id": "progression-prestige-reset",
+        "nameEn": "Reset progress for lasting acceleration",
+        "nameZh": "主动重置换永久加速",
+        "system": "progression",
+        "tags": [
+          "progression",
+          "economy",
+          "time",
+          "optimization"
+        ],
+        "summaryEn": "Trade this cycle’s progress for a faster next cycle.",
+        "summaryZh": "主动放弃这一轮积累，换下一轮更快起步。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/progression-prestige-reset/",
+        "implementationEn": "Ascension resets a production cycle for prestige and heavenly chips, which fund upgrades for later cycles. Players choose when to cash out their current accumulation.",
+        "implementationZh": "飞升会重置一轮生产进度，换取威望和天堂筹码，并可购买影响以后轮次的天堂升级。玩家主动决定何时结束当前积累。",
+        "observationEn": "System reference: the cookie and purchase column show basic growth, not an ascension preview.",
+        "observationZh": "系统参考图：左侧饼干和右侧购买栏展示基础增长；此图没有飞升收益预览。",
+        "source": "https://cookieclicker.wiki.gg/wiki/Heavenly_Chips",
+        "sourceLabel": "Community wiki",
+        "image": "https://images.loopyhop.com/gameplayatlas/99c4a3931d85082aa20b115b.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "incremental-manual-to-passive",
+        "nameEn": "Earn by hand, then buy passive output",
+        "nameZh": "先亲手赚，再买自动收益",
+        "system": "incremental",
+        "tags": [
+          "economy",
+          "progression",
+          "time"
+        ],
+        "summaryEn": "Turn the first manual earnings into a continuing income, then reconsider where to spend attention.",
+        "summaryZh": "把第一笔劳动换成持续收入，重新决定时间该花在哪里。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-manual-to-passive/",
+        "implementationEn": "Click the big cookie for cookies, then spend them on buildings such as cursors that supply continuing production.",
+        "implementationZh": "点击大饼干取得饼干，用饼干购买游标等建筑，建筑持续提供每秒产量。",
+        "observationEn": "System reference: the cookie and purchase column show the growth interface; a still image cannot establish the full timed interaction.",
+        "observationZh": "系统参考图：饼干和购买栏呈现基础增长界面；截图不能证明本条玩法随时间变化的完整过程。",
+        "source": "https://cookieclicker.wiki.gg/wiki/Cookies_per_Click",
+        "sourceLabel": "Community game wiki",
+        "image": "https://images.loopyhop.com/gameplayatlas/99c4a3931d85082aa20b115b.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "incremental-offline-window",
+        "nameEn": "Set up earnings before leaving",
+        "nameZh": "离开前安排收益，回来后结算",
+        "system": "incremental",
+        "tags": [
+          "time",
+          "planning",
+          "economy"
+        ],
+        "summaryEn": "Offline rewards depend on the setup left behind and may have a time limit.",
+        "summaryZh": "离线收益取决于离开时的安排，也可能受到时间上限约束。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-offline-window/",
+        "implementationEn": "The PC version unlocks and improves offline production through heavenly upgrades, affecting efficiency and the optimal production window. Mobile rules differ.",
+        "implementationZh": "PC版通过天堂升级获得并强化离线生产；升级影响离线产量比例与高效生产时长，不能把移动版规则直接套过来。",
+        "observationEn": "System reference: the cookie and purchase column show the growth interface; a still image cannot establish the full timed interaction.",
+        "observationZh": "系统参考图：饼干和购买栏呈现基础增长界面；截图不能证明本条玩法随时间变化的完整过程。",
+        "source": "https://cookieclicker.wiki.gg/wiki/Offline_Cookie_Production",
+        "sourceLabel": "Community game wiki",
+        "image": "https://images.loopyhop.com/gameplayatlas/99c4a3931d85082aa20b115b.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "incremental-escalating-copy-price",
+        "nameEn": "Each additional copy costs more",
+        "nameZh": "同一种买得越多，下一份越贵",
+        "system": "incremental",
+        "tags": [
+          "economy",
+          "optimization",
+          "planning"
+        ],
+        "summaryEn": "An earlier choice grows more expensive, forcing each next investment to be reconsidered.",
+        "summaryZh": "旧选择的价格会改变，逼着玩家反复比较下一笔投资。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-escalating-copy-price/",
+        "implementationEn": "The next base price of a building type rises with the number owned, encouraging repeated comparison of marginal production from buildings and upgrades.",
+        "implementationZh": "同类建筑的下一份基础价格随拥有数量递增，玩家需要持续比较不同建筑与升级的新增产量。",
+        "observationEn": "System reference: the cookie and purchase column show the growth interface; a still image cannot establish the full timed interaction.",
+        "observationZh": "系统参考图：饼干和购买栏呈现基础增长界面；截图不能证明本条玩法随时间变化的完整过程。",
+        "source": "https://cookieclicker.wiki.gg/wiki/Buildings",
+        "sourceLabel": "Community game wiki",
+        "image": "https://images.loopyhop.com/gameplayatlas/99c4a3931d85082aa20b115b.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "incremental-overlap-income-bursts",
+        "nameEn": "Overlap temporary income boosts",
+        "nameZh": "让短时加成在同一窗口重叠",
+        "system": "incremental",
+        "tags": [
+          "timing",
+          "economy",
+          "planning"
+        ],
+        "summaryEn": "A short overlap of two boosts can be worth more than using each separately.",
+        "summaryZh": "两个加成一起生效的短时间，可能比各自开满更值钱。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-overlap-income-bursts/",
+        "implementationEn": "Compatible golden-cookie effects such as Frenzy and Click Frenzy can overlap for a large earning window; not every effect stacks freely.",
+        "implementationZh": "黄金饼干的Frenzy与Click Frenzy等可兼容效果能形成重叠收益窗口，但并非所有效果都可任意叠加。",
+        "observationEn": "System reference: the cookie and purchase column show the growth interface; a still image cannot establish the full timed interaction.",
+        "observationZh": "系统参考图：饼干和购买栏呈现基础增长界面；截图不能证明本条玩法随时间变化的完整过程。",
+        "source": "https://cookieclicker.wiki.gg/wiki/Frenzy",
+        "sourceLabel": "Community game wiki",
+        "image": "https://images.loopyhop.com/gameplayatlas/99c4a3931d85082aa20b115b.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 2200,
+      "final": 2200,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 22.00",
+      "finalFormatted": "¥ 22.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 86462,
+      "negative": 3214,
+      "total": 89676,
+      "positivePercent": 96,
+      "summaryLabel": "Overwhelmingly Positive"
+    },
+    "players": {
+      "avgPlayers30d": 8092,
+      "peakPlayers30d": 9727,
+      "currentPlayers": 8108,
+      "ccuYesterdayPeak": 7986,
+      "ownersEstimate": "2,000,000 .. 5,000,000"
+    },
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "cities-skylines",
@@ -8053,13 +7921,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 6657,
+      "avgPlayers30d": 6668,
       "peakPlayers30d": 12447,
-      "currentPlayers": 6373,
+      "currentPlayers": 6099,
       "ccuYesterdayPeak": 8460,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "balatro",
@@ -8186,13 +8054,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 6317,
+      "avgPlayers30d": 6314,
       "peakPlayers30d": 7966,
-      "currentPlayers": 6542,
+      "currentPlayers": 6815,
       "ccuYesterdayPeak": 6897,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "among-us",
@@ -8299,13 +8167,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 4558,
+      "avgPlayers30d": 4588,
       "peakPlayers30d": 10738,
-      "currentPlayers": 5634,
+      "currentPlayers": 9139,
       "ccuYesterdayPeak": 8214,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "dark-souls-iii",
@@ -8365,13 +8233,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 4199,
+      "avgPlayers30d": 4244,
       "peakPlayers30d": 8183,
-      "currentPlayers": 4507,
+      "currentPlayers": 5142,
       "ccuYesterdayPeak": 6045,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "detroit-become-human",
@@ -8431,13 +8299,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 4117,
+      "avgPlayers30d": 4166,
       "peakPlayers30d": 14246,
-      "currentPlayers": 2682,
+      "currentPlayers": 3932,
       "ccuYesterdayPeak": 4777,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "total-war-three-kingdoms",
@@ -8520,13 +8388,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 4054,
+      "avgPlayers30d": 4077,
       "peakPlayers30d": 8609,
-      "currentPlayers": 4785,
+      "currentPlayers": 2333,
       "ccuYesterdayPeak": 6622,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "divinity-original-sin-2",
@@ -8609,13 +8477,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 3908,
+      "avgPlayers30d": 3957,
       "peakPlayers30d": 8301,
-      "currentPlayers": 3808,
+      "currentPlayers": 5490,
       "ccuYesterdayPeak": 5497,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "core-keeper",
@@ -8747,13 +8615,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 3672,
+      "avgPlayers30d": 3711,
       "peakPlayers30d": 8026,
-      "currentPlayers": 4220,
+      "currentPlayers": 4110,
       "ccuYesterdayPeak": 6121,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "kenshi",
@@ -8811,13 +8679,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 3611,
+      "avgPlayers30d": 3626,
       "peakPlayers30d": 5514,
-      "currentPlayers": 3418,
+      "currentPlayers": 4352,
       "ccuYesterdayPeak": 4302,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "sekiro-shadows-die-twice",
@@ -8900,13 +8768,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 3554,
+      "avgPlayers30d": 3552,
       "peakPlayers30d": 7812,
-      "currentPlayers": 3739,
+      "currentPlayers": 2248,
       "ccuYesterdayPeak": 5393,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "sea-of-thieves",
@@ -9015,13 +8883,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 3319,
+      "avgPlayers30d": 3364,
       "peakPlayers30d": 7876,
-      "currentPlayers": 2918,
+      "currentPlayers": 5839,
       "ccuYesterdayPeak": 4728,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "darkest-dungeon",
@@ -9126,79 +8994,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 3250,
+      "avgPlayers30d": 3255,
       "peakPlayers30d": 6057,
-      "currentPlayers": 2957,
+      "currentPlayers": 2201,
       "ccuYesterdayPeak": 4089,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
-  },
-  {
-    "slug": "dave-the-diver",
-    "name": "DAVE THE DIVER",
-    "nameZh": "潜水员戴夫",
-    "steamAppId": 1868140,
-    "steamUrl": "https://store.steampowered.com/app/1868140/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/header.jpg",
-    "systems": [
-      "gathering"
-    ],
-    "tags": [
-      "risk",
-      "time",
-      "planning"
-    ],
-    "mechanicCount": 1,
-    "mechanics": [
-      {
-        "id": "gathering-oxygen-gathering",
-        "nameEn": "Oxygen-budgeted gathering",
-        "nameZh": "氧气采集预算",
-        "system": "gathering",
-        "tags": [
-          "risk",
-          "time",
-          "planning"
-        ],
-        "summaryEn": "Every extra pickup consumes part of the safe return window.",
-        "summaryZh": "每多拿一件东西，都在压缩安全返程时间。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/gathering-oxygen-gathering/",
-        "implementationEn": "Oxygen limits dives and is affected by attacks, so Dave must return with his catch in time; upgrades extend exploration capability.",
-        "implementationZh": "潜水期间氧气既限制探索也会受到攻击影响，玩家需要携带收获及时返回；装备升级扩展探索能力。",
-        "observationEn": "Underwater cliffs and elevation changes require travel across depths during a dive. System reference; oxygen settlement is not shown.",
-        "observationZh": "水下断崖和高差让一次潜水需要在多个深度间往返。系统参考图，未显示氧气结算。",
-        "source": "https://store.steampowered.com/app/1868140/DAVE_THE_DIVER/",
-        "sourceLabel": "Official store",
-        "image": "https://images.loopyhop.com/gameplayatlas/c6c8a00795e9d700b74588c7.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 8000,
-      "final": 8000,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 80.00",
-      "finalFormatted": "¥ 80.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 141574,
-      "negative": 4986,
-      "total": 146560,
-      "positivePercent": 97,
-      "summaryLabel": "Overwhelmingly Positive"
-    },
-    "players": {
-      "avgPlayers30d": 3214,
-      "peakPlayers30d": 7121,
-      "currentPlayers": 3165,
-      "ccuYesterdayPeak": 4811,
-      "ownersEstimate": "5,000,000 .. 10,000,000"
-    },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "hades",
@@ -9355,13 +9157,79 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 3203,
+      "avgPlayers30d": 3228,
       "peakPlayers30d": 7684,
-      "currentPlayers": 2953,
+      "currentPlayers": 3306,
       "ccuYesterdayPeak": 3936,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
+  },
+  {
+    "slug": "dave-the-diver",
+    "name": "DAVE THE DIVER",
+    "nameZh": "潜水员戴夫",
+    "steamAppId": 1868140,
+    "steamUrl": "https://store.steampowered.com/app/1868140/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/header.jpg",
+    "systems": [
+      "gathering"
+    ],
+    "tags": [
+      "risk",
+      "time",
+      "planning"
+    ],
+    "mechanicCount": 1,
+    "mechanics": [
+      {
+        "id": "gathering-oxygen-gathering",
+        "nameEn": "Oxygen-budgeted gathering",
+        "nameZh": "氧气采集预算",
+        "system": "gathering",
+        "tags": [
+          "risk",
+          "time",
+          "planning"
+        ],
+        "summaryEn": "Every extra pickup consumes part of the safe return window.",
+        "summaryZh": "每多拿一件东西，都在压缩安全返程时间。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/gathering-oxygen-gathering/",
+        "implementationEn": "Oxygen limits dives and is affected by attacks, so Dave must return with his catch in time; upgrades extend exploration capability.",
+        "implementationZh": "潜水期间氧气既限制探索也会受到攻击影响，玩家需要携带收获及时返回；装备升级扩展探索能力。",
+        "observationEn": "Underwater cliffs and elevation changes require travel across depths during a dive. System reference; oxygen settlement is not shown.",
+        "observationZh": "水下断崖和高差让一次潜水需要在多个深度间往返。系统参考图，未显示氧气结算。",
+        "source": "https://store.steampowered.com/app/1868140/DAVE_THE_DIVER/",
+        "sourceLabel": "Official store",
+        "image": "https://images.loopyhop.com/gameplayatlas/c6c8a00795e9d700b74588c7.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 8000,
+      "final": 8000,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 80.00",
+      "finalFormatted": "¥ 80.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 141574,
+      "negative": 4986,
+      "total": 146560,
+      "positivePercent": 97,
+      "summaryLabel": "Overwhelmingly Positive"
+    },
+    "players": {
+      "avgPlayers30d": 3221,
+      "peakPlayers30d": 7121,
+      "currentPlayers": 1917,
+      "ccuYesterdayPeak": 4811,
+      "ownersEstimate": "5,000,000 .. 10,000,000"
+    },
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "fallout-new-vegas",
@@ -9421,13 +9289,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 3044,
+      "avgPlayers30d": 3053,
       "peakPlayers30d": 5136,
-      "currentPlayers": 3529,
+      "currentPlayers": 4311,
       "ccuYesterdayPeak": 3589,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "grim-dawn",
@@ -9533,13 +9401,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2968,
+      "avgPlayers30d": 2973,
       "peakPlayers30d": 5781,
-      "currentPlayers": 2404,
+      "currentPlayers": 2526,
       "ccuYesterdayPeak": 3298,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "timberborn",
@@ -9667,79 +9535,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 2955,
+      "avgPlayers30d": 2964,
       "peakPlayers30d": 4980,
-      "currentPlayers": 2577,
+      "currentPlayers": 4197,
       "ccuYesterdayPeak": 3643,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
-  },
-  {
-    "slug": "ngu-idle",
-    "name": "NGU IDLE",
-    "nameZh": "NGU IDLE",
-    "steamAppId": 1147690,
-    "steamUrl": "https://store.steampowered.com/app/1147690/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147690/header.jpg",
-    "systems": [
-      "incremental"
-    ],
-    "tags": [
-      "planning",
-      "optimization",
-      "time"
-    ],
-    "mechanicCount": 1,
-    "mechanics": [
-      {
-        "id": "incremental-allocate-progress-capacity",
-        "nameEn": "Allocate capacity across ongoing projects",
-        "nameZh": "把有限产能分给持续项目",
-        "system": "incremental",
-        "tags": [
-          "planning",
-          "optimization",
-          "time"
-        ],
-        "summaryEn": "Assigned capacity is not immediately consumed, but one project cannot use capacity committed elsewhere.",
-        "summaryZh": "投入不会立刻消失，但被一个项目占用，就不能同时加速另一个。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-allocate-progress-capacity/",
-        "implementationEn": "Energy and Magic can be assigned to training, augments, NGUs and other features to advance their progress; assigned resources are unavailable elsewhere.",
-        "implementationZh": "Energy和Magic可分配到不同训练、增强和NGU等功能中，让相应进度推进；分配到一处的资源暂时不能用于别处。",
-        "observationEn": "System reference: Adventure combat and character values are visible; the energy-allocation panel is not open. See the linked text source for the rules.",
-        "observationZh": "系统参考图：冒险战斗与角色数值可见；这张图没有打开能量分配面板。",
-        "source": "https://ngu-idle.fandom.com/wiki/Energy",
-        "sourceLabel": "Community game wiki",
-        "image": "https://images.loopyhop.com/gameplayatlas/006f0d74ddc2b3d237f79fe9.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 0,
-      "final": 0,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 0.00",
-      "finalFormatted": "Free",
-      "isFree": true,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 12535,
-      "negative": 584,
-      "total": 13119,
-      "positivePercent": 96,
-      "summaryLabel": "Overwhelmingly Positive"
-    },
-    "players": {
-      "avgPlayers30d": 2751,
-      "peakPlayers30d": 3402,
-      "currentPlayers": 2436,
-      "ccuYesterdayPeak": 2769,
-      "ownersEstimate": "500,000 .. 1,000,000"
-    },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "goose-goose-duck",
@@ -9816,13 +9618,79 @@
     },
     "reviews": null,
     "players": {
-      "avgPlayers30d": 2750,
+      "avgPlayers30d": 2786,
       "peakPlayers30d": 9279,
-      "currentPlayers": 1243,
+      "currentPlayers": 3447,
       "ccuYesterdayPeak": 1560,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
+  },
+  {
+    "slug": "ngu-idle",
+    "name": "NGU IDLE",
+    "nameZh": "NGU IDLE",
+    "steamAppId": 1147690,
+    "steamUrl": "https://store.steampowered.com/app/1147690/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147690/header.jpg",
+    "systems": [
+      "incremental"
+    ],
+    "tags": [
+      "planning",
+      "optimization",
+      "time"
+    ],
+    "mechanicCount": 1,
+    "mechanics": [
+      {
+        "id": "incremental-allocate-progress-capacity",
+        "nameEn": "Allocate capacity across ongoing projects",
+        "nameZh": "把有限产能分给持续项目",
+        "system": "incremental",
+        "tags": [
+          "planning",
+          "optimization",
+          "time"
+        ],
+        "summaryEn": "Assigned capacity is not immediately consumed, but one project cannot use capacity committed elsewhere.",
+        "summaryZh": "投入不会立刻消失，但被一个项目占用，就不能同时加速另一个。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-allocate-progress-capacity/",
+        "implementationEn": "Energy and Magic can be assigned to training, augments, NGUs and other features to advance their progress; assigned resources are unavailable elsewhere.",
+        "implementationZh": "Energy和Magic可分配到不同训练、增强和NGU等功能中，让相应进度推进；分配到一处的资源暂时不能用于别处。",
+        "observationEn": "System reference: Adventure combat and character values are visible; the energy-allocation panel is not open. See the linked text source for the rules.",
+        "observationZh": "系统参考图：冒险战斗与角色数值可见；这张图没有打开能量分配面板。",
+        "source": "https://ngu-idle.fandom.com/wiki/Energy",
+        "sourceLabel": "Community game wiki",
+        "image": "https://images.loopyhop.com/gameplayatlas/006f0d74ddc2b3d237f79fe9.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 0,
+      "final": 0,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 0.00",
+      "finalFormatted": "Free",
+      "isFree": true,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 12535,
+      "negative": 584,
+      "total": 13119,
+      "positivePercent": 96,
+      "summaryLabel": "Overwhelmingly Positive"
+    },
+    "players": {
+      "avgPlayers30d": 2739,
+      "peakPlayers30d": 3343,
+      "currentPlayers": 2777,
+      "ccuYesterdayPeak": 2769,
+      "ownersEstimate": "500,000 .. 1,000,000"
+    },
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "overcooked-2",
@@ -9952,13 +9820,79 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2601,
+      "avgPlayers30d": 2622,
       "peakPlayers30d": 9905,
-      "currentPlayers": 1943,
+      "currentPlayers": 1386,
       "ccuYesterdayPeak": 5910,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
+  },
+  {
+    "slug": "kingdom-two-crowns",
+    "name": "Kingdom Two Crowns",
+    "nameZh": "王国：两位君主",
+    "steamAppId": 701160,
+    "steamUrl": "https://store.steampowered.com/app/701160/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701160/header.jpg",
+    "systems": [
+      "defense"
+    ],
+    "tags": [
+      "economy",
+      "planning",
+      "risk"
+    ],
+    "mechanicCount": 1,
+    "mechanics": [
+      {
+        "id": "defense-day-night-investment",
+        "nameEn": "Invest by day, defend by night",
+        "nameZh": "白天投资，夜晚验收",
+        "system": "defense",
+        "tags": [
+          "economy",
+          "planning",
+          "risk"
+        ],
+        "summaryEn": "Each safe period asks whether to earn more tomorrow or survive more safely tonight.",
+        "summaryZh": "每次安全期都在决定：今天多赚钱，还是今晚更安全。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/defense-day-night-investment/",
+        "implementationEn": "The monarch spends coins on recruits, tools and walls. Nightly Greed attacks test the expansion and recruitment decisions made during the day.",
+        "implementationZh": "君主花金币招募居民、购买工具和建设城墙；夜间的贪婪生物进攻让白天的扩张与招募承担生存后果。",
+        "observationEn": "System reference: A split-screen view shows characters and defenses in side-scrolling kingdom scenes. See the linked text source for the rules.",
+        "observationZh": "系统参考图：分屏展示横向王国场景中的角色与防御设施。",
+        "source": "https://store.steampowered.com/app/701160/",
+        "sourceLabel": "Official store / developer documentation",
+        "image": "https://images.loopyhop.com/gameplayatlas/6968ccfc6cb54ceffbc67b1c.webp",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 7600,
+      "final": 7600,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 76.00",
+      "finalFormatted": "¥ 76.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 30392,
+      "negative": 3360,
+      "total": 33752,
+      "positivePercent": 90,
+      "summaryLabel": "Very Positive"
+    },
+    "players": {
+      "avgPlayers30d": 2373,
+      "peakPlayers30d": 7389,
+      "currentPlayers": 2662,
+      "ccuYesterdayPeak": 3886,
+      "ownersEstimate": "2,000,000 .. 5,000,000"
+    },
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "xcom-2",
@@ -10130,79 +10064,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2356,
+      "avgPlayers30d": 2359,
       "peakPlayers30d": 3677,
-      "currentPlayers": 1983,
+      "currentPlayers": 2916,
       "ccuYesterdayPeak": 2681,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
-  },
-  {
-    "slug": "kingdom-two-crowns",
-    "name": "Kingdom Two Crowns",
-    "nameZh": "王国：两位君主",
-    "steamAppId": 701160,
-    "steamUrl": "https://store.steampowered.com/app/701160/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701160/header.jpg",
-    "systems": [
-      "defense"
-    ],
-    "tags": [
-      "economy",
-      "planning",
-      "risk"
-    ],
-    "mechanicCount": 1,
-    "mechanics": [
-      {
-        "id": "defense-day-night-investment",
-        "nameEn": "Invest by day, defend by night",
-        "nameZh": "白天投资，夜晚验收",
-        "system": "defense",
-        "tags": [
-          "economy",
-          "planning",
-          "risk"
-        ],
-        "summaryEn": "Each safe period asks whether to earn more tomorrow or survive more safely tonight.",
-        "summaryZh": "每次安全期都在决定：今天多赚钱，还是今晚更安全。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/defense-day-night-investment/",
-        "implementationEn": "The monarch spends coins on recruits, tools and walls. Nightly Greed attacks test the expansion and recruitment decisions made during the day.",
-        "implementationZh": "君主花金币招募居民、购买工具和建设城墙；夜间的贪婪生物进攻让白天的扩张与招募承担生存后果。",
-        "observationEn": "System reference: A split-screen view shows characters and defenses in side-scrolling kingdom scenes. See the linked text source for the rules.",
-        "observationZh": "系统参考图：分屏展示横向王国场景中的角色与防御设施。",
-        "source": "https://store.steampowered.com/app/701160/",
-        "sourceLabel": "Official store / developer documentation",
-        "image": "https://images.loopyhop.com/gameplayatlas/6968ccfc6cb54ceffbc67b1c.webp",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 7600,
-      "final": 7600,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 76.00",
-      "finalFormatted": "¥ 76.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 30392,
-      "negative": 3360,
-      "total": 33752,
-      "positivePercent": 90,
-      "summaryLabel": "Very Positive"
-    },
-    "players": {
-      "avgPlayers30d": 2334,
-      "peakPlayers30d": 7389,
-      "currentPlayers": 2352,
-      "ccuYesterdayPeak": 3886,
-      "ownersEstimate": "2,000,000 .. 5,000,000"
-    },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "subnautica",
@@ -10287,13 +10155,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 2270,
+      "avgPlayers30d": 2281,
       "peakPlayers30d": 4151,
-      "currentPlayers": 2004,
+      "currentPlayers": 3033,
       "ccuYesterdayPeak": 2698,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "vampire-survivors",
@@ -10376,13 +10244,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 2270,
+      "avgPlayers30d": 2261,
       "peakPlayers30d": 3652,
-      "currentPlayers": 2023,
+      "currentPlayers": 2271,
       "ccuYesterdayPeak": 2142,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "anno-1800",
@@ -10442,13 +10310,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1969,
+      "avgPlayers30d": 1980,
       "peakPlayers30d": 3988,
-      "currentPlayers": 1433,
+      "currentPlayers": 2342,
       "ccuYesterdayPeak": 2431,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "celeste",
@@ -10599,13 +10467,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1753,
+      "avgPlayers30d": 1764,
       "peakPlayers30d": 3027,
-      "currentPlayers": 1623,
+      "currentPlayers": 2035,
       "ccuYesterdayPeak": 2209,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "noita",
@@ -10716,11 +10584,148 @@
     "players": {
       "avgPlayers30d": 1643,
       "peakPlayers30d": 2497,
-      "currentPlayers": 1560,
+      "currentPlayers": 1784,
       "ccuYesterdayPeak": 1840,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
+  },
+  {
+    "slug": "titanfall-2",
+    "name": "Titanfall 2",
+    "nameZh": "泰坦陨落2",
+    "steamAppId": 1237970,
+    "steamUrl": "https://store.steampowered.com/app/1237970/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237970/header.jpg",
+    "systems": [
+      "movement",
+      "projectiles"
+    ],
+    "tags": [
+      "dexterity",
+      "spatial",
+      "timing",
+      "precision",
+      "time",
+      "risk",
+      "optimization"
+    ],
+    "mechanicCount": 4,
+    "mechanics": [
+      {
+        "id": "exploration-grapple-swing",
+        "nameEn": "Grapple swings and release timing",
+        "nameZh": "钩索摆荡与放手时机",
+        "system": "movement",
+        "tags": [
+          "dexterity",
+          "spatial",
+          "timing"
+        ],
+        "summaryEn": "Choose an anchor, build speed and release into a new route.",
+        "summaryZh": "选锚点、积累速度、适时放手，把空间变成运动路线。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/exploration-grapple-swing/",
+        "implementationEn": "The multiplayer Grapple tactical ability attaches to terrain and allows swing steering; skilled players use slingshots to accelerate across the map.",
+        "implementationZh": "多人模式的 Grapple 战术能力可连接地形并影响摆荡方向，熟练玩家可用 slingshot 技巧加速穿越。",
+        "observationEn": "System reference: inspect elevation and structures; the image may depict the campaign, while this grapple example concerns multiplayer.",
+        "observationZh": "系统参考图：观察高低差与可连接建筑；截图可能来自战役，钩索案例特指多人模式。",
+        "source": "https://titanfall.wiki.gg/wiki/Grapple",
+        "sourceLabel": "Community wiki",
+        "image": "https://images.loopyhop.com/gameplayatlas/4ca4dafa02f15a442e13b945.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "movement-low-slide",
+        "nameEn": "Lower the body and slide through a gap",
+        "nameZh": "压低身体，滑过狭窄通道",
+        "system": "movement",
+        "tags": [
+          "timing",
+          "spatial",
+          "dexterity"
+        ],
+        "summaryEn": "Use existing speed to pass through low space, with room to recover at the exit.",
+        "summaryZh": "利用已有速度穿过低处空间，出口还要留好落脚位置。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/movement-low-slide/",
+        "implementationEn": "Pressing crouch while sprinting initiates a slide and grants a small speed boost, connecting ground travel to subsequent movement.",
+        "implementationZh": "在冲刺中按蹲伏可进入滑行，并获得短暂速度增益；滑行成为连接地面移动与后续动作的一环。",
+        "observationEn": "System reference: buildings and height changes provide movement context; this image does not establish slide posture or collision height.",
+        "observationZh": "系统参考图：建筑与高差提供移动环境；此图没有用于确认滑行姿态或碰撞高度。",
+        "source": "https://www.gamedeveloper.com/design/designer-interview-getting-i-titanfall-i-s-controls-just-right",
+        "sourceLabel": "Developer interview — Respawn movement controls",
+        "image": "https://images.loopyhop.com/gameplayatlas/4ca4dafa02f15a442e13b945.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "projectiles-maintain-lock",
+        "nameEn": "Keep a target inside the lock zone",
+        "nameZh": "把目标留在锁定区再开火",
+        "system": "projectiles",
+        "tags": [
+          "precision",
+          "time",
+          "risk"
+        ],
+        "summaryEn": "Spend time tracking a target before gaining assistance when firing.",
+        "summaryZh": "先付出持续追踪的时间，再换取发射时的命中帮助。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/projectiles-maintain-lock/",
+        "implementationEn": "The Archer Heavy Rocket must acquire a Titan lock before launching its guided rocket, making acquisition time an exposure cost.",
+        "implementationZh": "Archer Heavy Rocket 需要对泰坦完成锁定才能发射追踪火箭，准备攻击的时间本身会暴露玩家。",
+        "observationEn": "System reference: provides context for this game; the still image does not establish this interaction sequence.",
+        "observationZh": "系统参考图：提供本作的场景语境，不把静态画面作为本条操作过程的证明。",
+        "source": "https://titanfall.fandom.com/wiki/Archer_Heavy_Rocket",
+        "sourceLabel": "Community wiki — game rules",
+        "image": "https://images.loopyhop.com/gameplayatlas/4ca4dafa02f15a442e13b945.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "projectiles-heat-pacing",
+        "nameEn": "Stop firing before overheating",
+        "nameZh": "在过热之前停火冷却",
+        "system": "projectiles",
+        "tags": [
+          "timing",
+          "risk",
+          "optimization"
+        ],
+        "summaryEn": "A little more fire now may force a much longer pause afterward.",
+        "summaryZh": "现在多打一会儿，可能换来之后更长的一段无法射击。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/projectiles-heat-pacing/",
+        "implementationEn": "The L-STAR limits sustained fire through heat; releasing the trigger in time avoids its longer overheat recovery.",
+        "implementationZh": "L-STAR 用热量限制连续射击，长时间不松手会触发过热恢复；适时松开扳机可避免进入更长停顿。",
+        "observationEn": "System reference: provides context for this game; the still image does not establish this interaction sequence.",
+        "observationZh": "系统参考图：提供本作的场景语境，不把静态画面作为本条操作过程的证明。",
+        "source": "https://titanfall.wiki.gg/wiki/L-STAR",
+        "sourceLabel": "Community wiki — game rules",
+        "image": "https://images.loopyhop.com/gameplayatlas/4ca4dafa02f15a442e13b945.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 15800,
+      "final": 15800,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 158.00",
+      "finalFormatted": "¥ 158.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 248423,
+      "negative": 11190,
+      "total": 259613,
+      "positivePercent": 96,
+      "summaryLabel": "Overwhelmingly Positive"
+    },
+    "players": {
+      "avgPlayers30d": 1531,
+      "peakPlayers30d": 3769,
+      "currentPlayers": 1174,
+      "ccuYesterdayPeak": 1922,
+      "ownersEstimate": "5,000,000 .. 10,000,000"
+    },
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "clicker-heroes",
@@ -10917,150 +10922,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1520,
+      "avgPlayers30d": 1519,
       "peakPlayers30d": 1960,
-      "currentPlayers": 1301,
+      "currentPlayers": 1631,
       "ccuYesterdayPeak": 1609,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
-  },
-  {
-    "slug": "titanfall-2",
-    "name": "Titanfall 2",
-    "nameZh": "泰坦陨落2",
-    "steamAppId": 1237970,
-    "steamUrl": "https://store.steampowered.com/app/1237970/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1237970/header.jpg",
-    "systems": [
-      "movement",
-      "projectiles"
-    ],
-    "tags": [
-      "dexterity",
-      "spatial",
-      "timing",
-      "precision",
-      "time",
-      "risk",
-      "optimization"
-    ],
-    "mechanicCount": 4,
-    "mechanics": [
-      {
-        "id": "exploration-grapple-swing",
-        "nameEn": "Grapple swings and release timing",
-        "nameZh": "钩索摆荡与放手时机",
-        "system": "movement",
-        "tags": [
-          "dexterity",
-          "spatial",
-          "timing"
-        ],
-        "summaryEn": "Choose an anchor, build speed and release into a new route.",
-        "summaryZh": "选锚点、积累速度、适时放手，把空间变成运动路线。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/exploration-grapple-swing/",
-        "implementationEn": "The multiplayer Grapple tactical ability attaches to terrain and allows swing steering; skilled players use slingshots to accelerate across the map.",
-        "implementationZh": "多人模式的 Grapple 战术能力可连接地形并影响摆荡方向，熟练玩家可用 slingshot 技巧加速穿越。",
-        "observationEn": "System reference: inspect elevation and structures; the image may depict the campaign, while this grapple example concerns multiplayer.",
-        "observationZh": "系统参考图：观察高低差与可连接建筑；截图可能来自战役，钩索案例特指多人模式。",
-        "source": "https://titanfall.wiki.gg/wiki/Grapple",
-        "sourceLabel": "Community wiki",
-        "image": "https://images.loopyhop.com/gameplayatlas/4ca4dafa02f15a442e13b945.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "movement-low-slide",
-        "nameEn": "Lower the body and slide through a gap",
-        "nameZh": "压低身体，滑过狭窄通道",
-        "system": "movement",
-        "tags": [
-          "timing",
-          "spatial",
-          "dexterity"
-        ],
-        "summaryEn": "Use existing speed to pass through low space, with room to recover at the exit.",
-        "summaryZh": "利用已有速度穿过低处空间，出口还要留好落脚位置。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/movement-low-slide/",
-        "implementationEn": "Pressing crouch while sprinting initiates a slide and grants a small speed boost, connecting ground travel to subsequent movement.",
-        "implementationZh": "在冲刺中按蹲伏可进入滑行，并获得短暂速度增益；滑行成为连接地面移动与后续动作的一环。",
-        "observationEn": "System reference: buildings and height changes provide movement context; this image does not establish slide posture or collision height.",
-        "observationZh": "系统参考图：建筑与高差提供移动环境；此图没有用于确认滑行姿态或碰撞高度。",
-        "source": "https://www.gamedeveloper.com/design/designer-interview-getting-i-titanfall-i-s-controls-just-right",
-        "sourceLabel": "Developer interview — Respawn movement controls",
-        "image": "https://images.loopyhop.com/gameplayatlas/4ca4dafa02f15a442e13b945.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "projectiles-maintain-lock",
-        "nameEn": "Keep a target inside the lock zone",
-        "nameZh": "把目标留在锁定区再开火",
-        "system": "projectiles",
-        "tags": [
-          "precision",
-          "time",
-          "risk"
-        ],
-        "summaryEn": "Spend time tracking a target before gaining assistance when firing.",
-        "summaryZh": "先付出持续追踪的时间，再换取发射时的命中帮助。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/projectiles-maintain-lock/",
-        "implementationEn": "The Archer Heavy Rocket must acquire a Titan lock before launching its guided rocket, making acquisition time an exposure cost.",
-        "implementationZh": "Archer Heavy Rocket 需要对泰坦完成锁定才能发射追踪火箭，准备攻击的时间本身会暴露玩家。",
-        "observationEn": "System reference: provides context for this game; the still image does not establish this interaction sequence.",
-        "observationZh": "系统参考图：提供本作的场景语境，不把静态画面作为本条操作过程的证明。",
-        "source": "https://titanfall.fandom.com/wiki/Archer_Heavy_Rocket",
-        "sourceLabel": "Community wiki — game rules",
-        "image": "https://images.loopyhop.com/gameplayatlas/4ca4dafa02f15a442e13b945.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "projectiles-heat-pacing",
-        "nameEn": "Stop firing before overheating",
-        "nameZh": "在过热之前停火冷却",
-        "system": "projectiles",
-        "tags": [
-          "timing",
-          "risk",
-          "optimization"
-        ],
-        "summaryEn": "A little more fire now may force a much longer pause afterward.",
-        "summaryZh": "现在多打一会儿，可能换来之后更长的一段无法射击。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/projectiles-heat-pacing/",
-        "implementationEn": "The L-STAR limits sustained fire through heat; releasing the trigger in time avoids its longer overheat recovery.",
-        "implementationZh": "L-STAR 用热量限制连续射击，长时间不松手会触发过热恢复；适时松开扳机可避免进入更长停顿。",
-        "observationEn": "System reference: provides context for this game; the still image does not establish this interaction sequence.",
-        "observationZh": "系统参考图：提供本作的场景语境，不把静态画面作为本条操作过程的证明。",
-        "source": "https://titanfall.wiki.gg/wiki/L-STAR",
-        "sourceLabel": "Community wiki — game rules",
-        "image": "https://images.loopyhop.com/gameplayatlas/4ca4dafa02f15a442e13b945.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 15800,
-      "final": 15800,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 158.00",
-      "finalFormatted": "¥ 158.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 248423,
-      "negative": 11190,
-      "total": 259613,
-      "positivePercent": 96,
-      "summaryLabel": "Overwhelmingly Positive"
-    },
-    "players": {
-      "avgPlayers30d": 1514,
-      "peakPlayers30d": 3769,
-      "currentPlayers": 1581,
-      "ccuYesterdayPeak": 1922,
-      "ownersEstimate": "5,000,000 .. 10,000,000"
-    },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "plateup",
@@ -11167,13 +11035,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1277,
+      "avgPlayers30d": 1290,
       "peakPlayers30d": 2286,
-      "currentPlayers": 2015,
+      "currentPlayers": 2330,
       "ccuYesterdayPeak": 1716,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "portal-2",
@@ -11326,13 +11194,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1254,
+      "avgPlayers30d": 1264,
       "peakPlayers30d": 2276,
-      "currentPlayers": 1163,
+      "currentPlayers": 1882,
       "ccuYesterdayPeak": 1644,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "dont-starve",
@@ -11436,13 +11304,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1194,
+      "avgPlayers30d": 1199,
       "peakPlayers30d": 2310,
-      "currentPlayers": 1337,
+      "currentPlayers": 758,
       "ccuYesterdayPeak": 1894,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "disco-elysium",
@@ -11527,13 +11395,236 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1168,
+      "avgPlayers30d": 1179,
       "peakPlayers30d": 2181,
-      "currentPlayers": 1115,
+      "currentPlayers": 1838,
       "ccuYesterdayPeak": 1603,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
+  },
+  {
+    "slug": "adventure-capitalist",
+    "name": "AdVenture Capitalist",
+    "nameZh": "冒险资本家",
+    "steamAppId": 346900,
+    "steamUrl": "https://store.steampowered.com/app/346900/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346900/header.jpg",
+    "systems": [
+      "incremental"
+    ],
+    "tags": [
+      "economy",
+      "planning",
+      "optimization",
+      "progression",
+      "time"
+    ],
+    "mechanicCount": 4,
+    "mechanics": [
+      {
+        "id": "incremental-spend-held-bonus",
+        "nameEn": "Spend a resource that also grants a held bonus",
+        "nameZh": "花掉资源，也会失去持有加成",
+        "system": "incremental",
+        "tags": [
+          "economy",
+          "planning",
+          "optimization"
+        ],
+        "summaryEn": "The same resource funds purchases and contributes to current output.",
+        "summaryZh": "同一份资源既是购买力，也是当前收益的一部分。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-spend-held-bonus/",
+        "implementationEn": "Angel Investors boost profits and can be sacrificed for angel upgrades. Spent angels stop contributing their previous profit bonus.",
+        "implementationZh": "天使投资者提供利润加成，也能被牺牲来购买天使升级；被花掉的天使不再贡献原来的利润加成。",
+        "observationEn": "System reference: This official-store promotional composite includes business-purchase and income panels; it is not a complete gameplay screenshot. See the linked text source for the rules.",
+        "observationZh": "系统参考图：官方商店宣传合成图中可见产业购买与收益界面；不是完整操作截图。",
+        "source": "https://adventure-capitalist.fandom.com/wiki/Angel_Upgrades",
+        "sourceLabel": "Community game wiki",
+        "image": "https://images.loopyhop.com/gameplayatlas/58a6cff5ba296cc36aad862d.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "incremental-quantity-milestones",
+        "nameEn": "Reach a quantity threshold for a production jump",
+        "nameZh": "凑到数量门槛，产出突然跃升",
+        "system": "incremental",
+        "tags": [
+          "progression",
+          "economy",
+          "planning"
+        ],
+        "summaryEn": "The final investments before a threshold may matter more than ordinary ones.",
+        "summaryZh": "临近门槛的最后几次投入，可能比平时更有价值。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-quantity-milestones/",
+        "implementationEn": "Business-count unlocks grant speed or profit rewards, including goals that require multiple businesses to reach a count, changing purchase priorities.",
+        "implementationZh": "企业数量达到解锁节点会获得速度或利润奖励，也有要求多个企业共同达标的奖励，推动玩家调整购买顺序。",
+        "observationEn": "System reference: This official-store promotional composite includes business-purchase and income panels; it is not a complete gameplay screenshot. See the linked text source for the rules.",
+        "observationZh": "系统参考图：官方商店宣传合成图中可见产业购买与收益界面；不是完整操作截图。",
+        "source": "https://adventure-capitalist.fandom.com/wiki/Businesses",
+        "sourceLabel": "Community game wiki",
+        "image": "https://images.loopyhop.com/gameplayatlas/58a6cff5ba296cc36aad862d.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "incremental-escalating-copy-price",
+        "nameEn": "Each additional copy costs more",
+        "nameZh": "同一种买得越多，下一份越贵",
+        "system": "incremental",
+        "tags": [
+          "economy",
+          "optimization",
+          "planning"
+        ],
+        "summaryEn": "An earlier choice grows more expensive, forcing each next investment to be reconsidered.",
+        "summaryZh": "旧选择的价格会改变，逼着玩家反复比较下一笔投资。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-escalating-copy-price/",
+        "implementationEn": "Each added business investment raises subsequent cost using that business’s growth coefficient. Different coefficients mean a previously cheap option need not remain efficient.",
+        "implementationZh": "企业每增加一份投资，后续购买成本按该企业的增长系数提高；不同企业系数不同，原本便宜的选项未必一直划算。",
+        "observationEn": "System reference: This official-store promotional composite includes business-purchase and income panels; it is not a complete gameplay screenshot. See the linked text source for the rules.",
+        "observationZh": "系统参考图：官方商店宣传合成图中可见产业购买与收益界面；不是完整操作截图。",
+        "source": "https://adventure-capitalist.fandom.com/wiki/Businesses",
+        "sourceLabel": "Community game wiki",
+        "image": "https://images.loopyhop.com/gameplayatlas/58a6cff5ba296cc36aad862d.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "incremental-spend-time-advance",
+        "nameEn": "Spend an item to bring future earnings forward",
+        "nameZh": "消耗道具，把未来收益提前结算",
+        "system": "incremental",
+        "tags": [
+          "time",
+          "economy",
+          "planning"
+        ],
+        "summaryEn": "The same time token can produce different results after improving the setup.",
+        "summaryZh": "同一张时间券，配置更好时使用会得到不同结果。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-spend-time-advance/",
+        "implementationEn": "Time Warps grant a duration’s profits immediately and display the amount in advance; official help specifies that they affect the planet where purchased.",
+        "implementationZh": "Time Warp直接提供一段时间的利润，界面会预览收益；官方帮助说明它作用于购买时所在星球。",
+        "observationEn": "System reference: This official-store promotional composite includes business-purchase and income panels; it is not a complete gameplay screenshot. See the linked text source for the rules.",
+        "observationZh": "系统参考图：官方商店宣传合成图中可见产业购买与收益界面；不是完整操作截图。",
+        "source": "https://screenzilla.helpshift.com/hc/en/5-adventure-capitalist/faq/34-what-s-the-deal-with-all-these-time-warps/",
+        "sourceLabel": "Official support documentation",
+        "image": "https://images.loopyhop.com/gameplayatlas/58a6cff5ba296cc36aad862d.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 0,
+      "final": 0,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 0.00",
+      "finalFormatted": "Free",
+      "isFree": true,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 53016,
+      "negative": 8032,
+      "total": 61048,
+      "positivePercent": 87,
+      "summaryLabel": "Very Positive"
+    },
+    "players": {
+      "avgPlayers30d": 1136,
+      "peakPlayers30d": 2854,
+      "currentPlayers": 2711,
+      "ccuYesterdayPeak": 2564,
+      "ownersEstimate": "2,000,000 .. 5,000,000"
+    },
+    "updatedAt": "2026-12-12T21:31:45.995Z"
+  },
+  {
+    "slug": "backpack-battles",
+    "name": "Backpack Battles",
+    "nameZh": "背包乱斗",
+    "steamAppId": 2427700,
+    "steamUrl": "https://store.steampowered.com/app/2427700/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427700/header.jpg",
+    "systems": [
+      "commerce",
+      "inventory"
+    ],
+    "tags": [
+      "planning",
+      "economy",
+      "spatial",
+      "optimization"
+    ],
+    "mechanicCount": 2,
+    "mechanics": [
+      {
+        "id": "allocation-shop-reservation",
+        "nameEn": "Reserve a shop item for a later purchase",
+        "nameZh": "留住商品等下一轮再买",
+        "system": "commerce",
+        "tags": [
+          "planning",
+          "economy"
+        ],
+        "summaryEn": "Keep a useful offer even when you cannot afford it yet.",
+        "summaryZh": "暂时买不起，也可以先保住这次机会。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/allocation-shop-reservation/",
+        "implementationEn": "The documented demo rules allow shop items to be reserved across rerolls or the next round, letting players wait for coins or inventory space.",
+        "implementationZh": "已公开的演示版规则允许保留商店物品，跨刷新或下一回合继续留在货架上，玩家可等待金币或背包空间。",
+        "observationEn": "System reference: an existing screenshot from this game supplies context, not proof of this complete rule.",
+        "observationZh": "系统参考图：复用已收录的本作截图提供场景语境，不能单凭画面确认本条的完整规则。",
+        "source": "https://backpackbattles.wiki.gg/wiki/Game_Mechanics_%28demo%29",
+        "sourceLabel": "Community wiki — documented demo rules",
+        "image": "https://images.loopyhop.com/gameplayatlas/10835b1cf4b6192ac99951fc.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "inventory-adjacency",
+        "nameEn": "Item adjacency bonuses",
+        "nameZh": "物品邻接增益",
+        "system": "inventory",
+        "tags": [
+          "spatial",
+          "optimization",
+          "planning"
+        ],
+        "summaryEn": "An item’s value changes with its neighbors.",
+        "summaryZh": "同一件道具，换个邻居就能改变价值。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/inventory-adjacency/",
+        "implementationEn": "Arrange purchased items to create synergies that strengthen an automatically resolved battle.",
+        "implementationZh": "购入物品后安排背包，通过物品间协同增强自动战斗的组合。",
+        "observationEn": "Study shopping beside the arranged backpack; exact adjacency effects require the item rules.",
+        "observationZh": "观察购物区域与背包布局并列的界面；具体邻接收益仍需阅读物品规则。",
+        "source": "https://store.steampowered.com/app/2427700/",
+        "sourceLabel": "Official Steam store",
+        "image": "https://images.loopyhop.com/gameplayatlas/10835b1cf4b6192ac99951fc.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 5200,
+      "final": 5200,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 52.00",
+      "finalFormatted": "¥ 52.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 17591,
+      "negative": 1722,
+      "total": 19313,
+      "positivePercent": 91,
+      "summaryLabel": "Very Positive"
+    },
+    "players": {
+      "avgPlayers30d": 1134,
+      "peakPlayers30d": 2050,
+      "currentPlayers": 701,
+      "ccuYesterdayPeak": 916,
+      "ownersEstimate": "500,000 .. 1,000,000"
+    },
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "graveyard-keeper",
@@ -11666,236 +11757,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1140,
+      "avgPlayers30d": 1132,
       "peakPlayers30d": 2599,
-      "currentPlayers": 633,
+      "currentPlayers": 1175,
       "ccuYesterdayPeak": 1045,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
-  },
-  {
-    "slug": "backpack-battles",
-    "name": "Backpack Battles",
-    "nameZh": "背包乱斗",
-    "steamAppId": 2427700,
-    "steamUrl": "https://store.steampowered.com/app/2427700/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427700/header.jpg",
-    "systems": [
-      "commerce",
-      "inventory"
-    ],
-    "tags": [
-      "planning",
-      "economy",
-      "spatial",
-      "optimization"
-    ],
-    "mechanicCount": 2,
-    "mechanics": [
-      {
-        "id": "allocation-shop-reservation",
-        "nameEn": "Reserve a shop item for a later purchase",
-        "nameZh": "留住商品等下一轮再买",
-        "system": "commerce",
-        "tags": [
-          "planning",
-          "economy"
-        ],
-        "summaryEn": "Keep a useful offer even when you cannot afford it yet.",
-        "summaryZh": "暂时买不起，也可以先保住这次机会。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/allocation-shop-reservation/",
-        "implementationEn": "The documented demo rules allow shop items to be reserved across rerolls or the next round, letting players wait for coins or inventory space.",
-        "implementationZh": "已公开的演示版规则允许保留商店物品，跨刷新或下一回合继续留在货架上，玩家可等待金币或背包空间。",
-        "observationEn": "System reference: an existing screenshot from this game supplies context, not proof of this complete rule.",
-        "observationZh": "系统参考图：复用已收录的本作截图提供场景语境，不能单凭画面确认本条的完整规则。",
-        "source": "https://backpackbattles.wiki.gg/wiki/Game_Mechanics_%28demo%29",
-        "sourceLabel": "Community wiki — documented demo rules",
-        "image": "https://images.loopyhop.com/gameplayatlas/10835b1cf4b6192ac99951fc.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "inventory-adjacency",
-        "nameEn": "Item adjacency bonuses",
-        "nameZh": "物品邻接增益",
-        "system": "inventory",
-        "tags": [
-          "spatial",
-          "optimization",
-          "planning"
-        ],
-        "summaryEn": "An item’s value changes with its neighbors.",
-        "summaryZh": "同一件道具，换个邻居就能改变价值。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/inventory-adjacency/",
-        "implementationEn": "Arrange purchased items to create synergies that strengthen an automatically resolved battle.",
-        "implementationZh": "购入物品后安排背包，通过物品间协同增强自动战斗的组合。",
-        "observationEn": "Study shopping beside the arranged backpack; exact adjacency effects require the item rules.",
-        "observationZh": "观察购物区域与背包布局并列的界面；具体邻接收益仍需阅读物品规则。",
-        "source": "https://store.steampowered.com/app/2427700/",
-        "sourceLabel": "Official Steam store",
-        "image": "https://images.loopyhop.com/gameplayatlas/10835b1cf4b6192ac99951fc.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 5200,
-      "final": 5200,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 52.00",
-      "finalFormatted": "¥ 52.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 17591,
-      "negative": 1722,
-      "total": 19313,
-      "positivePercent": 91,
-      "summaryLabel": "Very Positive"
-    },
-    "players": {
-      "avgPlayers30d": 1133,
-      "peakPlayers30d": 2050,
-      "currentPlayers": 1116,
-      "ccuYesterdayPeak": 916,
-      "ownersEstimate": "500,000 .. 1,000,000"
-    },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
-  },
-  {
-    "slug": "adventure-capitalist",
-    "name": "AdVenture Capitalist",
-    "nameZh": "冒险资本家",
-    "steamAppId": 346900,
-    "steamUrl": "https://store.steampowered.com/app/346900/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346900/header.jpg",
-    "systems": [
-      "incremental"
-    ],
-    "tags": [
-      "economy",
-      "planning",
-      "optimization",
-      "progression",
-      "time"
-    ],
-    "mechanicCount": 4,
-    "mechanics": [
-      {
-        "id": "incremental-spend-held-bonus",
-        "nameEn": "Spend a resource that also grants a held bonus",
-        "nameZh": "花掉资源，也会失去持有加成",
-        "system": "incremental",
-        "tags": [
-          "economy",
-          "planning",
-          "optimization"
-        ],
-        "summaryEn": "The same resource funds purchases and contributes to current output.",
-        "summaryZh": "同一份资源既是购买力，也是当前收益的一部分。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-spend-held-bonus/",
-        "implementationEn": "Angel Investors boost profits and can be sacrificed for angel upgrades. Spent angels stop contributing their previous profit bonus.",
-        "implementationZh": "天使投资者提供利润加成，也能被牺牲来购买天使升级；被花掉的天使不再贡献原来的利润加成。",
-        "observationEn": "System reference: This official-store promotional composite includes business-purchase and income panels; it is not a complete gameplay screenshot. See the linked text source for the rules.",
-        "observationZh": "系统参考图：官方商店宣传合成图中可见产业购买与收益界面；不是完整操作截图。",
-        "source": "https://adventure-capitalist.fandom.com/wiki/Angel_Upgrades",
-        "sourceLabel": "Community game wiki",
-        "image": "https://images.loopyhop.com/gameplayatlas/58a6cff5ba296cc36aad862d.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "incremental-quantity-milestones",
-        "nameEn": "Reach a quantity threshold for a production jump",
-        "nameZh": "凑到数量门槛，产出突然跃升",
-        "system": "incremental",
-        "tags": [
-          "progression",
-          "economy",
-          "planning"
-        ],
-        "summaryEn": "The final investments before a threshold may matter more than ordinary ones.",
-        "summaryZh": "临近门槛的最后几次投入，可能比平时更有价值。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-quantity-milestones/",
-        "implementationEn": "Business-count unlocks grant speed or profit rewards, including goals that require multiple businesses to reach a count, changing purchase priorities.",
-        "implementationZh": "企业数量达到解锁节点会获得速度或利润奖励，也有要求多个企业共同达标的奖励，推动玩家调整购买顺序。",
-        "observationEn": "System reference: This official-store promotional composite includes business-purchase and income panels; it is not a complete gameplay screenshot. See the linked text source for the rules.",
-        "observationZh": "系统参考图：官方商店宣传合成图中可见产业购买与收益界面；不是完整操作截图。",
-        "source": "https://adventure-capitalist.fandom.com/wiki/Businesses",
-        "sourceLabel": "Community game wiki",
-        "image": "https://images.loopyhop.com/gameplayatlas/58a6cff5ba296cc36aad862d.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "incremental-escalating-copy-price",
-        "nameEn": "Each additional copy costs more",
-        "nameZh": "同一种买得越多，下一份越贵",
-        "system": "incremental",
-        "tags": [
-          "economy",
-          "optimization",
-          "planning"
-        ],
-        "summaryEn": "An earlier choice grows more expensive, forcing each next investment to be reconsidered.",
-        "summaryZh": "旧选择的价格会改变，逼着玩家反复比较下一笔投资。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-escalating-copy-price/",
-        "implementationEn": "Each added business investment raises subsequent cost using that business’s growth coefficient. Different coefficients mean a previously cheap option need not remain efficient.",
-        "implementationZh": "企业每增加一份投资，后续购买成本按该企业的增长系数提高；不同企业系数不同，原本便宜的选项未必一直划算。",
-        "observationEn": "System reference: This official-store promotional composite includes business-purchase and income panels; it is not a complete gameplay screenshot. See the linked text source for the rules.",
-        "observationZh": "系统参考图：官方商店宣传合成图中可见产业购买与收益界面；不是完整操作截图。",
-        "source": "https://adventure-capitalist.fandom.com/wiki/Businesses",
-        "sourceLabel": "Community game wiki",
-        "image": "https://images.loopyhop.com/gameplayatlas/58a6cff5ba296cc36aad862d.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "incremental-spend-time-advance",
-        "nameEn": "Spend an item to bring future earnings forward",
-        "nameZh": "消耗道具，把未来收益提前结算",
-        "system": "incremental",
-        "tags": [
-          "time",
-          "economy",
-          "planning"
-        ],
-        "summaryEn": "The same time token can produce different results after improving the setup.",
-        "summaryZh": "同一张时间券，配置更好时使用会得到不同结果。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-spend-time-advance/",
-        "implementationEn": "Time Warps grant a duration’s profits immediately and display the amount in advance; official help specifies that they affect the planet where purchased.",
-        "implementationZh": "Time Warp直接提供一段时间的利润，界面会预览收益；官方帮助说明它作用于购买时所在星球。",
-        "observationEn": "System reference: This official-store promotional composite includes business-purchase and income panels; it is not a complete gameplay screenshot. See the linked text source for the rules.",
-        "observationZh": "系统参考图：官方商店宣传合成图中可见产业购买与收益界面；不是完整操作截图。",
-        "source": "https://screenzilla.helpshift.com/hc/en/5-adventure-capitalist/faq/34-what-s-the-deal-with-all-these-time-warps/",
-        "sourceLabel": "Official support documentation",
-        "image": "https://images.loopyhop.com/gameplayatlas/58a6cff5ba296cc36aad862d.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 0,
-      "final": 0,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 0.00",
-      "finalFormatted": "Free",
-      "isFree": true,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 53016,
-      "negative": 8032,
-      "total": 61048,
-      "positivePercent": 87,
-      "summaryLabel": "Very Positive"
-    },
-    "players": {
-      "avgPlayers30d": 1115,
-      "peakPlayers30d": 2854,
-      "currentPlayers": 1755,
-      "ccuYesterdayPeak": 2564,
-      "ownersEstimate": "2,000,000 .. 5,000,000"
-    },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "outer-wilds",
@@ -11979,13 +11847,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1039,
+      "avgPlayers30d": 1050,
       "peakPlayers30d": 2036,
-      "currentPlayers": 945,
+      "currentPlayers": 1321,
       "ccuYesterdayPeak": 1144,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "idling-to-rule-the-gods",
@@ -12045,13 +11913,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1001,
-      "peakPlayers30d": 1240,
-      "currentPlayers": 882,
+      "avgPlayers30d": 998,
+      "peakPlayers30d": 1236,
+      "currentPlayers": 994,
       "ccuYesterdayPeak": 921,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "danganronpa-trigger-happy-havoc",
@@ -12111,13 +11979,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 989,
+      "avgPlayers30d": 993,
       "peakPlayers30d": 2590,
-      "currentPlayers": 711,
+      "currentPlayers": 837,
       "ccuYesterdayPeak": 852,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "devil-may-cry-5",
@@ -12177,13 +12045,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 965,
+      "avgPlayers30d": 974,
       "peakPlayers30d": 2097,
-      "currentPlayers": 973,
+      "currentPlayers": 881,
       "ccuYesterdayPeak": 1332,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "persona-4-golden",
@@ -12243,13 +12111,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 833,
+      "avgPlayers30d": 840,
       "peakPlayers30d": 1334,
-      "currentPlayers": 932,
+      "currentPlayers": 968,
       "ccuYesterdayPeak": 956,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "catan-universe",
@@ -12330,13 +12198,13 @@
       "summaryLabel": "Mixed"
     },
     "players": {
-      "avgPlayers30d": 821,
+      "avgPlayers30d": 822,
       "peakPlayers30d": 1283,
-      "currentPlayers": 742,
+      "currentPlayers": 1142,
       "ccuYesterdayPeak": 562,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "ftl-faster-than-light",
@@ -12396,13 +12264,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 729,
+      "avgPlayers30d": 730,
       "peakPlayers30d": 1125,
-      "currentPlayers": 704,
+      "currentPlayers": 1005,
       "ccuYesterdayPeak": 917,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "dinkum",
@@ -12711,13 +12579,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 720,
+      "avgPlayers30d": 723,
       "peakPlayers30d": 1415,
-      "currentPlayers": 620,
+      "currentPlayers": 590,
       "ccuYesterdayPeak": 864,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "dota-underlords",
@@ -12844,13 +12712,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 706,
+      "avgPlayers30d": 704,
       "peakPlayers30d": 1133,
-      "currentPlayers": 474,
+      "currentPlayers": 678,
       "ccuYesterdayPeak": 895,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "kingdom-rush",
@@ -12958,13 +12826,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 701,
+      "avgPlayers30d": 700,
       "peakPlayers30d": 1691,
-      "currentPlayers": 571,
+      "currentPlayers": 263,
       "ccuYesterdayPeak": 1270,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "mindustry",
@@ -13024,102 +12892,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 685,
+      "avgPlayers30d": 689,
       "peakPlayers30d": 1366,
-      "currentPlayers": 479,
+      "currentPlayers": 720,
       "ccuYesterdayPeak": 905,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
-  },
-  {
-    "slug": "thronefall",
-    "name": "Thronefall",
-    "nameZh": "王权陨落",
-    "steamAppId": 2239150,
-    "steamUrl": "https://store.steampowered.com/app/2239150/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239150/header.jpg",
-    "systems": [
-      "defense"
-    ],
-    "tags": [
-      "economy",
-      "planning",
-      "risk",
-      "dexterity"
-    ],
-    "mechanicCount": 2,
-    "mechanics": [
-      {
-        "id": "defense-day-night-investment",
-        "nameEn": "Invest by day, defend by night",
-        "nameZh": "白天投资，夜晚验收",
-        "system": "defense",
-        "tags": [
-          "economy",
-          "planning",
-          "risk"
-        ],
-        "summaryEn": "Each safe period asks whether to earn more tomorrow or survive more safely tonight.",
-        "summaryZh": "每次安全期都在决定：今天多赚钱，还是今晚更安全。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/defense-day-night-investment/",
-        "implementationEn": "Build by day and defend alongside troops at night. Economic buildings such as houses and mines provide morning income if they survive.",
-        "implementationZh": "白天建设，夜晚亲自与军队防守；房屋、矿场等经济建筑只有存活到早晨，才会继续带来金币。",
-        "observationEn": "System reference: The nighttime battlefield shows walls, stairs, troops and the player position. See the linked text source for the rules.",
-        "observationZh": "系统参考图：夜间战场可见城墙、阶梯、部队与玩家位置。",
-        "source": "https://store.steampowered.com/app/2239150/",
-        "sourceLabel": "Official store / developer documentation",
-        "image": "https://images.loopyhop.com/gameplayatlas/4442e8714fca13972304f642.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "defense-mobile-defender",
-        "nameEn": "Move a defender to the breach",
-        "nameZh": "亲自赶到缺口补防",
-        "system": "defense",
-        "tags": [
-          "dexterity",
-          "planning",
-          "risk"
-        ],
-        "summaryEn": "When fixed defenses cannot cover everything, the player becomes a mobile reserve.",
-        "summaryZh": "固定防线顾不过来时，玩家本人就是可以移动的最后一道补丁。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/defense-mobile-defender/",
-        "implementationEn": "The player fights as the king and directs troops during night battles, adding a mobile layer beyond fixed towers and walls.",
-        "implementationZh": "玩家作为国王在夜战中亲自攻击并指挥部队，能在固定塔和城墙之外补充机动防御。",
-        "observationEn": "System reference: The nighttime battlefield shows walls, stairs, troops and the player position. See the linked text source for the rules.",
-        "observationZh": "系统参考图：夜间战场可见城墙、阶梯、部队与玩家位置。",
-        "source": "https://store.steampowered.com/app/2239150/",
-        "sourceLabel": "Official store / developer documentation",
-        "image": "https://images.loopyhop.com/gameplayatlas/4442e8714fca13972304f642.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 5200,
-      "final": 5200,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 52.00",
-      "finalFormatted": "¥ 52.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 22597,
-      "negative": 949,
-      "total": 23546,
-      "positivePercent": 96,
-      "summaryLabel": "Overwhelmingly Positive"
-    },
-    "players": {
-      "avgPlayers30d": 684,
-      "peakPlayers30d": 2151,
-      "currentPlayers": 321,
-      "ccuYesterdayPeak": 401,
-      "ownersEstimate": "1,000,000 .. 2,000,000"
-    },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "enter-the-gungeon",
@@ -13226,13 +13005,102 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 676,
+      "avgPlayers30d": 678,
       "peakPlayers30d": 1131,
-      "currentPlayers": 615,
+      "currentPlayers": 730,
       "ccuYesterdayPeak": 720,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
+  },
+  {
+    "slug": "thronefall",
+    "name": "Thronefall",
+    "nameZh": "王权陨落",
+    "steamAppId": 2239150,
+    "steamUrl": "https://store.steampowered.com/app/2239150/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2239150/header.jpg",
+    "systems": [
+      "defense"
+    ],
+    "tags": [
+      "economy",
+      "planning",
+      "risk",
+      "dexterity"
+    ],
+    "mechanicCount": 2,
+    "mechanics": [
+      {
+        "id": "defense-day-night-investment",
+        "nameEn": "Invest by day, defend by night",
+        "nameZh": "白天投资，夜晚验收",
+        "system": "defense",
+        "tags": [
+          "economy",
+          "planning",
+          "risk"
+        ],
+        "summaryEn": "Each safe period asks whether to earn more tomorrow or survive more safely tonight.",
+        "summaryZh": "每次安全期都在决定：今天多赚钱，还是今晚更安全。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/defense-day-night-investment/",
+        "implementationEn": "Build by day and defend alongside troops at night. Economic buildings such as houses and mines provide morning income if they survive.",
+        "implementationZh": "白天建设，夜晚亲自与军队防守；房屋、矿场等经济建筑只有存活到早晨，才会继续带来金币。",
+        "observationEn": "System reference: The nighttime battlefield shows walls, stairs, troops and the player position. See the linked text source for the rules.",
+        "observationZh": "系统参考图：夜间战场可见城墙、阶梯、部队与玩家位置。",
+        "source": "https://store.steampowered.com/app/2239150/",
+        "sourceLabel": "Official store / developer documentation",
+        "image": "https://images.loopyhop.com/gameplayatlas/4442e8714fca13972304f642.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "defense-mobile-defender",
+        "nameEn": "Move a defender to the breach",
+        "nameZh": "亲自赶到缺口补防",
+        "system": "defense",
+        "tags": [
+          "dexterity",
+          "planning",
+          "risk"
+        ],
+        "summaryEn": "When fixed defenses cannot cover everything, the player becomes a mobile reserve.",
+        "summaryZh": "固定防线顾不过来时，玩家本人就是可以移动的最后一道补丁。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/defense-mobile-defender/",
+        "implementationEn": "The player fights as the king and directs troops during night battles, adding a mobile layer beyond fixed towers and walls.",
+        "implementationZh": "玩家作为国王在夜战中亲自攻击并指挥部队，能在固定塔和城墙之外补充机动防御。",
+        "observationEn": "System reference: The nighttime battlefield shows walls, stairs, troops and the player position. See the linked text source for the rules.",
+        "observationZh": "系统参考图：夜间战场可见城墙、阶梯、部队与玩家位置。",
+        "source": "https://store.steampowered.com/app/2239150/",
+        "sourceLabel": "Official store / developer documentation",
+        "image": "https://images.loopyhop.com/gameplayatlas/4442e8714fca13972304f642.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 5200,
+      "final": 5200,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 52.00",
+      "finalFormatted": "¥ 52.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 22597,
+      "negative": 949,
+      "total": 23546,
+      "positivePercent": 96,
+      "summaryLabel": "Overwhelmingly Positive"
+    },
+    "players": {
+      "avgPlayers30d": 664,
+      "peakPlayers30d": 2151,
+      "currentPlayers": 285,
+      "ccuYesterdayPeak": 401,
+      "ownersEstimate": "1,000,000 .. 2,000,000"
+    },
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "horizon-zero-dawn",
@@ -13316,13 +13184,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 563,
+      "avgPlayers30d": 568,
       "peakPlayers30d": 1276,
-      "currentPlayers": 408,
+      "currentPlayers": 862,
       "ccuYesterdayPeak": 702,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "potion-craft-alchemist-simulator",
@@ -13407,13 +13275,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 524,
+      "avgPlayers30d": 515,
       "peakPlayers30d": 1282,
-      "currentPlayers": 384,
+      "currentPlayers": 467,
       "ccuYesterdayPeak": 446,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "dragon-age-origins",
@@ -13566,13 +13434,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 432,
+      "avgPlayers30d": 434,
       "peakPlayers30d": 824,
-      "currentPlayers": 339,
+      "currentPlayers": 613,
       "ccuYesterdayPeak": 526,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "dishonored",
@@ -13632,13 +13500,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 410,
+      "avgPlayers30d": 412,
       "peakPlayers30d": 811,
-      "currentPlayers": 349,
+      "currentPlayers": 510,
       "ccuYesterdayPeak": 435,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "bejeweled-3",
@@ -13745,11 +13613,11 @@
     "players": {
       "avgPlayers30d": 384,
       "peakPlayers30d": 516,
-      "currentPlayers": 323,
+      "currentPlayers": 414,
       "ccuYesterdayPeak": 358,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "portal",
@@ -13809,13 +13677,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 363,
+      "avgPlayers30d": 366,
       "peakPlayers30d": 660,
-      "currentPlayers": 317,
+      "currentPlayers": 539,
       "ccuYesterdayPeak": 445,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "dune-imperium",
@@ -13895,13 +13763,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 342,
+      "avgPlayers30d": 343,
       "peakPlayers30d": 566,
-      "currentPlayers": 269,
+      "currentPlayers": 490,
       "ccuYesterdayPeak": 362,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "terraforming-mars",
@@ -13961,11 +13829,11 @@
     "players": {
       "avgPlayers30d": 322,
       "peakPlayers30d": 638,
-      "currentPlayers": 252,
+      "currentPlayers": 544,
       "ccuYesterdayPeak": 280,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "realm-grinder",
@@ -14027,11 +13895,11 @@
     "players": {
       "avgPlayers30d": 317,
       "peakPlayers30d": 463,
-      "currentPlayers": 255,
+      "currentPlayers": 323,
       "ccuYesterdayPeak": 374,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "chants-of-sennaar",
@@ -14091,13 +13959,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 299,
+      "avgPlayers30d": 308,
       "peakPlayers30d": 897,
-      "currentPlayers": 415,
+      "currentPlayers": 398,
       "ccuYesterdayPeak": 711,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "super-auto-pets",
@@ -14149,13 +14017,13 @@
     },
     "reviews": null,
     "players": {
-      "avgPlayers30d": 288,
+      "avgPlayers30d": 289,
       "peakPlayers30d": 379,
-      "currentPlayers": 290,
+      "currentPlayers": 327,
       "ccuYesterdayPeak": 297,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "spelunky-2",
@@ -14287,11 +14155,11 @@
     "players": {
       "avgPlayers30d": 247,
       "peakPlayers30d": 397,
-      "currentPlayers": 260,
+      "currentPlayers": 364,
       "ccuYesterdayPeak": 312,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "moonlighter",
@@ -14375,13 +14243,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 235,
+      "avgPlayers30d": 233,
       "peakPlayers30d": 536,
-      "currentPlayers": 186,
+      "currentPlayers": 250,
       "ccuYesterdayPeak": 205,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "holocure-save-the-fans",
@@ -14441,13 +14309,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 232,
+      "avgPlayers30d": 233,
       "peakPlayers30d": 379,
-      "currentPlayers": 231,
+      "currentPlayers": 204,
       "ccuYesterdayPeak": 285,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "we-were-here",
@@ -14507,13 +14375,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 210,
+      "avgPlayers30d": 212,
       "peakPlayers30d": 554,
-      "currentPlayers": 156,
+      "currentPlayers": 392,
       "ccuYesterdayPeak": 340,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "bayonetta",
@@ -14573,13 +14441,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 202,
+      "avgPlayers30d": 204,
       "peakPlayers30d": 392,
-      "currentPlayers": 163,
+      "currentPlayers": 204,
       "ccuYesterdayPeak": 207,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "ori-and-the-blind-forest",
@@ -14665,13 +14533,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 195,
+      "avgPlayers30d": 197,
       "peakPlayers30d": 652,
-      "currentPlayers": 168,
+      "currentPlayers": 82,
       "ccuYesterdayPeak": 272,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "into-the-breach",
@@ -14756,11 +14624,11 @@
     "players": {
       "avgPlayers30d": 182,
       "peakPlayers30d": 291,
-      "currentPlayers": 165,
+      "currentPlayers": 216,
       "ccuYesterdayPeak": 230,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "the-witness",
@@ -14820,13 +14688,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 178,
+      "avgPlayers30d": 177,
       "peakPlayers30d": 364,
-      "currentPlayers": 107,
+      "currentPlayers": 157,
       "ccuYesterdayPeak": 146,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "tunic",
@@ -14886,13 +14754,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 178,
+      "avgPlayers30d": 177,
       "peakPlayers30d": 365,
-      "currentPlayers": 119,
+      "currentPlayers": 205,
       "ccuYesterdayPeak": 65,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "rogue-legacy-2",
@@ -14976,13 +14844,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 159,
+      "avgPlayers30d": 161,
       "peakPlayers30d": 344,
-      "currentPlayers": 142,
+      "currentPlayers": 229,
       "ccuYesterdayPeak": 213,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "baba-is-you",
@@ -15044,11 +14912,11 @@
     "players": {
       "avgPlayers30d": 158,
       "peakPlayers30d": 252,
-      "currentPlayers": 137,
+      "currentPlayers": 200,
       "ccuYesterdayPeak": 169,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "root",
@@ -15106,79 +14974,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 145,
+      "avgPlayers30d": 146,
       "peakPlayers30d": 309,
-      "currentPlayers": 177,
+      "currentPlayers": 207,
       "ccuYesterdayPeak": 90,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
-  },
-  {
-    "slug": "beholder",
-    "name": "Beholder",
-    "nameZh": "旁观者",
-    "steamAppId": 475550,
-    "steamUrl": "https://store.steampowered.com/app/475550/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/475550/header.jpg",
-    "systems": [
-      "relationships"
-    ],
-    "tags": [
-      "information",
-      "risk",
-      "narrative"
-    ],
-    "mechanicCount": 1,
-    "mechanics": [
-      {
-        "id": "relationships-secrets-leverage",
-        "nameEn": "Secrets as leverage",
-        "nameZh": "秘密与要挟筹码",
-        "system": "relationships",
-        "tags": [
-          "information",
-          "risk",
-          "narrative"
-        ],
-        "summaryEn": "Turn discovered secrets into resources to expose, exchange or retain.",
-        "summaryZh": "把搜集来的秘密变成公开、交换或保留的社会资源。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/relationships-secrets-leverage/",
-        "implementationEn": "The landlord gathers incriminating information by spying on tenants, then may report, blackmail for money or conceal it.",
-        "implementationZh": "房东监视租客并搜集违禁信息，可以举报，也可以用秘密勒索金钱或选择隐瞒。",
-        "observationEn": "Inspect the profile, incriminating information and blackmail-letter option together; this is not evidence of a successful payment.",
-        "observationZh": "观察人物档案、违禁信息和勒索信入口如何并列；图中不是已经成功收款的证明。",
-        "source": "https://store.steampowered.com/app/475550/Beholder/",
-        "sourceLabel": "Developer / store",
-        "image": "https://images.loopyhop.com/gameplayatlas/6a0ddfe72a1051dcf74a08ec.jpg",
-        "imageKind": "mechanic"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 5600,
-      "final": 5600,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 56.00",
-      "finalFormatted": "¥ 56.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 21622,
-      "negative": 1905,
-      "total": 23527,
-      "positivePercent": 92,
-      "summaryLabel": "Very Positive"
-    },
-    "players": {
-      "avgPlayers30d": 127,
-      "peakPlayers30d": 392,
-      "currentPlayers": 45,
-      "ccuYesterdayPeak": 118,
-      "ownersEstimate": "1,000,000 .. 2,000,000"
-    },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "neon-white",
@@ -15262,13 +15064,79 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 123,
+      "avgPlayers30d": 124,
       "peakPlayers30d": 247,
-      "currentPlayers": 117,
+      "currentPlayers": 164,
       "ccuYesterdayPeak": 221,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
+  },
+  {
+    "slug": "beholder",
+    "name": "Beholder",
+    "nameZh": "旁观者",
+    "steamAppId": 475550,
+    "steamUrl": "https://store.steampowered.com/app/475550/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/475550/header.jpg",
+    "systems": [
+      "relationships"
+    ],
+    "tags": [
+      "information",
+      "risk",
+      "narrative"
+    ],
+    "mechanicCount": 1,
+    "mechanics": [
+      {
+        "id": "relationships-secrets-leverage",
+        "nameEn": "Secrets as leverage",
+        "nameZh": "秘密与要挟筹码",
+        "system": "relationships",
+        "tags": [
+          "information",
+          "risk",
+          "narrative"
+        ],
+        "summaryEn": "Turn discovered secrets into resources to expose, exchange or retain.",
+        "summaryZh": "把搜集来的秘密变成公开、交换或保留的社会资源。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/relationships-secrets-leverage/",
+        "implementationEn": "The landlord gathers incriminating information by spying on tenants, then may report, blackmail for money or conceal it.",
+        "implementationZh": "房东监视租客并搜集违禁信息，可以举报，也可以用秘密勒索金钱或选择隐瞒。",
+        "observationEn": "Inspect the profile, incriminating information and blackmail-letter option together; this is not evidence of a successful payment.",
+        "observationZh": "观察人物档案、违禁信息和勒索信入口如何并列；图中不是已经成功收款的证明。",
+        "source": "https://store.steampowered.com/app/475550/Beholder/",
+        "sourceLabel": "Developer / store",
+        "image": "https://images.loopyhop.com/gameplayatlas/6a0ddfe72a1051dcf74a08ec.jpg",
+        "imageKind": "mechanic"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 5600,
+      "final": 5600,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 56.00",
+      "finalFormatted": "¥ 56.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 21622,
+      "negative": 1905,
+      "total": 23527,
+      "positivePercent": 92,
+      "summaryLabel": "Very Positive"
+    },
+    "players": {
+      "avgPlayers30d": 123,
+      "peakPlayers30d": 392,
+      "currentPlayers": 118,
+      "ccuYesterdayPeak": 118,
+      "ownersEstimate": "1,000,000 .. 2,000,000"
+    },
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "shadow-tactics-blades-of-the-shogun",
@@ -15352,13 +15220,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 118,
+      "avgPlayers30d": 121,
       "peakPlayers30d": 330,
-      "currentPlayers": 143,
+      "currentPlayers": 87,
       "ccuYesterdayPeak": 258,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "orcs-must-die-3",
@@ -15418,13 +15286,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 117,
+      "avgPlayers30d": 116,
       "peakPlayers30d": 330,
-      "currentPlayers": 84,
+      "currentPlayers": 141,
       "ccuYesterdayPeak": 128,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "backpack-hero",
@@ -15508,11 +15376,11 @@
     "players": {
       "avgPlayers30d": 115,
       "peakPlayers30d": 161,
-      "currentPlayers": 135,
+      "currentPlayers": 126,
       "ccuYesterdayPeak": 133,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "return-of-the-obra-dinn",
@@ -15574,11 +15442,11 @@
     "players": {
       "avgPlayers30d": 113,
       "peakPlayers30d": 198,
-      "currentPlayers": 93,
+      "currentPlayers": 126,
       "ccuYesterdayPeak": 113,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "pentiment",
@@ -15683,13 +15551,79 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 107,
+      "avgPlayers30d": 109,
       "peakPlayers30d": 309,
-      "currentPlayers": 86,
+      "currentPlayers": 108,
       "ccuYesterdayPeak": 115,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
+  },
+  {
+    "slug": "tetris-effect-connected",
+    "name": "Tetris Effect: Connected",
+    "nameZh": "俄罗斯方块效应：连接",
+    "steamAppId": 1003590,
+    "steamUrl": "https://store.steampowered.com/app/1003590/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003590/header.jpg",
+    "systems": [
+      "matching"
+    ],
+    "tags": [
+      "planning",
+      "spatial",
+      "optimization"
+    ],
+    "mechanicCount": 1,
+    "mechanics": [
+      {
+        "id": "matching-complete-lines",
+        "nameEn": "Complete a line to reclaim space",
+        "nameZh": "填满整行来释放空间",
+        "system": "matching",
+        "tags": [
+          "planning",
+          "spatial",
+          "optimization"
+        ],
+        "summaryEn": "Placed shapes consume room; completing a line returns that room to the player.",
+        "summaryZh": "落下或放入的形状占地方，凑满一行才能把空间拿回来。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/matching-complete-lines/",
+        "implementationEn": "Move and rotate falling pieces to complete horizontal lines; Zone can suspend time to accumulate additional line clears.",
+        "implementationZh": "通过移动、旋转下落方块填满横行；Zone还能暂时停住时间，积累额外的消行。",
+        "observationEn": "System reference: The falling-block board, score and timing information share the screen. See the linked text source for the rules.",
+        "observationZh": "系统参考图：下落方块盘面、计分与计时信息同屏显示。",
+        "source": "https://www.tetriseffect.game/",
+        "sourceLabel": "Official game website — Enhance",
+        "image": "https://images.loopyhop.com/gameplayatlas/459fccf5dd7e2fec1fd988b9.webp",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 11600,
+      "final": 11600,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 116.00",
+      "finalFormatted": "¥ 116.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 8077,
+      "negative": 464,
+      "total": 8541,
+      "positivePercent": 95,
+      "summaryLabel": "Overwhelmingly Positive"
+    },
+    "players": {
+      "avgPlayers30d": 107,
+      "peakPlayers30d": 202,
+      "currentPlayers": 155,
+      "ccuYesterdayPeak": 122,
+      "ownersEstimate": "500,000 .. 1,000,000"
+    },
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "monster-train",
@@ -15911,77 +15845,11 @@
     "players": {
       "avgPlayers30d": 106,
       "peakPlayers30d": 175,
-      "currentPlayers": 116,
+      "currentPlayers": 99,
       "ccuYesterdayPeak": 139,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
-  },
-  {
-    "slug": "tetris-effect-connected",
-    "name": "Tetris Effect: Connected",
-    "nameZh": "俄罗斯方块效应：连接",
-    "steamAppId": 1003590,
-    "steamUrl": "https://store.steampowered.com/app/1003590/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1003590/header.jpg",
-    "systems": [
-      "matching"
-    ],
-    "tags": [
-      "planning",
-      "spatial",
-      "optimization"
-    ],
-    "mechanicCount": 1,
-    "mechanics": [
-      {
-        "id": "matching-complete-lines",
-        "nameEn": "Complete a line to reclaim space",
-        "nameZh": "填满整行来释放空间",
-        "system": "matching",
-        "tags": [
-          "planning",
-          "spatial",
-          "optimization"
-        ],
-        "summaryEn": "Placed shapes consume room; completing a line returns that room to the player.",
-        "summaryZh": "落下或放入的形状占地方，凑满一行才能把空间拿回来。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/matching-complete-lines/",
-        "implementationEn": "Move and rotate falling pieces to complete horizontal lines; Zone can suspend time to accumulate additional line clears.",
-        "implementationZh": "通过移动、旋转下落方块填满横行；Zone还能暂时停住时间，积累额外的消行。",
-        "observationEn": "System reference: The falling-block board, score and timing information share the screen. See the linked text source for the rules.",
-        "observationZh": "系统参考图：下落方块盘面、计分与计时信息同屏显示。",
-        "source": "https://www.tetriseffect.game/",
-        "sourceLabel": "Official game website — Enhance",
-        "image": "https://images.loopyhop.com/gameplayatlas/459fccf5dd7e2fec1fd988b9.webp",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 11600,
-      "final": 11600,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 116.00",
-      "finalFormatted": "¥ 116.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 8077,
-      "negative": 464,
-      "total": 8541,
-      "positivePercent": 95,
-      "summaryLabel": "Overwhelmingly Positive"
-    },
-    "players": {
-      "avgPlayers30d": 106,
-      "peakPlayers30d": 202,
-      "currentPlayers": 138,
-      "ccuYesterdayPeak": 122,
-      "ownersEstimate": "500,000 .. 1,000,000"
-    },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "carcassonne-tiles-tactics",
@@ -16039,13 +15907,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 95,
+      "avgPlayers30d": 94,
       "peakPlayers30d": 188,
-      "currentPlayers": 66,
+      "currentPlayers": 111,
       "ccuYesterdayPeak": 64,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "super-meat-boy",
@@ -16152,13 +16020,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 90,
+      "avgPlayers30d": 91,
       "peakPlayers30d": 212,
-      "currentPlayers": 66,
+      "currentPlayers": 123,
       "ccuYesterdayPeak": 115,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "keep-talking-and-nobody-explodes",
@@ -16218,13 +16086,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 85,
+      "avgPlayers30d": 86,
       "peakPlayers30d": 217,
-      "currentPlayers": 99,
+      "currentPlayers": 186,
       "ccuYesterdayPeak": 84,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "cooking-simulator",
@@ -16310,11 +16178,11 @@
     "players": {
       "avgPlayers30d": 80,
       "peakPlayers30d": 181,
-      "currentPlayers": 58,
+      "currentPlayers": 91,
       "ccuYesterdayPeak": 121,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "the-talos-principle",
@@ -16376,11 +16244,11 @@
     "players": {
       "avgPlayers30d": 79,
       "peakPlayers30d": 162,
-      "currentPlayers": 53,
+      "currentPlayers": 118,
       "ccuYesterdayPeak": 101,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "thief",
@@ -16486,13 +16354,13 @@
       "summaryLabel": "Mostly Positive"
     },
     "players": {
-      "avgPlayers30d": 73,
+      "avgPlayers30d": 74,
       "peakPlayers30d": 172,
-      "currentPlayers": 37,
+      "currentPlayers": 117,
       "ccuYesterdayPeak": 84,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "shattered-pixel-dungeon",
@@ -16552,13 +16420,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 72,
+      "avgPlayers30d": 73,
       "peakPlayers30d": 137,
-      "currentPlayers": 75,
+      "currentPlayers": 77,
       "ccuYesterdayPeak": 87,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "gears-tactics",
@@ -16665,11 +16533,11 @@
     "players": {
       "avgPlayers30d": 61,
       "peakPlayers30d": 160,
-      "currentPlayers": 51,
+      "currentPlayers": 81,
       "ccuYesterdayPeak": 61,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "synthetik-legion-rising",
@@ -16752,13 +16620,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 59,
+      "avgPlayers30d": 58,
       "peakPlayers30d": 135,
-      "currentPlayers": 46,
+      "currentPlayers": 62,
       "ccuYesterdayPeak": 22,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "wildfrost",
@@ -16841,11 +16709,11 @@
     "players": {
       "avgPlayers30d": 58,
       "peakPlayers30d": 95,
-      "currentPlayers": 48,
+      "currentPlayers": 58,
       "ccuYesterdayPeak": 56,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "dealers-life-2",
@@ -16928,13 +16796,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 53,
+      "avgPlayers30d": 54,
       "peakPlayers30d": 146,
-      "currentPlayers": 45,
+      "currentPlayers": 49,
       "ccuYesterdayPeak": 96,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "tyranny",
@@ -17020,11 +16888,11 @@
     "players": {
       "avgPlayers30d": 52,
       "peakPlayers30d": 131,
-      "currentPlayers": 32,
+      "currentPlayers": 68,
       "ccuYesterdayPeak": 81,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "va-11-hall-a-cyberpunk-bartender-action",
@@ -17108,12 +16976,12 @@
     },
     "players": {
       "avgPlayers30d": 50,
-      "peakPlayers30d": 99,
-      "currentPlayers": 55,
+      "peakPlayers30d": 107,
+      "currentPlayers": 71,
       "ccuYesterdayPeak": 81,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "armello",
@@ -17175,11 +17043,11 @@
     "players": {
       "avgPlayers30d": 50,
       "peakPlayers30d": 115,
-      "currentPlayers": 28,
+      "currentPlayers": 43,
       "ccuYesterdayPeak": 35,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "dicey-dungeons",
@@ -17241,11 +17109,11 @@
     "players": {
       "avgPlayers30d": 47,
       "peakPlayers30d": 83,
-      "currentPlayers": 40,
+      "currentPlayers": 50,
       "ccuYesterdayPeak": 35,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "sonic-all-stars-racing-transformed-collection",
@@ -17352,11 +17220,11 @@
     "players": {
       "avgPlayers30d": 46,
       "peakPlayers30d": 120,
-      "currentPlayers": 37,
+      "currentPlayers": 72,
       "ccuYesterdayPeak": 31,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "the-case-of-the-golden-idol",
@@ -17418,11 +17286,11 @@
     "players": {
       "avgPlayers30d": 42,
       "peakPlayers30d": 84,
-      "currentPlayers": 48,
+      "currentPlayers": 55,
       "ccuYesterdayPeak": 56,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "bread-fred",
@@ -17484,11 +17352,11 @@
     "players": {
       "avgPlayers30d": 41,
       "peakPlayers30d": 115,
-      "currentPlayers": 43,
+      "currentPlayers": 104,
       "ccuYesterdayPeak": 65,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "defense-grid-the-awakening",
@@ -17573,11 +17441,11 @@
     "players": {
       "avgPlayers30d": 40,
       "peakPlayers30d": 82,
-      "currentPlayers": 32,
+      "currentPlayers": 66,
       "ccuYesterdayPeak": 25,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "rogue-legacy",
@@ -17639,11 +17507,77 @@
     "players": {
       "avgPlayers30d": 38,
       "peakPlayers30d": 105,
-      "currentPlayers": 28,
+      "currentPlayers": 62,
       "ccuYesterdayPeak": 83,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
+  },
+  {
+    "slug": "trine-2",
+    "name": "Trine 2",
+    "nameZh": "三位一体2",
+    "steamAppId": 35720,
+    "steamUrl": "https://store.steampowered.com/app/35720/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35720/header.jpg",
+    "systems": [
+      "cooperation"
+    ],
+    "tags": [
+      "cooperation",
+      "planning",
+      "creativity"
+    ],
+    "mechanicCount": 1,
+    "mechanics": [
+      {
+        "id": "cooperation-complementary-abilities",
+        "nameEn": "Combine different character abilities",
+        "nameZh": "角色能力互补",
+        "system": "cooperation",
+        "tags": [
+          "cooperation",
+          "planning",
+          "creativity"
+        ],
+        "summaryEn": "Different strengths make the order of teamwork more important than individual power.",
+        "summaryZh": "每个人擅长不同事情，搭配顺序比谁单独最强更重要。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/cooperation-complementary-abilities/",
+        "implementationEn": "The wizard conjures boxes and planks, the knight tackles obstacles, and the thief uses rope and arrows; players can switch alone or share roles in co-op.",
+        "implementationZh": "法师召唤箱子与木板，骑士处理正面障碍，盗贼使用绳索和弓箭；玩家可单人切换或多人分别操作。",
+        "observationEn": "Notice the character on the left and the giant frog forming a horizontal obstacle; this level reference does not show all three abilities at once.",
+        "observationZh": "观察左侧角色与右侧巨蛙形成的横向障碍；这是关卡环境参考，并未同时展示三种角色能力。",
+        "source": "https://store.steampowered.com/app/35720/",
+        "sourceLabel": "Official Steam store",
+        "image": "https://images.loopyhop.com/gameplayatlas/c5ae093f3f5bef07f97229c4.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 6800,
+      "final": 6800,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 68.00",
+      "finalFormatted": "¥ 68.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 14571,
+      "negative": 740,
+      "total": 15311,
+      "positivePercent": 95,
+      "summaryLabel": "Overwhelmingly Positive"
+    },
+    "players": {
+      "avgPlayers30d": 37,
+      "peakPlayers30d": 151,
+      "currentPlayers": 98,
+      "ccuYesterdayPeak": 49,
+      "ownersEstimate": "2,000,000 .. 5,000,000"
+    },
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "d-d-lords-of-waterdeep",
@@ -17703,11 +17637,11 @@
     "players": {
       "avgPlayers30d": 34,
       "peakPlayers30d": 78,
-      "currentPlayers": 35,
+      "currentPlayers": 57,
       "ccuYesterdayPeak": 21,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "sunless-sea",
@@ -17769,11 +17703,11 @@
     "players": {
       "avgPlayers30d": 32,
       "peakPlayers30d": 59,
-      "currentPlayers": 24,
+      "currentPlayers": 50,
       "ccuYesterdayPeak": 30,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "niche-a-genetics-survival-game",
@@ -17880,11 +17814,11 @@
     "players": {
       "avgPlayers30d": 30,
       "peakPlayers30d": 81,
-      "currentPlayers": 36,
+      "currentPlayers": 37,
       "ccuYesterdayPeak": 41,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "sable",
@@ -17969,11 +17903,11 @@
     "players": {
       "avgPlayers30d": 30,
       "peakPlayers30d": 85,
-      "currentPlayers": 14,
+      "currentPlayers": 33,
       "ccuYesterdayPeak": 35,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "428-shibuya-scramble",
@@ -18035,11 +17969,11 @@
     "players": {
       "avgPlayers30d": 29,
       "peakPlayers30d": 89,
-      "currentPlayers": 34,
+      "currentPlayers": 10,
       "ccuYesterdayPeak": 55,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "metal-hellsinger",
@@ -18123,13 +18057,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 26,
+      "avgPlayers30d": 27,
       "peakPlayers30d": 76,
-      "currentPlayers": 16,
+      "currentPlayers": 38,
       "ccuYesterdayPeak": 49,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "patricks-parabox",
@@ -18191,11 +18125,11 @@
     "players": {
       "avgPlayers30d": 23,
       "peakPlayers30d": 46,
-      "currentPlayers": 17,
+      "currentPlayers": 22,
       "ccuYesterdayPeak": 21,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "offworld-trading-company",
@@ -18278,13 +18212,13 @@
       "summaryLabel": "Mostly Positive"
     },
     "players": {
-      "avgPlayers30d": 22,
+      "avgPlayers30d": 21,
       "peakPlayers30d": 394,
-      "currentPlayers": 13,
+      "currentPlayers": 22,
       "ccuYesterdayPeak": 5,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "dungeon-warfare",
@@ -18346,11 +18280,11 @@
     "players": {
       "avgPlayers30d": 20,
       "peakPlayers30d": 63,
-      "currentPlayers": 12,
+      "currentPlayers": 17,
       "ccuYesterdayPeak": 17,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "trials-rising",
@@ -18412,11 +18346,11 @@
     "players": {
       "avgPlayers30d": 20,
       "peakPlayers30d": 37,
-      "currentPlayers": 17,
+      "currentPlayers": 19,
       "ccuYesterdayPeak": 22,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "mass-effect-2-2010-edition",
@@ -18478,11 +18412,11 @@
     "players": {
       "avgPlayers30d": 19,
       "peakPlayers30d": 46,
-      "currentPlayers": 14,
+      "currentPlayers": 38,
       "ccuYesterdayPeak": 16,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "apico",
@@ -18567,11 +18501,11 @@
     "players": {
       "avgPlayers30d": 16,
       "peakPlayers30d": 34,
-      "currentPlayers": 14,
+      "currentPlayers": 27,
       "ccuYesterdayPeak": 18,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "sanctum-2",
@@ -18655,13 +18589,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 16,
+      "avgPlayers30d": 15,
       "peakPlayers30d": 364,
-      "currentPlayers": 4,
+      "currentPlayers": 18,
       "ccuYesterdayPeak": 6,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "braid-anniversary-edition",
@@ -18723,11 +18657,11 @@
     "players": {
       "avgPlayers30d": 14,
       "peakPlayers30d": 39,
-      "currentPlayers": 10,
+      "currentPlayers": 11,
       "ccuYesterdayPeak": 4,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "lovers-in-a-dangerous-spacetime",
@@ -18789,11 +18723,11 @@
     "players": {
       "avgPlayers30d": 14,
       "peakPlayers30d": 42,
-      "currentPlayers": 19,
+      "currentPlayers": 25,
       "ccuYesterdayPeak": 6,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "transistor",
@@ -18855,11 +18789,11 @@
     "players": {
       "avgPlayers30d": 14,
       "peakPlayers30d": 37,
-      "currentPlayers": 14,
+      "currentPlayers": 19,
       "ccuYesterdayPeak": 19,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "recettear-an-item-shops-tale",
@@ -18968,11 +18902,11 @@
     "players": {
       "avgPlayers30d": 13,
       "peakPlayers30d": 29,
-      "currentPlayers": 12,
+      "currentPlayers": 24,
       "ccuYesterdayPeak": 14,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "poker-quest",
@@ -19032,11 +18966,11 @@
     "players": {
       "avgPlayers30d": 13,
       "peakPlayers30d": 27,
-      "currentPlayers": 11,
+      "currentPlayers": 13,
       "ccuYesterdayPeak": 19,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "twelve-minutes",
@@ -19098,11 +19032,11 @@
     "players": {
       "avgPlayers30d": 13,
       "peakPlayers30d": 38,
-      "currentPlayers": 7,
+      "currentPlayers": 10,
       "ccuYesterdayPeak": 27,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "race-for-the-galaxy",
@@ -19162,11 +19096,11 @@
     "players": {
       "avgPlayers30d": 12,
       "peakPlayers30d": 26,
-      "currentPlayers": 8,
+      "currentPlayers": 9,
       "ccuYesterdayPeak": 5,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "spin-rhythm-xd",
@@ -19228,11 +19162,11 @@
     "players": {
       "avgPlayers30d": 12,
       "peakPlayers30d": 30,
-      "currentPlayers": 12,
+      "currentPlayers": 26,
       "ccuYesterdayPeak": 19,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "jusant",
@@ -19292,13 +19226,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 9,
+      "avgPlayers30d": 10,
       "peakPlayers30d": 28,
-      "currentPlayers": 6,
+      "currentPlayers": 19,
       "ccuYesterdayPeak": 6,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "vvvvvv",
@@ -19364,7 +19298,7 @@
       "ccuYesterdayPeak": 6,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "grindstone",
@@ -19426,11 +19360,11 @@
     "players": {
       "avgPlayers30d": 6,
       "peakPlayers30d": 12,
-      "currentPlayers": 3,
+      "currentPlayers": 9,
       "ccuYesterdayPeak": 8,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "triple-town",
@@ -19492,11 +19426,11 @@
     "players": {
       "avgPlayers30d": 6,
       "peakPlayers30d": 15,
-      "currentPlayers": 5,
+      "currentPlayers": 9,
       "ccuYesterdayPeak": 7,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "oxenfree",
@@ -19603,11 +19537,11 @@
     "players": {
       "avgPlayers30d": 5,
       "peakPlayers30d": 13,
-      "currentPlayers": 9,
+      "currentPlayers": 8,
       "ccuYesterdayPeak": 5,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "sagrada",
@@ -19693,7 +19627,7 @@
       "ccuYesterdayPeak": 6,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "taiji",
@@ -19755,11 +19689,11 @@
     "players": {
       "avgPlayers30d": 4,
       "peakPlayers30d": 11,
-      "currentPlayers": 2,
+      "currentPlayers": 4,
       "ccuYesterdayPeak": 7,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "mark-of-the-ninja",
@@ -19821,11 +19755,11 @@
     "players": {
       "avgPlayers30d": 3,
       "peakPlayers30d": 13,
-      "currentPlayers": 1,
+      "currentPlayers": 3,
       "ccuYesterdayPeak": 2,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "paper-trail",
@@ -19887,11 +19821,11 @@
     "players": {
       "avgPlayers30d": 3,
       "peakPlayers30d": 13,
-      "currentPlayers": 1,
+      "currentPlayers": 3,
       "ccuYesterdayPeak": 1,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "bit-trip-runner",
@@ -19953,11 +19887,11 @@
     "players": {
       "avgPlayers30d": 2,
       "peakPlayers30d": 8,
-      "currentPlayers": 3,
+      "currentPlayers": 0,
       "ccuYesterdayPeak": 2,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "journey-of-greed",
@@ -20019,11 +19953,11 @@
     "players": {
       "avgPlayers30d": 2,
       "peakPlayers30d": 8,
-      "currentPlayers": 4,
+      "currentPlayers": 1,
       "ccuYesterdayPeak": 1,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "roll-for-the-galaxy",
@@ -20083,11 +20017,11 @@
     "players": {
       "avgPlayers30d": 2,
       "peakPlayers30d": 7,
-      "currentPlayers": 0,
+      "currentPlayers": 1,
       "ccuYesterdayPeak": 3,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "threes",
@@ -20149,11 +20083,11 @@
     "players": {
       "avgPlayers30d": 2,
       "peakPlayers30d": 5,
-      "currentPlayers": 2,
+      "currentPlayers": 6,
       "ccuYesterdayPeak": 5,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "frozen-synapse",
@@ -20239,11 +20173,11 @@
     "players": {
       "avgPlayers30d": 1,
       "peakPlayers30d": 4,
-      "currentPlayers": 1,
+      "currentPlayers": 2,
       "ccuYesterdayPeak": 2,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "save-room-organization-puzzle",
@@ -20305,11 +20239,77 @@
     "players": {
       "avgPlayers30d": 1,
       "peakPlayers30d": 4,
-      "currentPlayers": 2,
+      "currentPlayers": 0,
       "ccuYesterdayPeak": 0,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
+  },
+  {
+    "slug": "the-bridge",
+    "name": "The Bridge",
+    "nameZh": "桥",
+    "steamAppId": 204240,
+    "steamUrl": "https://store.steampowered.com/app/204240/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204240/header.jpg",
+    "systems": [
+      "puzzles"
+    ],
+    "tags": [
+      "spatial",
+      "dexterity",
+      "planning"
+    ],
+    "mechanicCount": 1,
+    "mechanics": [
+      {
+        "id": "puzzles-gravity",
+        "nameEn": "Changing gravity direction",
+        "nameZh": "重力方向切换",
+        "system": "puzzles",
+        "tags": [
+          "spatial",
+          "dexterity",
+          "planning"
+        ],
+        "summaryEn": "Redefine down to turn obstacles into footholds.",
+        "summaryZh": "重新定义下方，把障碍变成落脚点。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/puzzles-gravity/",
+        "implementationEn": "Players rotate the environment to manipulate gravity, turning architecture, hazards and character positions into a physics puzzle.",
+        "implementationZh": "玩家旋转场景改变重力方向，建筑、危险物与角色位置共同参与物理谜题。",
+        "observationEn": "Observe the character, spheres and sloped passages to predict what slides first after rotation; only one state is shown.",
+        "observationZh": "观察人物、圆球与倾斜通道的相对位置，推想旋转后谁会先滑落；本图只展示一个状态。",
+        "source": "https://store.steampowered.com/app/204240/",
+        "sourceLabel": "Official Steam store",
+        "image": "https://images.loopyhop.com/gameplayatlas/9b83ec083b967d6f5667981c.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 3600,
+      "final": 3600,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 36.00",
+      "finalFormatted": "¥ 36.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 3010,
+      "negative": 416,
+      "total": 3426,
+      "positivePercent": 88,
+      "summaryLabel": "Very Positive"
+    },
+    "players": {
+      "avgPlayers30d": 1,
+      "peakPlayers30d": 4,
+      "currentPlayers": 2,
+      "ccuYesterdayPeak": 1,
+      "ownersEstimate": "200,000 .. 500,000"
+    },
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "the-gardens-between",
@@ -20371,11 +20371,11 @@
     "players": {
       "avgPlayers30d": 1,
       "peakPlayers30d": 3,
-      "currentPlayers": 1,
+      "currentPlayers": 0,
       "ccuYesterdayPeak": 0,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "canabalt",
@@ -20459,11 +20459,11 @@
     "players": {
       "avgPlayers30d": 0,
       "peakPlayers30d": 2,
-      "currentPlayers": 0,
+      "currentPlayers": 1,
       "ccuYesterdayPeak": 0,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "graze-counter-gm",
@@ -20529,7 +20529,7 @@
       "ccuYesterdayPeak": 0,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "tengami",
@@ -20595,7 +20595,7 @@
       "ccuYesterdayPeak": 0,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "rhythm-doctor",
@@ -20679,11 +20679,11 @@
     "players": {
       "avgPlayers30d": null,
       "peakPlayers30d": null,
-      "currentPlayers": 94,
+      "currentPlayers": 59,
       "ccuYesterdayPeak": 114,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "heavens-vault",
@@ -20745,11 +20745,11 @@
     "players": {
       "avgPlayers30d": null,
       "peakPlayers30d": null,
-      "currentPlayers": 9,
+      "currentPlayers": 12,
       "ccuYesterdayPeak": 8,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "muse-dash",
@@ -20811,11 +20811,11 @@
     "players": {
       "avgPlayers30d": null,
       "peakPlayers30d": null,
-      "currentPlayers": 647,
+      "currentPlayers": 320,
       "ccuYesterdayPeak": 998,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "candy-crush-saga",
@@ -20951,7 +20951,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "teamfight-tactics",
@@ -21084,7 +21084,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "mario-kart-8-deluxe",
@@ -21197,7 +21197,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "rhythm-heaven-megamix",
@@ -21264,7 +21264,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "toon-blast",
@@ -21332,7 +21332,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "2048",
@@ -21377,7 +21377,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "blockudoku",
@@ -21422,7 +21422,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "gran-turismo-7",
@@ -21467,7 +21467,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "hill-climb-racing-2",
@@ -21512,7 +21512,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "homescapes",
@@ -21557,7 +21557,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "merge-dragons",
@@ -21602,7 +21602,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "pet-rescue-saga",
@@ -21647,7 +21647,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "ticket-to-ride-classic-edition",
@@ -21690,7 +21690,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   },
   {
     "slug": "two-dots",
@@ -21735,6 +21735,6 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-12T05:02:25.260Z"
+    "updatedAt": "2026-12-12T21:31:45.995Z"
   }
 ]
