@@ -127,13 +127,13 @@
       "summaryLabel": "Mostly Positive"
     },
     "players": {
-      "avgPlayers30d": 4551,
+      "avgPlayers30d": 4621,
       "peakPlayers30d": 22861,
-      "currentPlayers": 15575,
+      "currentPlayers": 7166,
       "ccuYesterdayPeak": 22431,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "green-hell",
@@ -257,13 +257,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 4200,
+      "avgPlayers30d": 4208,
       "peakPlayers30d": 12616,
-      "currentPlayers": 4773,
+      "currentPlayers": 1896,
       "ccuYesterdayPeak": 9864,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "astroneer",
@@ -323,13 +323,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2414,
+      "avgPlayers30d": 2491,
       "peakPlayers30d": 17185,
-      "currentPlayers": 11461,
+      "currentPlayers": 7504,
       "ccuYesterdayPeak": 15023,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "moonlighter",
@@ -413,13 +413,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 213,
+      "avgPlayers30d": 212,
       "peakPlayers30d": 426,
-      "currentPlayers": 218,
+      "currentPlayers": 194,
       "ccuYesterdayPeak": 255,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "crypt-of-the-necrodancer",
@@ -505,11 +505,11 @@
     "players": {
       "avgPlayers30d": 106,
       "peakPlayers30d": 240,
-      "currentPlayers": 149,
+      "currentPlayers": 126,
       "ccuYesterdayPeak": 165,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "brewmaster-beer-brewing-simulator",
@@ -571,11 +571,11 @@
     "players": {
       "avgPlayers30d": 11,
       "peakPlayers30d": 35,
-      "currentPlayers": 23,
+      "currentPlayers": 5,
       "ccuYesterdayPeak": 4,
       "ownersEstimate": "50,000 .. 100,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "gemcraft-chasing-shadows",
@@ -662,11 +662,11 @@
     "players": {
       "avgPlayers30d": 87,
       "peakPlayers30d": 149,
-      "currentPlayers": 89,
+      "currentPlayers": 119,
       "ccuYesterdayPeak": 105,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "slay-the-spire",
@@ -997,13 +997,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 5645,
+      "avgPlayers30d": 5648,
       "peakPlayers30d": 10432,
-      "currentPlayers": 6334,
+      "currentPlayers": 3705,
       "ccuYesterdayPeak": 9476,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "the-long-dark",
@@ -1220,13 +1220,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2961,
+      "avgPlayers30d": 2962,
       "peakPlayers30d": 5448,
-      "currentPlayers": 3869,
+      "currentPlayers": 2531,
       "ccuYesterdayPeak": 4091,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "planet-zoo",
@@ -1378,13 +1378,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1458,
+      "avgPlayers30d": 1455,
       "peakPlayers30d": 2710,
-      "currentPlayers": 1511,
+      "currentPlayers": 1087,
       "ccuYesterdayPeak": 1582,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "phoenix-wright-ace-attorney-trilogy",
@@ -1444,13 +1444,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 943,
+      "avgPlayers30d": 952,
       "peakPlayers30d": 3363,
-      "currentPlayers": 1960,
+      "currentPlayers": 1326,
       "ccuYesterdayPeak": 3278,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "desperados-iii",
@@ -1602,13 +1602,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 102,
+      "avgPlayers30d": 103,
       "peakPlayers30d": 241,
-      "currentPlayers": 171,
+      "currentPlayers": 93,
       "ccuYesterdayPeak": 132,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "viewfinder",
@@ -1670,11 +1670,11 @@
     "players": {
       "avgPlayers30d": 44,
       "peakPlayers30d": 163,
-      "currentPlayers": 74,
+      "currentPlayers": 64,
       "ccuYesterdayPeak": 87,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "invisible-inc",
@@ -1782,11 +1782,11 @@
     "players": {
       "avgPlayers30d": 20,
       "peakPlayers30d": 46,
-      "currentPlayers": 19,
+      "currentPlayers": 24,
       "ccuYesterdayPeak": 20,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "monster-hunter-world",
@@ -1870,13 +1870,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 9754,
+      "avgPlayers30d": 9774,
       "peakPlayers30d": 22556,
-      "currentPlayers": 12330,
+      "currentPlayers": 6055,
       "ccuYesterdayPeak": 21495,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "northgard",
@@ -1959,11 +1959,11 @@
     "players": {
       "avgPlayers30d": 990,
       "peakPlayers30d": 1801,
-      "currentPlayers": 1203,
+      "currentPlayers": 788,
       "ccuYesterdayPeak": 1430,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "gloomhaven",
@@ -2023,13 +2023,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 259,
+      "avgPlayers30d": 258,
       "peakPlayers30d": 528,
-      "currentPlayers": 213,
+      "currentPlayers": 258,
       "ccuYesterdayPeak": 132,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "deep-rock-galactic",
@@ -2298,13 +2298,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 8267,
+      "avgPlayers30d": 8306,
       "peakPlayers30d": 25544,
-      "currentPlayers": 9390,
+      "currentPlayers": 6083,
       "ccuYesterdayPeak": 12690,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "patrician-iv",
@@ -2409,129 +2409,13 @@
       "summaryLabel": "Mixed"
     },
     "players": {
-      "avgPlayers30d": 25,
+      "avgPlayers30d": 24,
       "peakPlayers30d": 58,
-      "currentPlayers": 30,
+      "currentPlayers": 17,
       "ccuYesterdayPeak": 41,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
-  },
-  {
-    "slug": "no-mans-sky",
-    "name": "No Man's Sky",
-    "nameZh": "无人深空",
-    "steamAppId": 275850,
-    "steamUrl": "https://store.steampowered.com/app/275850/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/header.jpg",
-    "systems": [
-      "gathering",
-      "incremental"
-    ],
-    "tags": [
-      "spatial",
-      "creativity",
-      "precision",
-      "economy",
-      "risk",
-      "optimization",
-      "planning",
-      "time"
-    ],
-    "mechanicCount": 3,
-    "mechanics": [
-      {
-        "id": "gathering-volumetric-excavation",
-        "nameEn": "Volumetric excavation",
-        "nameZh": "体积式挖掘",
-        "system": "gathering",
-        "tags": [
-          "spatial",
-          "creativity",
-          "precision"
-        ],
-        "summaryEn": "Resources occupy alterable terrain rather than a single interaction button.",
-        "summaryZh": "资源不是一个按钮，而是埋在可改变地形里的体积。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/gathering-volumetric-excavation/",
-        "implementationEn": "The Terrain Manipulator excavates buried resources and offers terrain-editing modes, changing the landscape while gathering.",
-        "implementationZh": "地形操纵器可以挖掘埋藏资源，并有多种地形编辑模式；开采同时改变地表。",
-        "observationEn": "Uneven planetary terrain and vegetation contextualize excavation. System reference, not a before-and-after comparison.",
-        "observationZh": "行星地表的起伏与资源植被构成挖掘环境。系统参考图，不是挖掘前后对照。",
-        "source": "https://www.nomanssky.com/atlas-rises-update/",
-        "sourceLabel": "Developer documentation",
-        "image": "https://images.loopyhop.com/gameplayatlas/9fa9c8bc9a6d0c3cdbd997dd.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "gathering-supply-mining",
-        "nameEn": "Gathering to sustain gathering",
-        "nameZh": "采集反哺续航",
-        "system": "gathering",
-        "tags": [
-          "economy",
-          "risk",
-          "optimization"
-        ],
-        "summaryEn": "Gather the supplies that keep the expedition itself running.",
-        "summaryZh": "途中补充继续采集所需的弹药、能源或生命。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/gathering-supply-mining/",
-        "implementationEn": "The Mining Beam needs energy and can be recharged with materials such as carbon, so gathering tools rely on resources found along the way.",
-        "implementationZh": "采矿光束需要能源，碳等材料可用于补充其能量；采集工具因此依赖沿途资源维持工作。",
-        "observationEn": "Harvestable vegetation and surface materials contextualize tool fuel. System reference; Mining Beam recharge is not shown.",
-        "observationZh": "可采集植被与地表资源是行星工具续航的物资背景。系统参考图，未显示采矿光束充能。",
-        "source": "https://nomanssky.fandom.com/wiki/Mining_Beam",
-        "sourceLabel": "Community game wiki",
-        "image": "https://images.loopyhop.com/gameplayatlas/9fa9c8bc9a6d0c3cdbd997dd.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "incremental-limited-team-dispatch",
-        "nameEn": "Dispatch limited teams for delayed rewards",
-        "nameZh": "派出有限队伍，等待任务回报",
-        "system": "incremental",
-        "tags": [
-          "planning",
-          "time",
-          "risk"
-        ],
-        "summaryEn": "A long task occupies a team, so its reward must be weighed against missed alternatives.",
-        "summaryZh": "长任务占住名额，更高奖励要和错过其他任务一起计算。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-limited-team-dispatch/",
-        "implementationEn": "Players assemble frigates for fleet expeditions, matching the fleet to the task and waiting for returns; expeditions can also send events requiring a response.",
-        "implementationZh": "玩家组织护卫舰远征，按任务需要组合舰队并等待回报；航程中还可能收到需要回应的事件。",
-        "observationEn": "System reference: A freighter fleet appears in space; the expedition-scheduling panel is not open. See the linked text source for the rules.",
-        "observationZh": "系统参考图：太空中可见货船舰队；派遣排期面板没有打开。",
-        "source": "https://www.nomanssky.com/orbital-update/",
-        "sourceLabel": "Official developer update",
-        "image": "https://images.loopyhop.com/gameplayatlas/c1ce29fae4cd5bd116c916bc.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 17500,
-      "final": 7000,
-      "discountPercent": 60,
-      "initialFormatted": "¥ 175.00",
-      "finalFormatted": "¥ 70.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 274072,
-      "negative": 50907,
-      "total": 324979,
-      "positivePercent": 84,
-      "summaryLabel": "Very Positive"
-    },
-    "players": {
-      "avgPlayers30d": 7645,
-      "peakPlayers30d": 12627,
-      "currentPlayers": 7587,
-      "ccuYesterdayPeak": 8249,
-      "ownersEstimate": "5,000,000 .. 10,000,000"
-    },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "melvor-idle",
@@ -2615,13 +2499,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2869,
+      "avgPlayers30d": 2867,
       "peakPlayers30d": 3687,
-      "currentPlayers": 2916,
+      "currentPlayers": 2282,
       "ccuYesterdayPeak": 3500,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "dredge",
@@ -2705,13 +2589,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 584,
+      "avgPlayers30d": 585,
       "peakPlayers30d": 1040,
-      "currentPlayers": 710,
+      "currentPlayers": 756,
       "ccuYesterdayPeak": 888,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "phantom-brigade",
@@ -2777,7 +2661,7 @@
       "ccuYesterdayPeak": 118,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "superliminal",
@@ -2839,11 +2723,11 @@
     "players": {
       "avgPlayers30d": 62,
       "peakPlayers30d": 156,
-      "currentPlayers": 77,
+      "currentPlayers": 66,
       "ccuYesterdayPeak": 121,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "rust",
@@ -2903,13 +2787,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 76596,
+      "avgPlayers30d": 76523,
       "peakPlayers30d": 136865,
-      "currentPlayers": 92220,
+      "currentPlayers": 57960,
       "ccuYesterdayPeak": 105140,
       "ownersEstimate": "50,000,000 .. 100,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "dead-cells",
@@ -3016,13 +2900,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 2026,
+      "avgPlayers30d": 2027,
       "peakPlayers30d": 4243,
-      "currentPlayers": 2374,
+      "currentPlayers": 1227,
       "ccuYesterdayPeak": 3785,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "coffee-talk",
@@ -3082,13 +2966,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 23,
+      "avgPlayers30d": 24,
       "peakPlayers30d": 52,
-      "currentPlayers": 32,
+      "currentPlayers": 43,
       "ccuYesterdayPeak": 23,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "touhou-luna-nights",
@@ -3150,77 +3034,11 @@
     "players": {
       "avgPlayers30d": 20,
       "peakPlayers30d": 63,
-      "currentPlayers": 33,
+      "currentPlayers": 26,
       "ccuYesterdayPeak": 33,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
-  },
-  {
-    "slug": "astrea-six-sided-oracles",
-    "name": "Astrea: Six-Sided Oracles",
-    "nameZh": "Astrea: Six-Sided Oracles",
-    "steamAppId": 1755830,
-    "steamUrl": "https://store.steampowered.com/app/1755830/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755830/header.jpg",
-    "systems": [
-      "deckbuilding"
-    ],
-    "tags": [
-      "randomness",
-      "planning",
-      "optimization"
-    ],
-    "mechanicCount": 1,
-    "mechanics": [
-      {
-        "id": "deckbuilding-dice-allocation",
-        "nameEn": "Allocating rolled outcomes",
-        "nameZh": "把掷出的结果分配给行动",
-        "system": "deckbuilding",
-        "tags": [
-          "randomness",
-          "planning",
-          "optimization"
-        ],
-        "summaryEn": "Roll first, then decide where each available result will do the most good.",
-        "summaryZh": "骰子先告诉你这回合有什么，再由你决定把它们用在哪里。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/deckbuilding-dice-allocation/",
-        "implementationEn": "Dice supply effects such as Purification and Corruption; choosing self or enemy as target changes their consequences.",
-        "implementationZh": "骰面提供净化或腐化等效果，玩家选择目标；净化与腐化作用在自己或敌人身上会产生不同后果。",
-        "observationEn": "System reference: Combatants, status icons and available dice share the screen. See the linked text source for the rules.",
-        "observationZh": "系统参考图：战斗角色、状态图标与待分配的骰子同屏显示。",
-        "source": "https://store.steampowered.com/app/1755830/",
-        "sourceLabel": "Official store",
-        "image": "https://images.loopyhop.com/gameplayatlas/0f07ca350c732b329b324b11.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 8600,
-      "final": 5160,
-      "discountPercent": 40,
-      "initialFormatted": "¥ 86.00",
-      "finalFormatted": "¥ 51.60",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 3793,
-      "negative": 336,
-      "total": 4129,
-      "positivePercent": 92,
-      "summaryLabel": "Very Positive"
-    },
-    "players": {
-      "avgPlayers30d": 17,
-      "peakPlayers30d": 35,
-      "currentPlayers": 14,
-      "ccuYesterdayPeak": 17,
-      "ownersEstimate": "100,000 .. 200,000"
-    },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "satisfactory",
@@ -3506,13 +3324,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 13775,
+      "avgPlayers30d": 13769,
       "peakPlayers30d": 25558,
-      "currentPlayers": 16133,
+      "currentPlayers": 13841,
       "ccuYesterdayPeak": 19102,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "vampire-survivors",
@@ -3595,13 +3413,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 2221,
-      "peakPlayers30d": 4302,
-      "currentPlayers": 4245,
+      "avgPlayers30d": 2237,
+      "peakPlayers30d": 4493,
+      "currentPlayers": 4076,
       "ccuYesterdayPeak": 4341,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "chained-together",
@@ -3661,13 +3479,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2236,
+      "avgPlayers30d": 2241,
       "peakPlayers30d": 9821,
-      "currentPlayers": 3045,
+      "currentPlayers": 954,
       "ccuYesterdayPeak": 8015,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "stardew-valley",
@@ -4447,13 +4265,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 43769,
+      "avgPlayers30d": 43719,
       "peakPlayers30d": 85037,
-      "currentPlayers": 39626,
+      "currentPlayers": 28382,
       "ccuYesterdayPeak": 61408,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "baldurs-gate-3",
@@ -4654,13 +4472,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 32439,
+      "avgPlayers30d": 32417,
       "peakPlayers30d": 58352,
-      "currentPlayers": 29513,
+      "currentPlayers": 28447,
       "ccuYesterdayPeak": 38292,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "project-zomboid",
@@ -4851,13 +4669,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 32014,
+      "avgPlayers30d": 31989,
       "peakPlayers30d": 56352,
-      "currentPlayers": 38313,
+      "currentPlayers": 30180,
       "ccuYesterdayPeak": 41918,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "valheim",
@@ -5217,13 +5035,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 27340,
+      "avgPlayers30d": 27163,
       "peakPlayers30d": 59546,
-      "currentPlayers": 21747,
+      "currentPlayers": 20290,
       "ccuYesterdayPeak": 30880,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "the-elder-scrolls-v-skyrim-special-edition",
@@ -5308,13 +5126,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 25404,
+      "avgPlayers30d": 25316,
       "peakPlayers30d": 43023,
-      "currentPlayers": 22301,
+      "currentPlayers": 23548,
       "ccuYesterdayPeak": 27755,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "rimworld",
@@ -5599,13 +5417,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 24755,
+      "avgPlayers30d": 24746,
       "peakPlayers30d": 38819,
-      "currentPlayers": 26032,
+      "currentPlayers": 19899,
       "ccuYesterdayPeak": 28901,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "dont-starve-together",
@@ -5735,13 +5553,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 24468,
+      "avgPlayers30d": 24448,
       "peakPlayers30d": 57631,
-      "currentPlayers": 22281,
+      "currentPlayers": 8535,
       "ccuYesterdayPeak": 43721,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "terraria",
@@ -5942,13 +5760,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 23416,
+      "avgPlayers30d": 23425,
       "peakPlayers30d": 42820,
-      "currentPlayers": 23214,
+      "currentPlayers": 17671,
       "ccuYesterdayPeak": 31183,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "elden-ring",
@@ -6078,13 +5896,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 19869,
+      "avgPlayers30d": 19865,
       "peakPlayers30d": 33325,
-      "currentPlayers": 19676,
+      "currentPlayers": 15908,
       "ccuYesterdayPeak": 24633,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "crusader-kings-iii",
@@ -6168,13 +5986,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 17955,
+      "avgPlayers30d": 17957,
       "peakPlayers30d": 35135,
-      "currentPlayers": 15432,
+      "currentPlayers": 12597,
       "ccuYesterdayPeak": 19443,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "age-of-empires-ii-definitive-edition",
@@ -6254,13 +6072,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 16415,
+      "avgPlayers30d": 16402,
       "peakPlayers30d": 25521,
-      "currentPlayers": 17019,
+      "currentPlayers": 14472,
       "ccuYesterdayPeak": 19781,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "factorio",
@@ -6569,13 +6387,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 13580,
+      "avgPlayers30d": 13551,
       "peakPlayers30d": 22884,
-      "currentPlayers": 13441,
+      "currentPlayers": 11464,
       "ccuYesterdayPeak": 15537,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "brotato",
@@ -6635,13 +6453,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 10691,
+      "avgPlayers30d": 10654,
       "peakPlayers30d": 22522,
-      "currentPlayers": 8752,
+      "currentPlayers": 4089,
       "ccuYesterdayPeak": 14024,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "bloons-td-6",
@@ -6724,13 +6542,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 9490,
+      "avgPlayers30d": 9523,
       "peakPlayers30d": 22073,
-      "currentPlayers": 9164,
+      "currentPlayers": 9945,
       "ccuYesterdayPeak": 10869,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "oxygen-not-included",
@@ -6883,13 +6701,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 8192,
+      "avgPlayers30d": 8198,
       "peakPlayers30d": 16180,
-      "currentPlayers": 7298,
+      "currentPlayers": 4248,
       "ccuYesterdayPeak": 10157,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "cookie-clicker",
@@ -7042,13 +6860,129 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 7948,
+      "avgPlayers30d": 7941,
       "peakPlayers30d": 9655,
-      "currentPlayers": 8184,
+      "currentPlayers": 7610,
       "ccuYesterdayPeak": 8199,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
+  },
+  {
+    "slug": "no-mans-sky",
+    "name": "No Man's Sky",
+    "nameZh": "无人深空",
+    "steamAppId": 275850,
+    "steamUrl": "https://store.steampowered.com/app/275850/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/header.jpg",
+    "systems": [
+      "gathering",
+      "incremental"
+    ],
+    "tags": [
+      "spatial",
+      "creativity",
+      "precision",
+      "economy",
+      "risk",
+      "optimization",
+      "planning",
+      "time"
+    ],
+    "mechanicCount": 3,
+    "mechanics": [
+      {
+        "id": "gathering-volumetric-excavation",
+        "nameEn": "Volumetric excavation",
+        "nameZh": "体积式挖掘",
+        "system": "gathering",
+        "tags": [
+          "spatial",
+          "creativity",
+          "precision"
+        ],
+        "summaryEn": "Resources occupy alterable terrain rather than a single interaction button.",
+        "summaryZh": "资源不是一个按钮，而是埋在可改变地形里的体积。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/gathering-volumetric-excavation/",
+        "implementationEn": "The Terrain Manipulator excavates buried resources and offers terrain-editing modes, changing the landscape while gathering.",
+        "implementationZh": "地形操纵器可以挖掘埋藏资源，并有多种地形编辑模式；开采同时改变地表。",
+        "observationEn": "Uneven planetary terrain and vegetation contextualize excavation. System reference, not a before-and-after comparison.",
+        "observationZh": "行星地表的起伏与资源植被构成挖掘环境。系统参考图，不是挖掘前后对照。",
+        "source": "https://www.nomanssky.com/atlas-rises-update/",
+        "sourceLabel": "Developer documentation",
+        "image": "https://images.loopyhop.com/gameplayatlas/9fa9c8bc9a6d0c3cdbd997dd.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "gathering-supply-mining",
+        "nameEn": "Gathering to sustain gathering",
+        "nameZh": "采集反哺续航",
+        "system": "gathering",
+        "tags": [
+          "economy",
+          "risk",
+          "optimization"
+        ],
+        "summaryEn": "Gather the supplies that keep the expedition itself running.",
+        "summaryZh": "途中补充继续采集所需的弹药、能源或生命。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/gathering-supply-mining/",
+        "implementationEn": "The Mining Beam needs energy and can be recharged with materials such as carbon, so gathering tools rely on resources found along the way.",
+        "implementationZh": "采矿光束需要能源，碳等材料可用于补充其能量；采集工具因此依赖沿途资源维持工作。",
+        "observationEn": "Harvestable vegetation and surface materials contextualize tool fuel. System reference; Mining Beam recharge is not shown.",
+        "observationZh": "可采集植被与地表资源是行星工具续航的物资背景。系统参考图，未显示采矿光束充能。",
+        "source": "https://nomanssky.fandom.com/wiki/Mining_Beam",
+        "sourceLabel": "Community game wiki",
+        "image": "https://images.loopyhop.com/gameplayatlas/9fa9c8bc9a6d0c3cdbd997dd.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "incremental-limited-team-dispatch",
+        "nameEn": "Dispatch limited teams for delayed rewards",
+        "nameZh": "派出有限队伍，等待任务回报",
+        "system": "incremental",
+        "tags": [
+          "planning",
+          "time",
+          "risk"
+        ],
+        "summaryEn": "A long task occupies a team, so its reward must be weighed against missed alternatives.",
+        "summaryZh": "长任务占住名额，更高奖励要和错过其他任务一起计算。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/incremental-limited-team-dispatch/",
+        "implementationEn": "Players assemble frigates for fleet expeditions, matching the fleet to the task and waiting for returns; expeditions can also send events requiring a response.",
+        "implementationZh": "玩家组织护卫舰远征，按任务需要组合舰队并等待回报；航程中还可能收到需要回应的事件。",
+        "observationEn": "System reference: A freighter fleet appears in space; the expedition-scheduling panel is not open. See the linked text source for the rules.",
+        "observationZh": "系统参考图：太空中可见货船舰队；派遣排期面板没有打开。",
+        "source": "https://www.nomanssky.com/orbital-update/",
+        "sourceLabel": "Official developer update",
+        "image": "https://images.loopyhop.com/gameplayatlas/c1ce29fae4cd5bd116c916bc.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 17500,
+      "final": 17500,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 175.00",
+      "finalFormatted": "¥ 175.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 274072,
+      "negative": 50907,
+      "total": 324979,
+      "positivePercent": 84,
+      "summaryLabel": "Very Positive"
+    },
+    "players": {
+      "avgPlayers30d": 7618,
+      "peakPlayers30d": 12627,
+      "currentPlayers": 6502,
+      "ccuYesterdayPeak": 8249,
+      "ownersEstimate": "5,000,000 .. 10,000,000"
+    },
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "hollow-knight",
@@ -7250,13 +7184,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 7246,
+      "avgPlayers30d": 7295,
       "peakPlayers30d": 20251,
-      "currentPlayers": 13056,
+      "currentPlayers": 8660,
       "ccuYesterdayPeak": 18290,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "cities-skylines",
@@ -7338,13 +7272,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 6427,
+      "avgPlayers30d": 6415,
       "peakPlayers30d": 11687,
-      "currentPlayers": 5686,
+      "currentPlayers": 3899,
       "ccuYesterdayPeak": 7594,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "balatro",
@@ -7471,13 +7405,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 6263,
+      "avgPlayers30d": 6257,
       "peakPlayers30d": 7702,
-      "currentPlayers": 6225,
+      "currentPlayers": 6119,
       "ccuYesterdayPeak": 6700,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "among-us",
@@ -7584,13 +7518,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 4463,
+      "avgPlayers30d": 4458,
       "peakPlayers30d": 10738,
-      "currentPlayers": 4046,
+      "currentPlayers": 4677,
       "ccuYesterdayPeak": 6898,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "dark-souls-iii",
@@ -7650,13 +7584,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 4288,
+      "avgPlayers30d": 4291,
       "peakPlayers30d": 8183,
-      "currentPlayers": 4196,
+      "currentPlayers": 3184,
       "ccuYesterdayPeak": 5259,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "detroit-become-human",
@@ -7716,13 +7650,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 4222,
+      "avgPlayers30d": 4224,
       "peakPlayers30d": 14246,
-      "currentPlayers": 3110,
+      "currentPlayers": 1813,
       "ccuYesterdayPeak": 4063,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "divinity-original-sin-2",
@@ -7805,13 +7739,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 4029,
+      "avgPlayers30d": 4033,
       "peakPlayers30d": 8301,
-      "currentPlayers": 4390,
+      "currentPlayers": 3037,
       "ccuYesterdayPeak": 5282,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "total-war-three-kingdoms",
@@ -7894,13 +7828,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 4004,
+      "avgPlayers30d": 4002,
       "peakPlayers30d": 8609,
-      "currentPlayers": 3953,
+      "currentPlayers": 1436,
       "ccuYesterdayPeak": 6396,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "core-keeper",
@@ -8032,13 +7966,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 3705,
+      "avgPlayers30d": 3704,
       "peakPlayers30d": 8026,
-      "currentPlayers": 3269,
+      "currentPlayers": 2453,
       "ccuYesterdayPeak": 4687,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "kenshi",
@@ -8096,13 +8030,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 3599,
+      "avgPlayers30d": 3600,
       "peakPlayers30d": 5514,
-      "currentPlayers": 3961,
+      "currentPlayers": 3310,
       "ccuYesterdayPeak": 4059,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "sea-of-thieves",
@@ -8211,13 +8145,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 3422,
+      "avgPlayers30d": 3430,
       "peakPlayers30d": 7876,
-      "currentPlayers": 3142,
+      "currentPlayers": 2760,
       "ccuYesterdayPeak": 4317,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "sekiro-shadows-die-twice",
@@ -8300,13 +8234,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 3404,
+      "avgPlayers30d": 3401,
       "peakPlayers30d": 7423,
-      "currentPlayers": 2927,
+      "currentPlayers": 1447,
       "ccuYesterdayPeak": 5167,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "hades",
@@ -8463,13 +8397,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 3258,
+      "avgPlayers30d": 3260,
       "peakPlayers30d": 7684,
-      "currentPlayers": 2867,
+      "currentPlayers": 2210,
       "ccuYesterdayPeak": 3517,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "darkest-dungeon",
@@ -8574,13 +8508,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 3177,
+      "avgPlayers30d": 3173,
       "peakPlayers30d": 6057,
-      "currentPlayers": 2635,
+      "currentPlayers": 1521,
       "ccuYesterdayPeak": 3660,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "dave-the-diver",
@@ -8640,13 +8574,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 3109,
+      "avgPlayers30d": 3104,
       "peakPlayers30d": 6818,
-      "currentPlayers": 2839,
+      "currentPlayers": 1258,
       "ccuYesterdayPeak": 4983,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "fallout-new-vegas",
@@ -8706,125 +8640,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 3015,
+      "avgPlayers30d": 3012,
       "peakPlayers30d": 5136,
-      "currentPlayers": 2512,
+      "currentPlayers": 3548,
       "ccuYesterdayPeak": 3915,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
-  },
-  {
-    "slug": "grim-dawn",
-    "name": "Grim Dawn",
-    "nameZh": "恐怖黎明",
-    "steamAppId": 219990,
-    "steamUrl": "https://store.steampowered.com/app/219990/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/header.jpg",
-    "systems": [
-      "progression",
-      "command"
-    ],
-    "tags": [
-      "planning",
-      "progression",
-      "optimization",
-      "economy",
-      "cooperation"
-    ],
-    "mechanicCount": 3,
-    "mechanics": [
-      {
-        "id": "progression-specialization-branches",
-        "nameEn": "Exclusive specialization branches",
-        "nameZh": "成长方向二选一",
-        "system": "progression",
-        "tags": [
-          "planning",
-          "progression",
-          "optimization"
-        ],
-        "summaryEn": "At a milestone, commit to one branch of expertise.",
-        "summaryZh": "成长到关键节点，只能选一条更擅长的路线。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/progression-specialization-branches/",
-        "implementationEn": "Choose a first mastery at level 2 and optionally a second at level 10. Their combination determines the class and which skill trees are available.",
-        "implementationZh": "角色在 2 级选择第一项专精，10 级可加入第二项，两者组合决定职业。有限的专精选择决定可以投入哪些技能树。",
-        "observationEn": "System reference: a bridge encounter and action bar are visible; mastery selection is not shown.",
-        "observationZh": "系统参考图：桥面战斗与底部动作栏可见；专精选择界面不在图中。",
-        "source": "https://www.grimdawn.com/guide/character/masteries/",
-        "sourceLabel": "Official developer guide",
-        "image": "https://images.loopyhop.com/gameplayatlas/94e2dc555814529f6b30a33d.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "progression-respec-investment",
-        "nameEn": "Refund and reassign upgrades",
-        "nameZh": "退点后重新分配",
-        "system": "progression",
-        "tags": [
-          "planning",
-          "economy",
-          "progression"
-        ],
-        "summaryEn": "Keep earned progress but pay to change its allocation.",
-        "summaryZh": "保留已有成长，付出代价后换一种能力组合。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/progression-respec-investment/",
-        "implementationEn": "A Spirit Guide refunds skill investments for iron bits, letting points be reassigned. Dependent skills must be removed in the required order.",
-        "implementationZh": "灵魂向导可以收取铁币退回技能投入，玩家再把点数分到其他技能；有依赖关系的技能需要按顺序撤回。",
-        "observationEn": "System reference: outdoor attacks and the action bar are visible, not the refund service.",
-        "observationZh": "系统参考图：野外攻击效果和快捷栏可见；退点服务不在图中。",
-        "source": "https://www.grimdawn.com/guide/character/masteries/",
-        "sourceLabel": "Official developer guide",
-        "image": "https://images.loopyhop.com/gameplayatlas/df6beb7bd2d3b34d54dbf90b.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "command-threat-redirection",
-        "nameEn": "Redirect enemy attention",
-        "nameZh": "把敌人的注意力拉到自己身上",
-        "system": "command",
-        "tags": [
-          "cooperation",
-          "planning"
-        ],
-        "summaryEn": "Put danger on a durable unit to free a vulnerable ally.",
-        "summaryZh": "让能承伤的人接管危险，给脆弱队友腾出空间。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/command-threat-redirection/",
-        "implementationEn": "The Soldier’s War Cry includes a taunt effect, drawing attention to its user in addition to weakening enemies.",
-        "implementationZh": "士兵的战吼带有嘲讽效果，除了削弱敌人，还能将注意力引向施放者。",
-        "observationEn": "System reference: an existing screenshot from this game supplies context, not proof of this complete rule.",
-        "observationZh": "系统参考图：复用已收录的本作截图提供场景语境，不能单凭画面确认本条的完整规则。",
-        "source": "https://grimdawn.fandom.com/wiki/War_Cry_%28Skill%29",
-        "sourceLabel": "Official community wiki — Grim Dawn",
-        "image": "https://images.loopyhop.com/gameplayatlas/94e2dc555814529f6b30a33d.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 9300,
-      "final": 9300,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 93.00",
-      "finalFormatted": "¥ 93.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 88492,
-      "negative": 6302,
-      "total": 94794,
-      "positivePercent": 93,
-      "summaryLabel": "Very Positive"
-    },
-    "players": {
-      "avgPlayers30d": 2902,
-      "peakPlayers30d": 5781,
-      "currentPlayers": 2325,
-      "ccuYesterdayPeak": 2991,
-      "ownersEstimate": "10,000,000 .. 20,000,000"
-    },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "hitman-world-of-assassination",
@@ -9020,13 +8842,125 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2896,
+      "avgPlayers30d": 2899,
       "peakPlayers30d": 5254,
-      "currentPlayers": 3460,
+      "currentPlayers": 2240,
       "ccuYesterdayPeak": 3877,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
+  },
+  {
+    "slug": "grim-dawn",
+    "name": "Grim Dawn",
+    "nameZh": "恐怖黎明",
+    "steamAppId": 219990,
+    "steamUrl": "https://store.steampowered.com/app/219990/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/header.jpg",
+    "systems": [
+      "progression",
+      "command"
+    ],
+    "tags": [
+      "planning",
+      "progression",
+      "optimization",
+      "economy",
+      "cooperation"
+    ],
+    "mechanicCount": 3,
+    "mechanics": [
+      {
+        "id": "progression-specialization-branches",
+        "nameEn": "Exclusive specialization branches",
+        "nameZh": "成长方向二选一",
+        "system": "progression",
+        "tags": [
+          "planning",
+          "progression",
+          "optimization"
+        ],
+        "summaryEn": "At a milestone, commit to one branch of expertise.",
+        "summaryZh": "成长到关键节点，只能选一条更擅长的路线。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/progression-specialization-branches/",
+        "implementationEn": "Choose a first mastery at level 2 and optionally a second at level 10. Their combination determines the class and which skill trees are available.",
+        "implementationZh": "角色在 2 级选择第一项专精，10 级可加入第二项，两者组合决定职业。有限的专精选择决定可以投入哪些技能树。",
+        "observationEn": "System reference: a bridge encounter and action bar are visible; mastery selection is not shown.",
+        "observationZh": "系统参考图：桥面战斗与底部动作栏可见；专精选择界面不在图中。",
+        "source": "https://www.grimdawn.com/guide/character/masteries/",
+        "sourceLabel": "Official developer guide",
+        "image": "https://images.loopyhop.com/gameplayatlas/94e2dc555814529f6b30a33d.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "progression-respec-investment",
+        "nameEn": "Refund and reassign upgrades",
+        "nameZh": "退点后重新分配",
+        "system": "progression",
+        "tags": [
+          "planning",
+          "economy",
+          "progression"
+        ],
+        "summaryEn": "Keep earned progress but pay to change its allocation.",
+        "summaryZh": "保留已有成长，付出代价后换一种能力组合。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/progression-respec-investment/",
+        "implementationEn": "A Spirit Guide refunds skill investments for iron bits, letting points be reassigned. Dependent skills must be removed in the required order.",
+        "implementationZh": "灵魂向导可以收取铁币退回技能投入，玩家再把点数分到其他技能；有依赖关系的技能需要按顺序撤回。",
+        "observationEn": "System reference: outdoor attacks and the action bar are visible, not the refund service.",
+        "observationZh": "系统参考图：野外攻击效果和快捷栏可见；退点服务不在图中。",
+        "source": "https://www.grimdawn.com/guide/character/masteries/",
+        "sourceLabel": "Official developer guide",
+        "image": "https://images.loopyhop.com/gameplayatlas/df6beb7bd2d3b34d54dbf90b.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "command-threat-redirection",
+        "nameEn": "Redirect enemy attention",
+        "nameZh": "把敌人的注意力拉到自己身上",
+        "system": "command",
+        "tags": [
+          "cooperation",
+          "planning"
+        ],
+        "summaryEn": "Put danger on a durable unit to free a vulnerable ally.",
+        "summaryZh": "让能承伤的人接管危险，给脆弱队友腾出空间。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/command-threat-redirection/",
+        "implementationEn": "The Soldier’s War Cry includes a taunt effect, drawing attention to its user in addition to weakening enemies.",
+        "implementationZh": "士兵的战吼带有嘲讽效果，除了削弱敌人，还能将注意力引向施放者。",
+        "observationEn": "System reference: an existing screenshot from this game supplies context, not proof of this complete rule.",
+        "observationZh": "系统参考图：复用已收录的本作截图提供场景语境，不能单凭画面确认本条的完整规则。",
+        "source": "https://grimdawn.fandom.com/wiki/War_Cry_%28Skill%29",
+        "sourceLabel": "Official community wiki — Grim Dawn",
+        "image": "https://images.loopyhop.com/gameplayatlas/94e2dc555814529f6b30a33d.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 9300,
+      "final": 9300,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 93.00",
+      "finalFormatted": "¥ 93.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 88492,
+      "negative": 6302,
+      "total": 94794,
+      "positivePercent": 93,
+      "summaryLabel": "Very Positive"
+    },
+    "players": {
+      "avgPlayers30d": 2898,
+      "peakPlayers30d": 5781,
+      "currentPlayers": 1550,
+      "ccuYesterdayPeak": 2991,
+      "ownersEstimate": "10,000,000 .. 20,000,000"
+    },
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "timberborn",
@@ -9154,13 +9088,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 2887,
+      "avgPlayers30d": 2882,
       "peakPlayers30d": 4664,
-      "currentPlayers": 2914,
+      "currentPlayers": 2478,
       "ccuYesterdayPeak": 3310,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "goose-goose-duck",
@@ -9237,13 +9171,13 @@
     },
     "reviews": null,
     "players": {
-      "avgPlayers30d": 2745,
+      "avgPlayers30d": 2744,
       "peakPlayers30d": 9279,
-      "currentPlayers": 4727,
+      "currentPlayers": 1397,
       "ccuYesterdayPeak": 1560,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "ngu-idle",
@@ -9303,13 +9237,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 2707,
+      "avgPlayers30d": 2705,
       "peakPlayers30d": 3343,
-      "currentPlayers": 2799,
+      "currentPlayers": 2660,
       "ccuYesterdayPeak": 2316,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "overcooked-2",
@@ -9439,13 +9373,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2536,
+      "avgPlayers30d": 2533,
       "peakPlayers30d": 9015,
-      "currentPlayers": 2831,
+      "currentPlayers": 712,
       "ccuYesterdayPeak": 8123,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "kingdom-two-crowns",
@@ -9505,13 +9439,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2438,
+      "avgPlayers30d": 2444,
       "peakPlayers30d": 7389,
-      "currentPlayers": 2225,
+      "currentPlayers": 1417,
       "ccuYesterdayPeak": 3155,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "xcom-2",
@@ -9683,13 +9617,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2305,
+      "avgPlayers30d": 2302,
       "peakPlayers30d": 3471,
-      "currentPlayers": 2438,
+      "currentPlayers": 1976,
       "ccuYesterdayPeak": 2659,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "subnautica",
@@ -9774,13 +9708,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 2216,
+      "avgPlayers30d": 2214,
       "peakPlayers30d": 3992,
-      "currentPlayers": 2293,
+      "currentPlayers": 1866,
       "ccuYesterdayPeak": 2505,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "anno-1800",
@@ -9840,13 +9774,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1953,
+      "avgPlayers30d": 1951,
       "peakPlayers30d": 3988,
-      "currentPlayers": 1928,
+      "currentPlayers": 1172,
       "ccuYesterdayPeak": 2103,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "celeste",
@@ -9997,13 +9931,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1774,
+      "avgPlayers30d": 1776,
       "peakPlayers30d": 3027,
-      "currentPlayers": 1761,
+      "currentPlayers": 1613,
       "ccuYesterdayPeak": 1945,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "noita",
@@ -10112,13 +10046,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1597,
+      "avgPlayers30d": 1594,
       "peakPlayers30d": 2423,
-      "currentPlayers": 1533,
+      "currentPlayers": 1303,
       "ccuYesterdayPeak": 1697,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "titanfall-2",
@@ -10249,13 +10183,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1536,
+      "avgPlayers30d": 1537,
       "peakPlayers30d": 3769,
-      "currentPlayers": 906,
+      "currentPlayers": 674,
       "ccuYesterdayPeak": 1390,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "clicker-heroes",
@@ -10452,126 +10386,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1502,
+      "avgPlayers30d": 1500,
       "peakPlayers30d": 1921,
-      "currentPlayers": 1555,
+      "currentPlayers": 1413,
       "ccuYesterdayPeak": 1582,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
-  },
-  {
-    "slug": "plateup",
-    "name": "PlateUp!",
-    "nameZh": "PlateUp!",
-    "steamAppId": 1599600,
-    "steamUrl": "https://store.steampowered.com/app/1599600/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599600/header.jpg",
-    "systems": [
-      "cooking"
-    ],
-    "tags": [
-      "planning",
-      "optimization",
-      "cooperation",
-      "time",
-      "risk",
-      "spatial"
-    ],
-    "mechanicCount": 3,
-    "mechanics": [
-      {
-        "id": "cooking-preparation-chain",
-        "nameEn": "Staged preparation and assembly",
-        "nameZh": "分阶段备料组装",
-        "system": "cooking",
-        "tags": [
-          "planning",
-          "optimization",
-          "cooperation"
-        ],
-        "summaryEn": "Split a dish into ordered steps with parallel preparation opportunities.",
-        "summaryZh": "把一道菜拆成有先后关系、可并行准备的工序。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/cooking-preparation-chain/",
-        "implementationEn": "Pizza requires dough preparation, tomato and cheese, then cooking and portioning; one batch supplies multiple servings.",
-        "implementationZh": "披萨需要处理面团并加入番茄和奶酪，烹饪后按份取用；一份加工可供应多次服务。",
-        "observationEn": "Counters, cooking equipment and tables form parallel work areas. System reference; the full pizza recipe is not shown.",
-        "observationZh": "多处工作台、烹饪设备与餐桌构成并行工作区域。系统参考图，未展开完整披萨配方。",
-        "source": "https://wiki.plateupgame.com/recipes/Pizza",
-        "sourceLabel": "Official game wiki",
-        "image": "https://images.loopyhop.com/gameplayatlas/4d32b1bb793d12e94bc90155.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "cooking-order-triage",
-        "nameEn": "Timed order triage",
-        "nameZh": "限时订单排序",
-        "system": "cooking",
-        "tags": [
-          "time",
-          "planning",
-          "risk"
-        ],
-        "summaryEn": "Decide which order deserves attention first, not only how fast to cook.",
-        "summaryZh": "不只做得快，还要判断哪张单值得先做。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/cooking-order-triage/",
-        "implementationEn": "Customers have patience pressures across waiting and service stages; losing a customer ends the restaurant run, making the whole service chain relevant.",
-        "implementationZh": "顾客在等位、点餐与等菜等阶段有耐心压力；任一顾客失去耐心会导致营业失败，因此需要照顾整个服务链。",
-        "observationEn": "Several customer groups wait at once, sharing kitchen and service capacity. System reference.",
-        "observationZh": "大厅里多组顾客同时等候，厨房与服务必须共享处理能力。系统参考图。",
-        "source": "https://wiki.plateupgame.com/gameplay/Customers",
-        "sourceLabel": "Official game wiki",
-        "image": "https://images.loopyhop.com/gameplayatlas/184b2b8cc47f63c6bdd49eca.jpg",
-        "imageKind": "system"
-      },
-      {
-        "id": "cooking-station-handoff",
-        "nameEn": "Kitchen station handoffs",
-        "nameZh": "厨房岗位交接",
-        "system": "cooking",
-        "tags": [
-          "cooperation",
-          "spatial",
-          "optimization"
-        ],
-        "summaryEn": "Handing off components can outperform every chef doing a whole dish.",
-        "summaryZh": "把半成品交到对的人手里，比每个人各做一道菜更有效。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/cooking-station-handoff/",
-        "implementationEn": "Players arrange appliances before service and divide cooking and serving roles; counter placement defines the kitchen-to-dining handoff.",
-        "implementationZh": "玩家可在营业前重新摆放设备、安排厨师和服务岗位；台面位置决定厨房与大厅的交接边界。",
-        "observationEn": "The preparation layout view shows equipment and routes being arranged before service.",
-        "observationZh": "准备阶段的布局界面显示可以在营业前重组设备与通路。",
-        "source": "https://store.steampowered.com/app/1599600/PlateUp/",
-        "sourceLabel": "Official store",
-        "image": "https://images.loopyhop.com/gameplayatlas/3e5fe76f019bfbde1d971795.jpg",
-        "imageKind": "mechanic"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 6800,
-      "final": 6800,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 68.00",
-      "finalFormatted": "¥ 68.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 18484,
-      "negative": 1087,
-      "total": 19571,
-      "positivePercent": 94,
-      "summaryLabel": "Very Positive"
-    },
-    "players": {
-      "avgPlayers30d": 1291,
-      "peakPlayers30d": 2562,
-      "currentPlayers": 1048,
-      "ccuYesterdayPeak": 1724,
-      "ownersEstimate": "1,000,000 .. 2,000,000"
-    },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "adventure-capitalist",
@@ -10699,13 +10520,126 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1284,
+      "avgPlayers30d": 1293,
       "peakPlayers30d": 2980,
-      "currentPlayers": 1967,
+      "currentPlayers": 1875,
       "ccuYesterdayPeak": 2774,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
+  },
+  {
+    "slug": "plateup",
+    "name": "PlateUp!",
+    "nameZh": "PlateUp!",
+    "steamAppId": 1599600,
+    "steamUrl": "https://store.steampowered.com/app/1599600/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599600/header.jpg",
+    "systems": [
+      "cooking"
+    ],
+    "tags": [
+      "planning",
+      "optimization",
+      "cooperation",
+      "time",
+      "risk",
+      "spatial"
+    ],
+    "mechanicCount": 3,
+    "mechanics": [
+      {
+        "id": "cooking-preparation-chain",
+        "nameEn": "Staged preparation and assembly",
+        "nameZh": "分阶段备料组装",
+        "system": "cooking",
+        "tags": [
+          "planning",
+          "optimization",
+          "cooperation"
+        ],
+        "summaryEn": "Split a dish into ordered steps with parallel preparation opportunities.",
+        "summaryZh": "把一道菜拆成有先后关系、可并行准备的工序。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/cooking-preparation-chain/",
+        "implementationEn": "Pizza requires dough preparation, tomato and cheese, then cooking and portioning; one batch supplies multiple servings.",
+        "implementationZh": "披萨需要处理面团并加入番茄和奶酪，烹饪后按份取用；一份加工可供应多次服务。",
+        "observationEn": "Counters, cooking equipment and tables form parallel work areas. System reference; the full pizza recipe is not shown.",
+        "observationZh": "多处工作台、烹饪设备与餐桌构成并行工作区域。系统参考图，未展开完整披萨配方。",
+        "source": "https://wiki.plateupgame.com/recipes/Pizza",
+        "sourceLabel": "Official game wiki",
+        "image": "https://images.loopyhop.com/gameplayatlas/4d32b1bb793d12e94bc90155.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "cooking-order-triage",
+        "nameEn": "Timed order triage",
+        "nameZh": "限时订单排序",
+        "system": "cooking",
+        "tags": [
+          "time",
+          "planning",
+          "risk"
+        ],
+        "summaryEn": "Decide which order deserves attention first, not only how fast to cook.",
+        "summaryZh": "不只做得快，还要判断哪张单值得先做。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/cooking-order-triage/",
+        "implementationEn": "Customers have patience pressures across waiting and service stages; losing a customer ends the restaurant run, making the whole service chain relevant.",
+        "implementationZh": "顾客在等位、点餐与等菜等阶段有耐心压力；任一顾客失去耐心会导致营业失败，因此需要照顾整个服务链。",
+        "observationEn": "Several customer groups wait at once, sharing kitchen and service capacity. System reference.",
+        "observationZh": "大厅里多组顾客同时等候，厨房与服务必须共享处理能力。系统参考图。",
+        "source": "https://wiki.plateupgame.com/gameplay/Customers",
+        "sourceLabel": "Official game wiki",
+        "image": "https://images.loopyhop.com/gameplayatlas/184b2b8cc47f63c6bdd49eca.jpg",
+        "imageKind": "system"
+      },
+      {
+        "id": "cooking-station-handoff",
+        "nameEn": "Kitchen station handoffs",
+        "nameZh": "厨房岗位交接",
+        "system": "cooking",
+        "tags": [
+          "cooperation",
+          "spatial",
+          "optimization"
+        ],
+        "summaryEn": "Handing off components can outperform every chef doing a whole dish.",
+        "summaryZh": "把半成品交到对的人手里，比每个人各做一道菜更有效。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/cooking-station-handoff/",
+        "implementationEn": "Players arrange appliances before service and divide cooking and serving roles; counter placement defines the kitchen-to-dining handoff.",
+        "implementationZh": "玩家可在营业前重新摆放设备、安排厨师和服务岗位；台面位置决定厨房与大厅的交接边界。",
+        "observationEn": "The preparation layout view shows equipment and routes being arranged before service.",
+        "observationZh": "准备阶段的布局界面显示可以在营业前重组设备与通路。",
+        "source": "https://store.steampowered.com/app/1599600/PlateUp/",
+        "sourceLabel": "Official store",
+        "image": "https://images.loopyhop.com/gameplayatlas/3e5fe76f019bfbde1d971795.jpg",
+        "imageKind": "mechanic"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 6800,
+      "final": 6800,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 68.00",
+      "finalFormatted": "¥ 68.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 18484,
+      "negative": 1087,
+      "total": 19571,
+      "positivePercent": 94,
+      "summaryLabel": "Very Positive"
+    },
+    "players": {
+      "avgPlayers30d": 1291,
+      "peakPlayers30d": 2562,
+      "currentPlayers": 1097,
+      "ccuYesterdayPeak": 1724,
+      "ownersEstimate": "1,000,000 .. 2,000,000"
+    },
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "portal-2",
@@ -10858,13 +10792,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1232,
+      "avgPlayers30d": 1230,
       "peakPlayers30d": 2238,
-      "currentPlayers": 1209,
+      "currentPlayers": 1094,
       "ccuYesterdayPeak": 1443,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "disco-elysium",
@@ -10951,11 +10885,11 @@
     "players": {
       "avgPlayers30d": 1191,
       "peakPlayers30d": 2181,
-      "currentPlayers": 1247,
+      "currentPlayers": 1103,
       "ccuYesterdayPeak": 1480,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "dont-starve",
@@ -11059,13 +10993,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1174,
+      "avgPlayers30d": 1173,
       "peakPlayers30d": 2244,
-      "currentPlayers": 1012,
+      "currentPlayers": 529,
       "ccuYesterdayPeak": 1841,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "backpack-battles",
@@ -11148,13 +11082,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1100,
+      "avgPlayers30d": 1097,
       "peakPlayers30d": 2050,
-      "currentPlayers": 960,
+      "currentPlayers": 543,
       "ccuYesterdayPeak": 916,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "outer-wilds",
@@ -11244,7 +11178,7 @@
       "ccuYesterdayPeak": 1096,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "graveyard-keeper",
@@ -11377,13 +11311,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1031,
+      "avgPlayers30d": 1022,
       "peakPlayers30d": 2210,
-      "currentPlayers": 817,
+      "currentPlayers": 685,
       "ccuYesterdayPeak": 975,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "idling-to-rule-the-gods",
@@ -11443,13 +11377,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 984,
+      "avgPlayers30d": 983,
       "peakPlayers30d": 1236,
-      "currentPlayers": 985,
+      "currentPlayers": 935,
       "ccuYesterdayPeak": 949,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "devil-may-cry-5",
@@ -11509,13 +11443,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 966,
+      "avgPlayers30d": 967,
       "peakPlayers30d": 2097,
-      "currentPlayers": 882,
+      "currentPlayers": 558,
       "ccuYesterdayPeak": 1223,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "danganronpa-trigger-happy-havoc",
@@ -11575,13 +11509,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 944,
+      "avgPlayers30d": 941,
       "peakPlayers30d": 2590,
-      "currentPlayers": 664,
+      "currentPlayers": 508,
       "ccuYesterdayPeak": 828,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "persona-4-golden",
@@ -11643,11 +11577,11 @@
     "players": {
       "avgPlayers30d": 845,
       "peakPlayers30d": 1334,
-      "currentPlayers": 823,
+      "currentPlayers": 744,
       "ccuYesterdayPeak": 936,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "catan-universe",
@@ -11728,13 +11662,13 @@
       "summaryLabel": "Mixed"
     },
     "players": {
-      "avgPlayers30d": 817,
+      "avgPlayers30d": 816,
       "peakPlayers30d": 1291,
-      "currentPlayers": 876,
+      "currentPlayers": 921,
       "ccuYesterdayPeak": 1233,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "ftl-faster-than-light",
@@ -11794,13 +11728,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 723,
+      "avgPlayers30d": 722,
       "peakPlayers30d": 1125,
-      "currentPlayers": 677,
+      "currentPlayers": 793,
       "ccuYesterdayPeak": 891,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "dinkum",
@@ -12109,13 +12043,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 703,
+      "avgPlayers30d": 701,
       "peakPlayers30d": 1415,
-      "currentPlayers": 577,
+      "currentPlayers": 384,
       "ccuYesterdayPeak": 825,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "dota-underlords",
@@ -12242,13 +12176,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 692,
+      "avgPlayers30d": 691,
       "peakPlayers30d": 1133,
-      "currentPlayers": 784,
+      "currentPlayers": 403,
       "ccuYesterdayPeak": 827,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "enter-the-gungeon",
@@ -12357,11 +12291,11 @@
     "players": {
       "avgPlayers30d": 671,
       "peakPlayers30d": 1131,
-      "currentPlayers": 624,
+      "currentPlayers": 627,
       "ccuYesterdayPeak": 725,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "kingdom-rush",
@@ -12471,11 +12405,11 @@
     "players": {
       "avgPlayers30d": 668,
       "peakPlayers30d": 1691,
-      "currentPlayers": 402,
+      "currentPlayers": 178,
       "ccuYesterdayPeak": 237,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "mindustry",
@@ -12535,13 +12469,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 666,
+      "avgPlayers30d": 665,
       "peakPlayers30d": 1366,
-      "currentPlayers": 802,
+      "currentPlayers": 377,
       "ccuYesterdayPeak": 836,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "horizon-zero-dawn",
@@ -12627,11 +12561,11 @@
     "players": {
       "avgPlayers30d": 575,
       "peakPlayers30d": 1276,
-      "currentPlayers": 552,
+      "currentPlayers": 462,
       "ccuYesterdayPeak": 692,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "thronefall",
@@ -12714,13 +12648,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 529,
+      "avgPlayers30d": 523,
       "peakPlayers30d": 1591,
-      "currentPlayers": 307,
+      "currentPlayers": 179,
       "ccuYesterdayPeak": 382,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "potion-craft-alchemist-simulator",
@@ -12805,13 +12739,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 451,
+      "avgPlayers30d": 447,
       "peakPlayers30d": 1009,
-      "currentPlayers": 370,
+      "currentPlayers": 321,
       "ccuYesterdayPeak": 419,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "dragon-age-origins",
@@ -12964,13 +12898,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 432,
+      "avgPlayers30d": 431,
       "peakPlayers30d": 824,
-      "currentPlayers": 361,
+      "currentPlayers": 350,
       "ccuYesterdayPeak": 496,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "caves-of-qud",
@@ -13030,13 +12964,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 426,
+      "avgPlayers30d": 431,
       "peakPlayers30d": 1558,
-      "currentPlayers": 653,
+      "currentPlayers": 869,
       "ccuYesterdayPeak": 1102,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "dishonored",
@@ -13098,11 +13032,11 @@
     "players": {
       "avgPlayers30d": 409,
       "peakPlayers30d": 811,
-      "currentPlayers": 386,
+      "currentPlayers": 435,
       "ccuYesterdayPeak": 482,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "bejeweled-3",
@@ -13209,11 +13143,11 @@
     "players": {
       "avgPlayers30d": 385,
       "peakPlayers30d": 516,
-      "currentPlayers": 409,
+      "currentPlayers": 393,
       "ccuYesterdayPeak": 413,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "portal",
@@ -13275,11 +13209,11 @@
     "players": {
       "avgPlayers30d": 360,
       "peakPlayers30d": 644,
-      "currentPlayers": 398,
+      "currentPlayers": 374,
       "ccuYesterdayPeak": 453,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "dune-imperium",
@@ -13359,13 +13293,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 346,
+      "avgPlayers30d": 347,
       "peakPlayers30d": 576,
-      "currentPlayers": 390,
+      "currentPlayers": 371,
       "ccuYesterdayPeak": 362,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "chants-of-sennaar",
@@ -13425,13 +13359,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 326,
+      "avgPlayers30d": 327,
       "peakPlayers30d": 897,
-      "currentPlayers": 319,
+      "currentPlayers": 209,
       "ccuYesterdayPeak": 545,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "terraforming-mars",
@@ -13491,11 +13425,11 @@
     "players": {
       "avgPlayers30d": 320,
       "peakPlayers30d": 638,
-      "currentPlayers": 324,
+      "currentPlayers": 320,
       "ccuYesterdayPeak": 199,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "realm-grinder",
@@ -13557,11 +13491,11 @@
     "players": {
       "avgPlayers30d": 314,
       "peakPlayers30d": 463,
-      "currentPlayers": 326,
+      "currentPlayers": 291,
       "ccuYesterdayPeak": 330,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "super-auto-pets",
@@ -13615,11 +13549,11 @@
     "players": {
       "avgPlayers30d": 291,
       "peakPlayers30d": 400,
-      "currentPlayers": 295,
+      "currentPlayers": 286,
       "ccuYesterdayPeak": 297,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "my-time-at-portia",
@@ -13751,11 +13685,11 @@
     "players": {
       "avgPlayers30d": 268,
       "peakPlayers30d": 535,
-      "currentPlayers": 283,
+      "currentPlayers": 174,
       "ccuYesterdayPeak": 437,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "spelunky-2",
@@ -13887,11 +13821,11 @@
     "players": {
       "avgPlayers30d": 243,
       "peakPlayers30d": 397,
-      "currentPlayers": 210,
+      "currentPlayers": 242,
       "ccuYesterdayPeak": 331,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "holocure-save-the-fans",
@@ -13953,11 +13887,11 @@
     "players": {
       "avgPlayers30d": 226,
       "peakPlayers30d": 363,
-      "currentPlayers": 217,
+      "currentPlayers": 192,
       "ccuYesterdayPeak": 252,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "bayonetta",
@@ -14019,11 +13953,11 @@
     "players": {
       "avgPlayers30d": 206,
       "peakPlayers30d": 392,
-      "currentPlayers": 134,
+      "currentPlayers": 160,
       "ccuYesterdayPeak": 185,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "we-were-here",
@@ -14085,11 +14019,11 @@
     "players": {
       "avgPlayers30d": 204,
       "peakPlayers30d": 554,
-      "currentPlayers": 207,
+      "currentPlayers": 208,
       "ccuYesterdayPeak": 238,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "ori-and-the-blind-forest",
@@ -14177,11 +14111,11 @@
     "players": {
       "avgPlayers30d": 198,
       "peakPlayers30d": 652,
-      "currentPlayers": 129,
+      "currentPlayers": 38,
       "ccuYesterdayPeak": 227,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "hardspace-shipbreaker",
@@ -14241,13 +14175,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 185,
+      "avgPlayers30d": 186,
       "peakPlayers30d": 406,
-      "currentPlayers": 163,
+      "currentPlayers": 174,
       "ccuYesterdayPeak": 117,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "into-the-breach",
@@ -14332,11 +14266,11 @@
     "players": {
       "avgPlayers30d": 180,
       "peakPlayers30d": 291,
-      "currentPlayers": 186,
+      "currentPlayers": 182,
       "ccuYesterdayPeak": 222,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "tunic",
@@ -14396,13 +14330,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 166,
+      "avgPlayers30d": 165,
       "peakPlayers30d": 355,
-      "currentPlayers": 150,
+      "currentPlayers": 149,
       "ccuYesterdayPeak": 238,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "rogue-legacy-2",
@@ -14488,11 +14422,11 @@
     "players": {
       "avgPlayers30d": 164,
       "peakPlayers30d": 344,
-      "currentPlayers": 167,
+      "currentPlayers": 141,
       "ccuYesterdayPeak": 213,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "the-witness",
@@ -14552,13 +14486,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 163,
+      "avgPlayers30d": 162,
       "peakPlayers30d": 359,
-      "currentPlayers": 134,
+      "currentPlayers": 116,
       "ccuYesterdayPeak": 142,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "baba-is-you",
@@ -14620,11 +14554,11 @@
     "players": {
       "avgPlayers30d": 156,
       "peakPlayers30d": 252,
-      "currentPlayers": 147,
+      "currentPlayers": 156,
       "ccuYesterdayPeak": 196,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "root",
@@ -14684,11 +14618,11 @@
     "players": {
       "avgPlayers30d": 149,
       "peakPlayers30d": 309,
-      "currentPlayers": 121,
+      "currentPlayers": 154,
       "ccuYesterdayPeak": 176,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "shadow-tactics-blades-of-the-shogun",
@@ -14774,11 +14708,11 @@
     "players": {
       "avgPlayers30d": 127,
       "peakPlayers30d": 330,
-      "currentPlayers": 114,
+      "currentPlayers": 53,
       "ccuYesterdayPeak": 180,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "neon-white",
@@ -14864,11 +14798,11 @@
     "players": {
       "avgPlayers30d": 124,
       "peakPlayers30d": 247,
-      "currentPlayers": 94,
+      "currentPlayers": 123,
       "ccuYesterdayPeak": 221,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "pentiment",
@@ -14975,11 +14909,11 @@
     "players": {
       "avgPlayers30d": 114,
       "peakPlayers30d": 309,
-      "currentPlayers": 76,
+      "currentPlayers": 53,
       "ccuYesterdayPeak": 54,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "backpack-hero",
@@ -15063,11 +14997,11 @@
     "players": {
       "avgPlayers30d": 114,
       "peakPlayers30d": 161,
-      "currentPlayers": 98,
+      "currentPlayers": 85,
       "ccuYesterdayPeak": 133,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "return-of-the-obra-dinn",
@@ -15129,11 +15063,11 @@
     "players": {
       "avgPlayers30d": 109,
       "peakPlayers30d": 198,
-      "currentPlayers": 85,
+      "currentPlayers": 79,
       "ccuYesterdayPeak": 118,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "tetris-effect-connected",
@@ -15195,11 +15129,11 @@
     "players": {
       "avgPlayers30d": 106,
       "peakPlayers30d": 196,
-      "currentPlayers": 81,
+      "currentPlayers": 94,
       "ccuYesterdayPeak": 106,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "monster-train",
@@ -15421,11 +15355,11 @@
     "players": {
       "avgPlayers30d": 105,
       "peakPlayers30d": 175,
-      "currentPlayers": 110,
+      "currentPlayers": 85,
       "ccuYesterdayPeak": 132,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "beholder",
@@ -15485,13 +15419,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 104,
+      "avgPlayers30d": 103,
       "peakPlayers30d": 294,
-      "currentPlayers": 95,
+      "currentPlayers": 53,
       "ccuYesterdayPeak": 108,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "orcs-must-die-3",
@@ -15551,13 +15485,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 103,
+      "avgPlayers30d": 102,
       "peakPlayers30d": 232,
-      "currentPlayers": 95,
+      "currentPlayers": 71,
       "ccuYesterdayPeak": 128,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "carcassonne-tiles-tactics",
@@ -15617,11 +15551,11 @@
     "players": {
       "avgPlayers30d": 93,
       "peakPlayers30d": 173,
-      "currentPlayers": 111,
+      "currentPlayers": 81,
       "ccuYesterdayPeak": 141,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "super-meat-boy",
@@ -15730,11 +15664,11 @@
     "players": {
       "avgPlayers30d": 90,
       "peakPlayers30d": 212,
-      "currentPlayers": 98,
+      "currentPlayers": 83,
       "ccuYesterdayPeak": 113,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "keep-talking-and-nobody-explodes",
@@ -15796,11 +15730,11 @@
     "players": {
       "avgPlayers30d": 83,
       "peakPlayers30d": 217,
-      "currentPlayers": 63,
+      "currentPlayers": 82,
       "ccuYesterdayPeak": 109,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "cooking-simulator",
@@ -15886,11 +15820,11 @@
     "players": {
       "avgPlayers30d": 79,
       "peakPlayers30d": 181,
-      "currentPlayers": 62,
+      "currentPlayers": 47,
       "ccuYesterdayPeak": 74,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "the-talos-principle",
@@ -15952,11 +15886,11 @@
     "players": {
       "avgPlayers30d": 77,
       "peakPlayers30d": 162,
-      "currentPlayers": 91,
+      "currentPlayers": 71,
       "ccuYesterdayPeak": 106,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "thief",
@@ -16064,11 +15998,11 @@
     "players": {
       "avgPlayers30d": 75,
       "peakPlayers30d": 172,
-      "currentPlayers": 83,
+      "currentPlayers": 53,
       "ccuYesterdayPeak": 62,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "shattered-pixel-dungeon",
@@ -16130,11 +16064,11 @@
     "players": {
       "avgPlayers30d": 73,
       "peakPlayers30d": 137,
-      "currentPlayers": 63,
+      "currentPlayers": 60,
       "ccuYesterdayPeak": 87,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "gears-tactics",
@@ -16241,11 +16175,11 @@
     "players": {
       "avgPlayers30d": 62,
       "peakPlayers30d": 160,
-      "currentPlayers": 43,
+      "currentPlayers": 33,
       "ccuYesterdayPeak": 22,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "dealers-life-2",
@@ -16330,11 +16264,11 @@
     "players": {
       "avgPlayers30d": 56,
       "peakPlayers30d": 146,
-      "currentPlayers": 45,
+      "currentPlayers": 26,
       "ccuYesterdayPeak": 38,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "wildfrost",
@@ -16421,7 +16355,7 @@
       "ccuYesterdayPeak": 56,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "va-11-hall-a-cyberpunk-bartender-action",
@@ -16506,11 +16440,11 @@
     "players": {
       "avgPlayers30d": 53,
       "peakPlayers30d": 117,
-      "currentPlayers": 86,
+      "currentPlayers": 69,
       "ccuYesterdayPeak": 97,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "synthetik-legion-rising",
@@ -16595,11 +16529,11 @@
     "players": {
       "avgPlayers30d": 52,
       "peakPlayers30d": 108,
-      "currentPlayers": 41,
+      "currentPlayers": 33,
       "ccuYesterdayPeak": 68,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "tyranny",
@@ -16685,11 +16619,11 @@
     "players": {
       "avgPlayers30d": 51,
       "peakPlayers30d": 131,
-      "currentPlayers": 42,
+      "currentPlayers": 33,
       "ccuYesterdayPeak": 34,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "the-walking-dead-season-two",
@@ -16798,11 +16732,11 @@
     "players": {
       "avgPlayers30d": 49,
       "peakPlayers30d": 107,
-      "currentPlayers": 62,
+      "currentPlayers": 61,
       "ccuYesterdayPeak": 90,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "sonic-all-stars-racing-transformed-collection",
@@ -16907,13 +16841,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 46,
+      "avgPlayers30d": 47,
       "peakPlayers30d": 120,
-      "currentPlayers": 39,
+      "currentPlayers": 51,
       "ccuYesterdayPeak": 45,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "armello",
@@ -16974,12 +16908,12 @@
     },
     "players": {
       "avgPlayers30d": 46,
-      "peakPlayers30d": 101,
-      "currentPlayers": 38,
+      "peakPlayers30d": 91,
+      "currentPlayers": 45,
       "ccuYesterdayPeak": 44,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "dicey-dungeons",
@@ -17041,11 +16975,11 @@
     "players": {
       "avgPlayers30d": 45,
       "peakPlayers30d": 77,
-      "currentPlayers": 45,
+      "currentPlayers": 47,
       "ccuYesterdayPeak": 45,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "the-case-of-the-golden-idol",
@@ -17107,11 +17041,11 @@
     "players": {
       "avgPlayers30d": 42,
       "peakPlayers30d": 84,
-      "currentPlayers": 28,
+      "currentPlayers": 32,
       "ccuYesterdayPeak": 56,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "bread-fred",
@@ -17173,11 +17107,11 @@
     "players": {
       "avgPlayers30d": 41,
       "peakPlayers30d": 115,
-      "currentPlayers": 30,
+      "currentPlayers": 38,
       "ccuYesterdayPeak": 65,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "defense-grid-the-awakening",
@@ -17262,11 +17196,11 @@
     "players": {
       "avgPlayers30d": 40,
       "peakPlayers30d": 82,
-      "currentPlayers": 39,
+      "currentPlayers": 41,
       "ccuYesterdayPeak": 60,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "rogue-legacy",
@@ -17328,11 +17262,11 @@
     "players": {
       "avgPlayers30d": 39,
       "peakPlayers30d": 105,
-      "currentPlayers": 41,
+      "currentPlayers": 40,
       "ccuYesterdayPeak": 38,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "trine-2",
@@ -17394,11 +17328,11 @@
     "players": {
       "avgPlayers30d": 39,
       "peakPlayers30d": 151,
-      "currentPlayers": 53,
+      "currentPlayers": 31,
       "ccuYesterdayPeak": 58,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "d-d-lords-of-waterdeep",
@@ -17458,11 +17392,11 @@
     "players": {
       "avgPlayers30d": 34,
       "peakPlayers30d": 62,
-      "currentPlayers": 35,
+      "currentPlayers": 44,
       "ccuYesterdayPeak": 52,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "megaquarium",
@@ -17571,11 +17505,11 @@
     "players": {
       "avgPlayers30d": 33,
       "peakPlayers30d": 70,
-      "currentPlayers": 27,
+      "currentPlayers": 34,
       "ccuYesterdayPeak": 62,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "sunless-sea",
@@ -17637,11 +17571,11 @@
     "players": {
       "avgPlayers30d": 32,
       "peakPlayers30d": 59,
-      "currentPlayers": 23,
+      "currentPlayers": 41,
       "ccuYesterdayPeak": 36,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "niche-a-genetics-survival-game",
@@ -17748,11 +17682,11 @@
     "players": {
       "avgPlayers30d": 30,
       "peakPlayers30d": 81,
-      "currentPlayers": 19,
+      "currentPlayers": 32,
       "ccuYesterdayPeak": 21,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "sable",
@@ -17837,11 +17771,11 @@
     "players": {
       "avgPlayers30d": 30,
       "peakPlayers30d": 85,
-      "currentPlayers": 23,
+      "currentPlayers": 32,
       "ccuYesterdayPeak": 20,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "428-shibuya-scramble",
@@ -17903,11 +17837,11 @@
     "players": {
       "avgPlayers30d": 28,
       "peakPlayers30d": 89,
-      "currentPlayers": 19,
+      "currentPlayers": 10,
       "ccuYesterdayPeak": 10,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "metal-hellsinger",
@@ -17993,11 +17927,11 @@
     "players": {
       "avgPlayers30d": 27,
       "peakPlayers30d": 76,
-      "currentPlayers": 15,
+      "currentPlayers": 18,
       "ccuYesterdayPeak": 15,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "patricks-parabox",
@@ -18059,11 +17993,11 @@
     "players": {
       "avgPlayers30d": 22,
       "peakPlayers30d": 46,
-      "currentPlayers": 22,
+      "currentPlayers": 8,
       "ccuYesterdayPeak": 18,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "offworld-trading-company",
@@ -18148,11 +18082,11 @@
     "players": {
       "avgPlayers30d": 21,
       "peakPlayers30d": 394,
-      "currentPlayers": 17,
+      "currentPlayers": 13,
       "ccuYesterdayPeak": 20,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "dungeon-warfare",
@@ -18214,11 +18148,11 @@
     "players": {
       "avgPlayers30d": 21,
       "peakPlayers30d": 63,
-      "currentPlayers": 6,
+      "currentPlayers": 5,
       "ccuYesterdayPeak": 12,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "trials-rising",
@@ -18280,11 +18214,11 @@
     "players": {
       "avgPlayers30d": 20,
       "peakPlayers30d": 37,
-      "currentPlayers": 25,
+      "currentPlayers": 10,
       "ccuYesterdayPeak": 25,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "mass-effect-2-2010-edition",
@@ -18346,11 +18280,77 @@
     "players": {
       "avgPlayers30d": 19,
       "peakPlayers30d": 42,
-      "currentPlayers": 16,
+      "currentPlayers": 13,
       "ccuYesterdayPeak": 16,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
+  },
+  {
+    "slug": "astrea-six-sided-oracles",
+    "name": "Astrea: Six-Sided Oracles",
+    "nameZh": "Astrea: Six-Sided Oracles",
+    "steamAppId": 1755830,
+    "steamUrl": "https://store.steampowered.com/app/1755830/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1755830/header.jpg",
+    "systems": [
+      "deckbuilding"
+    ],
+    "tags": [
+      "randomness",
+      "planning",
+      "optimization"
+    ],
+    "mechanicCount": 1,
+    "mechanics": [
+      {
+        "id": "deckbuilding-dice-allocation",
+        "nameEn": "Allocating rolled outcomes",
+        "nameZh": "把掷出的结果分配给行动",
+        "system": "deckbuilding",
+        "tags": [
+          "randomness",
+          "planning",
+          "optimization"
+        ],
+        "summaryEn": "Roll first, then decide where each available result will do the most good.",
+        "summaryZh": "骰子先告诉你这回合有什么，再由你决定把它们用在哪里。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/deckbuilding-dice-allocation/",
+        "implementationEn": "Dice supply effects such as Purification and Corruption; choosing self or enemy as target changes their consequences.",
+        "implementationZh": "骰面提供净化或腐化等效果，玩家选择目标；净化与腐化作用在自己或敌人身上会产生不同后果。",
+        "observationEn": "System reference: Combatants, status icons and available dice share the screen. See the linked text source for the rules.",
+        "observationZh": "系统参考图：战斗角色、状态图标与待分配的骰子同屏显示。",
+        "source": "https://store.steampowered.com/app/1755830/",
+        "sourceLabel": "Official store",
+        "image": "https://images.loopyhop.com/gameplayatlas/0f07ca350c732b329b324b11.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 8600,
+      "final": 8600,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 86.00",
+      "finalFormatted": "¥ 86.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 3793,
+      "negative": 336,
+      "total": 4129,
+      "positivePercent": 92,
+      "summaryLabel": "Very Positive"
+    },
+    "players": {
+      "avgPlayers30d": 17,
+      "peakPlayers30d": 35,
+      "currentPlayers": 11,
+      "ccuYesterdayPeak": 17,
+      "ownersEstimate": "100,000 .. 200,000"
+    },
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "apico",
@@ -18435,11 +18435,11 @@
     "players": {
       "avgPlayers30d": 16,
       "peakPlayers30d": 34,
-      "currentPlayers": 10,
+      "currentPlayers": 12,
       "ccuYesterdayPeak": 21,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "lovers-in-a-dangerous-spacetime",
@@ -18501,11 +18501,77 @@
     "players": {
       "avgPlayers30d": 14,
       "peakPlayers30d": 42,
-      "currentPlayers": 12,
+      "currentPlayers": 10,
       "ccuYesterdayPeak": 25,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
+  },
+  {
+    "slug": "transistor",
+    "name": "Transistor",
+    "nameZh": "晶体管",
+    "steamAppId": 237930,
+    "steamUrl": "https://store.steampowered.com/app/237930/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/237930/header.jpg",
+    "systems": [
+      "inventory"
+    ],
+    "tags": [
+      "planning",
+      "optimization",
+      "progression"
+    ],
+    "mechanicCount": 1,
+    "mechanics": [
+      {
+        "id": "inventory-equipment-budget",
+        "nameEn": "Budgeted ability loadouts",
+        "nameZh": "有限槽位的能力配装",
+        "system": "inventory",
+        "tags": [
+          "planning",
+          "optimization",
+          "progression"
+        ],
+        "summaryEn": "Owning every ability does not mean equipping them all.",
+        "summaryZh": "拥有所有能力，也不等于能同时装备。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/inventory-equipment-budget/",
+        "implementationEn": "Functions can be installed as active, upgrade or passive abilities, constrained by memory and slot types.",
+        "implementationZh": "函数可作为主动、升级或被动能力安装，同时受可用内存与各类槽位限制。",
+        "observationEn": "System reference: observe ability ranges and feedback in combat; memory and loadout menus are not open.",
+        "observationZh": "系统参考图：观察函数能力在战场上的范围与反馈；本图未打开内存与配装菜单。",
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=2278545223",
+        "sourceLabel": "Community mechanics guide",
+        "image": "https://images.loopyhop.com/gameplayatlas/954777b9c3f887a3b4e8aac8.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 7600,
+      "final": 7600,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 76.00",
+      "finalFormatted": "¥ 76.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 26320,
+      "negative": 1765,
+      "total": 28085,
+      "positivePercent": 94,
+      "summaryLabel": "Very Positive"
+    },
+    "players": {
+      "avgPlayers30d": 14,
+      "peakPlayers30d": 37,
+      "currentPlayers": 12,
+      "ccuYesterdayPeak": 23,
+      "ownersEstimate": "1,000,000 .. 2,000,000"
+    },
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "recettear-an-item-shops-tale",
@@ -18614,11 +18680,11 @@
     "players": {
       "avgPlayers30d": 13,
       "peakPlayers30d": 25,
-      "currentPlayers": 3,
+      "currentPlayers": 6,
       "ccuYesterdayPeak": 16,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "poker-quest",
@@ -18678,77 +18744,11 @@
     "players": {
       "avgPlayers30d": 13,
       "peakPlayers30d": 27,
-      "currentPlayers": 13,
+      "currentPlayers": 17,
       "ccuYesterdayPeak": 12,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
-  },
-  {
-    "slug": "transistor",
-    "name": "Transistor",
-    "nameZh": "晶体管",
-    "steamAppId": 237930,
-    "steamUrl": "https://store.steampowered.com/app/237930/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/237930/header.jpg",
-    "systems": [
-      "inventory"
-    ],
-    "tags": [
-      "planning",
-      "optimization",
-      "progression"
-    ],
-    "mechanicCount": 1,
-    "mechanics": [
-      {
-        "id": "inventory-equipment-budget",
-        "nameEn": "Budgeted ability loadouts",
-        "nameZh": "有限槽位的能力配装",
-        "system": "inventory",
-        "tags": [
-          "planning",
-          "optimization",
-          "progression"
-        ],
-        "summaryEn": "Owning every ability does not mean equipping them all.",
-        "summaryZh": "拥有所有能力，也不等于能同时装备。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/inventory-equipment-budget/",
-        "implementationEn": "Functions can be installed as active, upgrade or passive abilities, constrained by memory and slot types.",
-        "implementationZh": "函数可作为主动、升级或被动能力安装，同时受可用内存与各类槽位限制。",
-        "observationEn": "System reference: observe ability ranges and feedback in combat; memory and loadout menus are not open.",
-        "observationZh": "系统参考图：观察函数能力在战场上的范围与反馈；本图未打开内存与配装菜单。",
-        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=2278545223",
-        "sourceLabel": "Community mechanics guide",
-        "image": "https://images.loopyhop.com/gameplayatlas/954777b9c3f887a3b4e8aac8.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 7600,
-      "final": 7600,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 76.00",
-      "finalFormatted": "¥ 76.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 26320,
-      "negative": 1765,
-      "total": 28085,
-      "positivePercent": 94,
-      "summaryLabel": "Very Positive"
-    },
-    "players": {
-      "avgPlayers30d": 13,
-      "peakPlayers30d": 37,
-      "currentPlayers": 10,
-      "ccuYesterdayPeak": 23,
-      "ownersEstimate": "1,000,000 .. 2,000,000"
-    },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "twelve-minutes",
@@ -18810,11 +18810,11 @@
     "players": {
       "avgPlayers30d": 13,
       "peakPlayers30d": 38,
-      "currentPlayers": 6,
+      "currentPlayers": 10,
       "ccuYesterdayPeak": 5,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "braid-anniversary-edition",
@@ -18876,11 +18876,11 @@
     "players": {
       "avgPlayers30d": 12,
       "peakPlayers30d": 39,
-      "currentPlayers": 16,
+      "currentPlayers": 4,
       "ccuYesterdayPeak": 11,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "race-for-the-galaxy",
@@ -18940,11 +18940,11 @@
     "players": {
       "avgPlayers30d": 12,
       "peakPlayers30d": 26,
-      "currentPlayers": 11,
+      "currentPlayers": 14,
       "ccuYesterdayPeak": 12,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "spin-rhythm-xd",
@@ -19010,7 +19010,7 @@
       "ccuYesterdayPeak": 19,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "jusant",
@@ -19072,11 +19072,11 @@
     "players": {
       "avgPlayers30d": 9,
       "peakPlayers30d": 28,
-      "currentPlayers": 9,
+      "currentPlayers": 11,
       "ccuYesterdayPeak": 6,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "sanctum-2",
@@ -19162,11 +19162,11 @@
     "players": {
       "avgPlayers30d": 8,
       "peakPlayers30d": 29,
-      "currentPlayers": 2,
+      "currentPlayers": 4,
       "ccuYesterdayPeak": 19,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "vvvvvv",
@@ -19228,11 +19228,11 @@
     "players": {
       "avgPlayers30d": 8,
       "peakPlayers30d": 19,
-      "currentPlayers": 8,
+      "currentPlayers": 16,
       "ccuYesterdayPeak": 10,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "triple-town",
@@ -19294,11 +19294,11 @@
     "players": {
       "avgPlayers30d": 7,
       "peakPlayers30d": 15,
-      "currentPlayers": 7,
+      "currentPlayers": 8,
       "ccuYesterdayPeak": 13,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "oxenfree",
@@ -19405,11 +19405,11 @@
     "players": {
       "avgPlayers30d": 5,
       "peakPlayers30d": 14,
-      "currentPlayers": 6,
+      "currentPlayers": 4,
       "ccuYesterdayPeak": 5,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "sagrada",
@@ -19491,11 +19491,11 @@
     "players": {
       "avgPlayers30d": 5,
       "peakPlayers30d": 16,
-      "currentPlayers": 5,
+      "currentPlayers": 10,
       "ccuYesterdayPeak": 8,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "battle-chef-brigade-deluxe",
@@ -19557,11 +19557,11 @@
     "players": {
       "avgPlayers30d": 5,
       "peakPlayers30d": 15,
-      "currentPlayers": 4,
+      "currentPlayers": 3,
       "ccuYesterdayPeak": 11,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "grindstone",
@@ -19623,11 +19623,11 @@
     "players": {
       "avgPlayers30d": 5,
       "peakPlayers30d": 12,
-      "currentPlayers": 3,
+      "currentPlayers": 5,
       "ccuYesterdayPeak": 8,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "taiji",
@@ -19689,11 +19689,11 @@
     "players": {
       "avgPlayers30d": 4,
       "peakPlayers30d": 11,
-      "currentPlayers": 6,
+      "currentPlayers": 5,
       "ccuYesterdayPeak": 3,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "mark-of-the-ninja",
@@ -19759,7 +19759,7 @@
       "ccuYesterdayPeak": 4,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "paper-trail",
@@ -19821,11 +19821,273 @@
     "players": {
       "avgPlayers30d": 3,
       "peakPlayers30d": 7,
-      "currentPlayers": 6,
+      "currentPlayers": 4,
       "ccuYesterdayPeak": 1,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
+  },
+  {
+    "slug": "bit-trip-runner",
+    "name": "BIT.TRIP RUNNER",
+    "nameZh": "BIT.TRIP RUNNER",
+    "steamAppId": 63710,
+    "steamUrl": "https://store.steampowered.com/app/63710/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63710/header.jpg",
+    "systems": [
+      "movement"
+    ],
+    "tags": [
+      "timing",
+      "dexterity",
+      "precision"
+    ],
+    "mechanicCount": 1,
+    "mechanics": [
+      {
+        "id": "movement-auto-forward",
+        "nameEn": "Choose action timing while moving automatically",
+        "nameZh": "自动前进中选择动作时机",
+        "system": "movement",
+        "tags": [
+          "timing",
+          "dexterity",
+          "precision"
+        ],
+        "summaryEn": "Forward motion is given; you choose when to jump, slide or act.",
+        "summaryZh": "方向已经确定，你只负责在对的时间跳、滑或出手。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/movement-auto-forward/",
+        "implementationEn": "The character automatically runs right while the player jumps, slides or kicks in response to obstacles. Authored levels let repeated attempts build a learned action sequence.",
+        "implementationZh": "角色自动向右奔跑，玩家按障碍要求执行跳跃、滑行或踢击；预设关卡让反复尝试逐渐形成动作顺序。",
+        "observationEn": "System reference: A side view shows the running character, obstacles and platforms. See the linked text source for the rules.",
+        "observationZh": "系统参考图：侧视场景中可见奔跑角色、障碍物与平台。",
+        "source": "https://bittrip.fandom.com/wiki/BIT.TRIP_RUNNER",
+        "sourceLabel": "Community wiki — BIT.TRIP RUNNER",
+        "image": "https://images.loopyhop.com/gameplayatlas/58b411a0d455cd755382035f.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 3600,
+      "final": 3600,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 36.00",
+      "finalFormatted": "¥ 36.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 1589,
+      "negative": 240,
+      "total": 1829,
+      "positivePercent": 87,
+      "summaryLabel": "Very Positive"
+    },
+    "players": {
+      "avgPlayers30d": 2,
+      "peakPlayers30d": 8,
+      "currentPlayers": 1,
+      "ccuYesterdayPeak": 0,
+      "ownersEstimate": "100,000 .. 200,000"
+    },
+    "updatedAt": "2026-12-16T23:47:41.397Z"
+  },
+  {
+    "slug": "journey-of-greed",
+    "name": "Journey of Greed",
+    "nameZh": "冒险公社",
+    "steamAppId": 1032790,
+    "steamUrl": "https://store.steampowered.com/app/1032790/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1032790/header.jpg",
+    "systems": [
+      "cooperation"
+    ],
+    "tags": [
+      "cooperation",
+      "risk",
+      "economy"
+    ],
+    "mechanicCount": 1,
+    "mechanics": [
+      {
+        "id": "cooperation-temporary-alliance",
+        "nameEn": "Temporary alliances and betrayal",
+        "nameZh": "暂时合作与背叛时机",
+        "system": "cooperation",
+        "tags": [
+          "cooperation",
+          "risk",
+          "economy"
+        ],
+        "summaryEn": "Players need each other now but pursue their own victory, so cooperation is repeatedly renegotiated.",
+        "summaryZh": "眼前需要彼此，最后却只想自己赢：每次合作都要重新判断是否可信。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/cooperation-temporary-alliance/",
+        "implementationEn": "Four adventurers compete for coins, repeatedly deciding whether to continue or escape with loot and whether to cooperate or backstab.",
+        "implementationZh": "四名冒险者竞争金币，要不断选择继续还是带财物撤退，以及与他人合作还是背后出手。",
+        "observationEn": "Compare card text affecting yourself, the player to your right and all players. This deck screen does not show a complete betrayal.",
+        "observationZh": "观察卡牌文字中对自己、右侧玩家和所有玩家的不同作用；这是套牌界面，不是一次完整背叛的过程。",
+        "source": "https://store.steampowered.com/app/1032790/",
+        "sourceLabel": "Official Steam store",
+        "image": "https://images.loopyhop.com/gameplayatlas/fb8b2a4a1497252e857aea05.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 2900,
+      "final": 2900,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 29.00",
+      "finalFormatted": "¥ 29.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 1048,
+      "negative": 128,
+      "total": 1176,
+      "positivePercent": 89,
+      "summaryLabel": "Very Positive"
+    },
+    "players": {
+      "avgPlayers30d": 2,
+      "peakPlayers30d": 8,
+      "currentPlayers": 0,
+      "ccuYesterdayPeak": 1,
+      "ownersEstimate": "100,000 .. 200,000"
+    },
+    "updatedAt": "2026-12-16T23:47:41.397Z"
+  },
+  {
+    "slug": "roll-for-the-galaxy",
+    "name": "Roll for the Galaxy",
+    "nameZh": "银河骰子",
+    "steamAppId": 893840,
+    "steamUrl": "https://store.steampowered.com/app/893840/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893840/header.jpg",
+    "systems": [
+      "allocation"
+    ],
+    "tags": [
+      "information",
+      "planning"
+    ],
+    "mechanicCount": 1,
+    "mechanics": [
+      {
+        "id": "allocation-follow-phase",
+        "nameEn": "Choose a phase that others can also use",
+        "nameZh": "我选行动，其他人也能跟着做",
+        "system": "allocation",
+        "tags": [
+          "information",
+          "planning"
+        ],
+        "summaryEn": "Opening your action can also advance an opponent’s plan.",
+        "summaryZh": "自己开启的机会，也可能帮对手推进计划。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/allocation-follow-phase/",
+        "implementationEn": "A die selects a guaranteed phase while worker dice are assigned across phases; phases selected by others also occur, but a player needs assigned workers to act in them.",
+        "implementationZh": "玩家用一枚骰子选择确保发生的阶段，并把工人骰分配到各阶段；别人选择的阶段也会执行，但自己要已分配工人才有相应行动。",
+        "observationEn": "System reference: Dice, worker-assignment areas, action controls and cards share the screen. See the linked text source for the rules.",
+        "observationZh": "系统参考图：骰子与工人分配区域、行动栏和卡牌同屏显示。",
+        "source": "https://www.riograndegames.com/wp-content/uploads/2013/02/Roll-for-the-Galaxy-Rules.pdf",
+        "sourceLabel": "Official rulebook — Rio Grande Games",
+        "image": "https://images.loopyhop.com/gameplayatlas/fc6b79e83ff4580cdbe3c669.webp",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 7800,
+      "final": 7800,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 78.00",
+      "finalFormatted": "¥ 78.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 102,
+      "negative": 12,
+      "total": 114,
+      "positivePercent": 89,
+      "summaryLabel": "Very Positive"
+    },
+    "players": {
+      "avgPlayers30d": 2,
+      "peakPlayers30d": 8,
+      "currentPlayers": 0,
+      "ccuYesterdayPeak": 1,
+      "ownersEstimate": "0 .. 20,000"
+    },
+    "updatedAt": "2026-12-16T23:47:41.397Z"
+  },
+  {
+    "slug": "threes",
+    "name": "Threes!",
+    "nameZh": "小3传奇",
+    "steamAppId": 1818570,
+    "steamUrl": "https://store.steampowered.com/app/1818570/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818570/header.jpg",
+    "systems": [
+      "matching"
+    ],
+    "tags": [
+      "planning",
+      "spatial",
+      "risk"
+    ],
+    "mechanicCount": 1,
+    "mechanics": [
+      {
+        "id": "matching-slide-board-merge",
+        "nameEn": "Slide the whole board to merge numbers",
+        "nameZh": "推动整盘，让数字相遇合并",
+        "system": "matching",
+        "tags": [
+          "planning",
+          "spatial",
+          "risk"
+        ],
+        "summaryEn": "One directional input affects many pieces, so one attractive pair cannot be considered alone.",
+        "summaryZh": "一次方向输入会影响多排物件，不能只盯着眼前的一对。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/matching-slide-board-merge/",
+        "implementationEn": "Each input moves tiles at most one cell; 1 and 2 combine into 3, then equal larger values combine, with a clue about the incoming tile.",
+        "implementationZh": "每次输入最多移动一格；1与2先合为3，此后相同的较大数字相合，并提供下一块的提示。",
+        "observationEn": "System reference: The official instructional image shows numbered tiles alongside the rule that one plus two makes three. See the linked text source for the rules.",
+        "observationZh": "系统参考图：官方说明图把数字方块与一加二得到三的规则并列展示。",
+        "source": "https://dlassets-ssl.xboxlive.com/public/content/3201c2f3-2726-4c73-91b3-a405ef9753d5/GameManual/016b7eb4-0333-422e-8647-d5e4625a4649/en-CA/index.html",
+        "sourceLabel": "Official Xbox game manual — indexed text",
+        "image": "https://images.loopyhop.com/gameplayatlas/e4545d84fa94a2e2278355aa.png",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 2600,
+      "final": 2600,
+      "discountPercent": 0,
+      "initialFormatted": "¥ 26.00",
+      "finalFormatted": "¥ 26.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 48,
+      "negative": 1,
+      "total": 49,
+      "positivePercent": 98,
+      "summaryLabel": "Mostly Positive"
+    },
+    "players": {
+      "avgPlayers30d": 2,
+      "peakPlayers30d": 5,
+      "currentPlayers": 1,
+      "ccuYesterdayPeak": 5,
+      "ownersEstimate": "0 .. 20,000"
+    },
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "frozen-synapse",
@@ -19909,275 +20171,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2,
+      "avgPlayers30d": 1,
       "peakPlayers30d": 4,
       "currentPlayers": 1,
       "ccuYesterdayPeak": 1,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
-  },
-  {
-    "slug": "bit-trip-runner",
-    "name": "BIT.TRIP RUNNER",
-    "nameZh": "BIT.TRIP RUNNER",
-    "steamAppId": 63710,
-    "steamUrl": "https://store.steampowered.com/app/63710/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/63710/header.jpg",
-    "systems": [
-      "movement"
-    ],
-    "tags": [
-      "timing",
-      "dexterity",
-      "precision"
-    ],
-    "mechanicCount": 1,
-    "mechanics": [
-      {
-        "id": "movement-auto-forward",
-        "nameEn": "Choose action timing while moving automatically",
-        "nameZh": "自动前进中选择动作时机",
-        "system": "movement",
-        "tags": [
-          "timing",
-          "dexterity",
-          "precision"
-        ],
-        "summaryEn": "Forward motion is given; you choose when to jump, slide or act.",
-        "summaryZh": "方向已经确定，你只负责在对的时间跳、滑或出手。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/movement-auto-forward/",
-        "implementationEn": "The character automatically runs right while the player jumps, slides or kicks in response to obstacles. Authored levels let repeated attempts build a learned action sequence.",
-        "implementationZh": "角色自动向右奔跑，玩家按障碍要求执行跳跃、滑行或踢击；预设关卡让反复尝试逐渐形成动作顺序。",
-        "observationEn": "System reference: A side view shows the running character, obstacles and platforms. See the linked text source for the rules.",
-        "observationZh": "系统参考图：侧视场景中可见奔跑角色、障碍物与平台。",
-        "source": "https://bittrip.fandom.com/wiki/BIT.TRIP_RUNNER",
-        "sourceLabel": "Community wiki — BIT.TRIP RUNNER",
-        "image": "https://images.loopyhop.com/gameplayatlas/58b411a0d455cd755382035f.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 3600,
-      "final": 3600,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 36.00",
-      "finalFormatted": "¥ 36.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 1589,
-      "negative": 240,
-      "total": 1829,
-      "positivePercent": 87,
-      "summaryLabel": "Very Positive"
-    },
-    "players": {
-      "avgPlayers30d": 2,
-      "peakPlayers30d": 8,
-      "currentPlayers": 0,
-      "ccuYesterdayPeak": 0,
-      "ownersEstimate": "100,000 .. 200,000"
-    },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
-  },
-  {
-    "slug": "journey-of-greed",
-    "name": "Journey of Greed",
-    "nameZh": "冒险公社",
-    "steamAppId": 1032790,
-    "steamUrl": "https://store.steampowered.com/app/1032790/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1032790/header.jpg",
-    "systems": [
-      "cooperation"
-    ],
-    "tags": [
-      "cooperation",
-      "risk",
-      "economy"
-    ],
-    "mechanicCount": 1,
-    "mechanics": [
-      {
-        "id": "cooperation-temporary-alliance",
-        "nameEn": "Temporary alliances and betrayal",
-        "nameZh": "暂时合作与背叛时机",
-        "system": "cooperation",
-        "tags": [
-          "cooperation",
-          "risk",
-          "economy"
-        ],
-        "summaryEn": "Players need each other now but pursue their own victory, so cooperation is repeatedly renegotiated.",
-        "summaryZh": "眼前需要彼此，最后却只想自己赢：每次合作都要重新判断是否可信。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/cooperation-temporary-alliance/",
-        "implementationEn": "Four adventurers compete for coins, repeatedly deciding whether to continue or escape with loot and whether to cooperate or backstab.",
-        "implementationZh": "四名冒险者竞争金币，要不断选择继续还是带财物撤退，以及与他人合作还是背后出手。",
-        "observationEn": "Compare card text affecting yourself, the player to your right and all players. This deck screen does not show a complete betrayal.",
-        "observationZh": "观察卡牌文字中对自己、右侧玩家和所有玩家的不同作用；这是套牌界面，不是一次完整背叛的过程。",
-        "source": "https://store.steampowered.com/app/1032790/",
-        "sourceLabel": "Official Steam store",
-        "image": "https://images.loopyhop.com/gameplayatlas/fb8b2a4a1497252e857aea05.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 2900,
-      "final": 2900,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 29.00",
-      "finalFormatted": "¥ 29.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 1048,
-      "negative": 128,
-      "total": 1176,
-      "positivePercent": 89,
-      "summaryLabel": "Very Positive"
-    },
-    "players": {
-      "avgPlayers30d": 2,
-      "peakPlayers30d": 8,
-      "currentPlayers": 1,
-      "ccuYesterdayPeak": 1,
-      "ownersEstimate": "100,000 .. 200,000"
-    },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
-  },
-  {
-    "slug": "roll-for-the-galaxy",
-    "name": "Roll for the Galaxy",
-    "nameZh": "银河骰子",
-    "steamAppId": 893840,
-    "steamUrl": "https://store.steampowered.com/app/893840/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/893840/header.jpg",
-    "systems": [
-      "allocation"
-    ],
-    "tags": [
-      "information",
-      "planning"
-    ],
-    "mechanicCount": 1,
-    "mechanics": [
-      {
-        "id": "allocation-follow-phase",
-        "nameEn": "Choose a phase that others can also use",
-        "nameZh": "我选行动，其他人也能跟着做",
-        "system": "allocation",
-        "tags": [
-          "information",
-          "planning"
-        ],
-        "summaryEn": "Opening your action can also advance an opponent’s plan.",
-        "summaryZh": "自己开启的机会，也可能帮对手推进计划。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/allocation-follow-phase/",
-        "implementationEn": "A die selects a guaranteed phase while worker dice are assigned across phases; phases selected by others also occur, but a player needs assigned workers to act in them.",
-        "implementationZh": "玩家用一枚骰子选择确保发生的阶段，并把工人骰分配到各阶段；别人选择的阶段也会执行，但自己要已分配工人才有相应行动。",
-        "observationEn": "System reference: Dice, worker-assignment areas, action controls and cards share the screen. See the linked text source for the rules.",
-        "observationZh": "系统参考图：骰子与工人分配区域、行动栏和卡牌同屏显示。",
-        "source": "https://www.riograndegames.com/wp-content/uploads/2013/02/Roll-for-the-Galaxy-Rules.pdf",
-        "sourceLabel": "Official rulebook — Rio Grande Games",
-        "image": "https://images.loopyhop.com/gameplayatlas/fc6b79e83ff4580cdbe3c669.webp",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 7800,
-      "final": 7800,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 78.00",
-      "finalFormatted": "¥ 78.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 102,
-      "negative": 12,
-      "total": 114,
-      "positivePercent": 89,
-      "summaryLabel": "Very Positive"
-    },
-    "players": {
-      "avgPlayers30d": 2,
-      "peakPlayers30d": 8,
-      "currentPlayers": 2,
-      "ccuYesterdayPeak": 1,
-      "ownersEstimate": "0 .. 20,000"
-    },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
-  },
-  {
-    "slug": "threes",
-    "name": "Threes!",
-    "nameZh": "小3传奇",
-    "steamAppId": 1818570,
-    "steamUrl": "https://store.steampowered.com/app/1818570/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1818570/header.jpg",
-    "systems": [
-      "matching"
-    ],
-    "tags": [
-      "planning",
-      "spatial",
-      "risk"
-    ],
-    "mechanicCount": 1,
-    "mechanics": [
-      {
-        "id": "matching-slide-board-merge",
-        "nameEn": "Slide the whole board to merge numbers",
-        "nameZh": "推动整盘，让数字相遇合并",
-        "system": "matching",
-        "tags": [
-          "planning",
-          "spatial",
-          "risk"
-        ],
-        "summaryEn": "One directional input affects many pieces, so one attractive pair cannot be considered alone.",
-        "summaryZh": "一次方向输入会影响多排物件，不能只盯着眼前的一对。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/matching-slide-board-merge/",
-        "implementationEn": "Each input moves tiles at most one cell; 1 and 2 combine into 3, then equal larger values combine, with a clue about the incoming tile.",
-        "implementationZh": "每次输入最多移动一格；1与2先合为3，此后相同的较大数字相合，并提供下一块的提示。",
-        "observationEn": "System reference: The official instructional image shows numbered tiles alongside the rule that one plus two makes three. See the linked text source for the rules.",
-        "observationZh": "系统参考图：官方说明图把数字方块与一加二得到三的规则并列展示。",
-        "source": "https://dlassets-ssl.xboxlive.com/public/content/3201c2f3-2726-4c73-91b3-a405ef9753d5/GameManual/016b7eb4-0333-422e-8647-d5e4625a4649/en-CA/index.html",
-        "sourceLabel": "Official Xbox game manual — indexed text",
-        "image": "https://images.loopyhop.com/gameplayatlas/e4545d84fa94a2e2278355aa.png",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 2600,
-      "final": 2600,
-      "discountPercent": 0,
-      "initialFormatted": "¥ 26.00",
-      "finalFormatted": "¥ 26.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 48,
-      "negative": 1,
-      "total": 49,
-      "positivePercent": 98,
-      "summaryLabel": "Mostly Positive"
-    },
-    "players": {
-      "avgPlayers30d": 2,
-      "peakPlayers30d": 5,
-      "currentPlayers": 3,
-      "ccuYesterdayPeak": 5,
-      "ownersEstimate": "0 .. 20,000"
-    },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "save-room-organization-puzzle",
@@ -20243,7 +20243,7 @@
       "ccuYesterdayPeak": 0,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "the-bridge",
@@ -20305,11 +20305,11 @@
     "players": {
       "avgPlayers30d": 1,
       "peakPlayers30d": 4,
-      "currentPlayers": 1,
+      "currentPlayers": 0,
       "ccuYesterdayPeak": 1,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "canabalt",
@@ -20397,7 +20397,7 @@
       "ccuYesterdayPeak": 0,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "graze-counter-gm",
@@ -20463,7 +20463,7 @@
       "ccuYesterdayPeak": 0,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "tengami",
@@ -20529,7 +20529,7 @@
       "ccuYesterdayPeak": 0,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "the-gardens-between",
@@ -20591,11 +20591,11 @@
     "players": {
       "avgPlayers30d": 0,
       "peakPlayers30d": 3,
-      "currentPlayers": 1,
+      "currentPlayers": 0,
       "ccuYesterdayPeak": 0,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "rhythm-doctor",
@@ -20679,11 +20679,11 @@
     "players": {
       "avgPlayers30d": null,
       "peakPlayers30d": null,
-      "currentPlayers": 55,
+      "currentPlayers": 40,
       "ccuYesterdayPeak": 109,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "heavens-vault",
@@ -20745,11 +20745,11 @@
     "players": {
       "avgPlayers30d": null,
       "peakPlayers30d": null,
-      "currentPlayers": 13,
+      "currentPlayers": 7,
       "ccuYesterdayPeak": 4,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "muse-dash",
@@ -20811,11 +20811,11 @@
     "players": {
       "avgPlayers30d": null,
       "peakPlayers30d": null,
-      "currentPlayers": 423,
+      "currentPlayers": 220,
       "ccuYesterdayPeak": 937,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "candy-crush-saga",
@@ -20951,7 +20951,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "teamfight-tactics",
@@ -21084,7 +21084,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "mario-kart-8-deluxe",
@@ -21197,7 +21197,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "rhythm-heaven-megamix",
@@ -21264,7 +21264,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "toon-blast",
@@ -21332,7 +21332,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "2048",
@@ -21377,7 +21377,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "blockudoku",
@@ -21422,7 +21422,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "gran-turismo-7",
@@ -21467,7 +21467,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "hill-climb-racing-2",
@@ -21512,7 +21512,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "homescapes",
@@ -21557,7 +21557,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "merge-dragons",
@@ -21602,7 +21602,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "pet-rescue-saga",
@@ -21647,7 +21647,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "ticket-to-ride-classic-edition",
@@ -21690,7 +21690,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   },
   {
     "slug": "two-dots",
@@ -21735,6 +21735,6 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-16T16:41:34.940Z"
+    "updatedAt": "2026-12-16T23:47:41.397Z"
   }
 ]
