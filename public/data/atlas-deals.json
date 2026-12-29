@@ -97,20 +97,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 28745,
-      "negative": 1875,
-      "total": 30620,
+      "positive": 28750,
+      "negative": 1878,
+      "total": 30628,
       "positivePercent": 94,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 110,
+      "avgPlayers30d": 111,
       "peakPlayers30d": 234,
-      "currentPlayers": 151,
-      "ccuYesterdayPeak": 216,
+      "currentPlayers": 134,
+      "ccuYesterdayPeak": 211,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "dying-light-2-stay-human",
@@ -240,13 +240,13 @@
       "summaryLabel": "Mostly Positive"
     },
     "players": {
-      "avgPlayers30d": 9450,
+      "avgPlayers30d": 9617,
       "peakPlayers30d": 29071,
-      "currentPlayers": 9286,
+      "currentPlayers": 23030,
       "ccuYesterdayPeak": 23960,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "astroneer",
@@ -306,13 +306,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 6632,
+      "avgPlayers30d": 6766,
       "peakPlayers30d": 21382,
-      "currentPlayers": 8673,
+      "currentPlayers": 13917,
       "ccuYesterdayPeak": 15292,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "green-hell",
@@ -436,13 +436,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 4728,
-      "peakPlayers30d": 12616,
-      "currentPlayers": 2124,
-      "ccuYesterdayPeak": 9995,
+      "avgPlayers30d": 4663,
+      "peakPlayers30d": 12125,
+      "currentPlayers": 8522,
+      "ccuYesterdayPeak": 9171,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "detroit-become-human",
@@ -502,13 +502,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 4546,
-      "peakPlayers30d": 14246,
-      "currentPlayers": 3721,
+      "avgPlayers30d": 4456,
+      "peakPlayers30d": 13092,
+      "currentPlayers": 7869,
       "ccuYesterdayPeak": 8070,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "hitman-world-of-assassination",
@@ -704,13 +704,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 3207,
+      "avgPlayers30d": 3202,
       "peakPlayers30d": 5340,
-      "currentPlayers": 3184,
+      "currentPlayers": 4815,
       "ccuYesterdayPeak": 4894,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "grim-dawn",
@@ -816,13 +816,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2911,
-      "peakPlayers30d": 5781,
-      "currentPlayers": 2814,
+      "avgPlayers30d": 2889,
+      "peakPlayers30d": 5625,
+      "currentPlayers": 4901,
       "ccuYesterdayPeak": 4977,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "disco-elysium",
@@ -907,13 +907,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1471,
+      "avgPlayers30d": 1478,
       "peakPlayers30d": 3008,
-      "currentPlayers": 2027,
-      "ccuYesterdayPeak": 3010,
+      "currentPlayers": 2363,
+      "ccuYesterdayPeak": 2856,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "danganronpa-trigger-happy-havoc",
@@ -966,20 +966,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 36948,
-      "negative": 1526,
-      "total": 38474,
+      "positive": 36988,
+      "negative": 1527,
+      "total": 38515,
       "positivePercent": 96,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
       "avgPlayers30d": 873,
       "peakPlayers30d": 1736,
-      "currentPlayers": 1340,
-      "ccuYesterdayPeak": 1663,
+      "currentPlayers": 1681,
+      "ccuYesterdayPeak": 1644,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "moonlighter",
@@ -1063,13 +1063,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 210,
+      "avgPlayers30d": 209,
       "peakPlayers30d": 353,
-      "currentPlayers": 280,
+      "currentPlayers": 267,
       "ccuYesterdayPeak": 312,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "shadow-tactics-blades-of-the-shogun",
@@ -1146,20 +1146,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 29800,
+      "positive": 29805,
       "negative": 1241,
-      "total": 31041,
+      "total": 31046,
       "positivePercent": 96,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 139,
+      "avgPlayers30d": 137,
       "peakPlayers30d": 330,
-      "currentPlayers": 74,
-      "ccuYesterdayPeak": 234,
+      "currentPlayers": 196,
+      "ccuYesterdayPeak": 192,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "crypt-of-the-necrodancer",
@@ -1243,13 +1243,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 132,
+      "avgPlayers30d": 133,
       "peakPlayers30d": 240,
-      "currentPlayers": 125,
+      "currentPlayers": 162,
       "ccuYesterdayPeak": 175,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "beholder",
@@ -1311,11 +1311,11 @@
     "players": {
       "avgPlayers30d": 89,
       "peakPlayers30d": 202,
-      "currentPlayers": 66,
+      "currentPlayers": 149,
       "ccuYesterdayPeak": 161,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "rogue-legacy",
@@ -1377,11 +1377,11 @@
     "players": {
       "avgPlayers30d": 49,
       "peakPlayers30d": 105,
-      "currentPlayers": 48,
+      "currentPlayers": 47,
       "ccuYesterdayPeak": 71,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "trine-2",
@@ -1443,11 +1443,11 @@
     "players": {
       "avgPlayers30d": 49,
       "peakPlayers30d": 151,
-      "currentPlayers": 34,
+      "currentPlayers": 70,
       "ccuYesterdayPeak": 50,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "offworld-trading-company",
@@ -1530,13 +1530,13 @@
       "summaryLabel": "Mostly Positive"
     },
     "players": {
-      "avgPlayers30d": 23,
+      "avgPlayers30d": 24,
       "peakPlayers30d": 67,
-      "currentPlayers": 50,
+      "currentPlayers": 34,
       "ccuYesterdayPeak": 43,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "darkest-dungeon",
@@ -1641,13 +1641,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 3039,
-      "peakPlayers30d": 6057,
-      "currentPlayers": 2079,
+      "avgPlayers30d": 3003,
+      "peakPlayers30d": 5857,
+      "currentPlayers": 4381,
       "ccuYesterdayPeak": 4424,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "xcom-2",
@@ -1819,13 +1819,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2368,
+      "avgPlayers30d": 2367,
       "peakPlayers30d": 3672,
-      "currentPlayers": 2614,
+      "currentPlayers": 3290,
       "ccuYesterdayPeak": 3436,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "titanfall-2",
@@ -1956,13 +1956,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1589,
-      "peakPlayers30d": 3557,
-      "currentPlayers": 1529,
+      "avgPlayers30d": 1567,
+      "peakPlayers30d": 3187,
+      "currentPlayers": 2397,
       "ccuYesterdayPeak": 2602,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "the-talos-principle",
@@ -2024,11 +2024,11 @@
     "players": {
       "avgPlayers30d": 87,
       "peakPlayers30d": 195,
-      "currentPlayers": 114,
+      "currentPlayers": 142,
       "ccuYesterdayPeak": 188,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "thief",
@@ -2127,20 +2127,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 13204,
+      "positive": 13205,
       "negative": 4319,
-      "total": 17523,
+      "total": 17524,
       "positivePercent": 75,
       "summaryLabel": "Mostly Positive"
     },
     "players": {
       "avgPlayers30d": 77,
       "peakPlayers30d": 172,
-      "currentPlayers": 66,
-      "ccuYesterdayPeak": 125,
+      "currentPlayers": 107,
+      "ccuYesterdayPeak": 135,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "brewmaster-beer-brewing-simulator",
@@ -2202,11 +2202,11 @@
     "players": {
       "avgPlayers30d": 14,
       "peakPlayers30d": 43,
-      "currentPlayers": 4,
+      "currentPlayers": 11,
       "ccuYesterdayPeak": 14,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "battle-chef-brigade-deluxe",
@@ -2268,11 +2268,11 @@
     "players": {
       "avgPlayers30d": 6,
       "peakPlayers30d": 15,
-      "currentPlayers": 7,
+      "currentPlayers": 9,
       "ccuYesterdayPeak": 4,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "tengami",
@@ -2334,11 +2334,11 @@
     "players": {
       "avgPlayers30d": 0,
       "peakPlayers30d": 0,
-      "currentPlayers": 0,
+      "currentPlayers": 1,
       "ccuYesterdayPeak": 1,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "the-elder-scrolls-v-skyrim-special-edition",
@@ -2423,13 +2423,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 24176,
+      "avgPlayers30d": 24082,
       "peakPlayers30d": 42151,
-      "currentPlayers": 29351,
+      "currentPlayers": 26282,
       "ccuYesterdayPeak": 35213,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "kingdom-two-crowns",
@@ -2489,13 +2489,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2665,
+      "avgPlayers30d": 2648,
       "peakPlayers30d": 7389,
-      "currentPlayers": 1331,
+      "currentPlayers": 3015,
       "ccuYesterdayPeak": 3163,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "portal-2",
@@ -2648,13 +2648,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1654,
+      "avgPlayers30d": 1667,
       "peakPlayers30d": 3936,
-      "currentPlayers": 2346,
+      "currentPlayers": 3231,
       "ccuYesterdayPeak": 3610,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "enter-the-gungeon",
@@ -2754,20 +2754,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 76072,
-      "negative": 3896,
-      "total": 79968,
+      "positive": 76079,
+      "negative": 3898,
+      "total": 79977,
       "positivePercent": 95,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 711,
+      "avgPlayers30d": 708,
       "peakPlayers30d": 1131,
-      "currentPlayers": 836,
-      "ccuYesterdayPeak": 977,
+      "currentPlayers": 888,
+      "ccuYesterdayPeak": 963,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "portal",
@@ -2820,20 +2820,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 174371,
-      "negative": 2569,
-      "total": 176940,
+      "positive": 174474,
+      "negative": 2571,
+      "total": 177045,
       "positivePercent": 99,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 550,
+      "avgPlayers30d": 556,
       "peakPlayers30d": 1340,
-      "currentPlayers": 841,
-      "ccuYesterdayPeak": 1326,
+      "currentPlayers": 990,
+      "ccuYesterdayPeak": 1220,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "dragon-age-origins",
@@ -2986,13 +2986,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 431,
+      "avgPlayers30d": 428,
       "peakPlayers30d": 824,
-      "currentPlayers": 524,
+      "currentPlayers": 472,
       "ccuYesterdayPeak": 682,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "bejeweled-3",
@@ -3097,13 +3097,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 384,
+      "avgPlayers30d": 383,
       "peakPlayers30d": 516,
-      "currentPlayers": 373,
+      "currentPlayers": 378,
       "ccuYesterdayPeak": 406,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "my-time-at-portia",
@@ -3235,11 +3235,11 @@
     "players": {
       "avgPlayers30d": 304,
       "peakPlayers30d": 550,
-      "currentPlayers": 248,
+      "currentPlayers": 454,
       "ccuYesterdayPeak": 476,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "monster-train",
@@ -3461,11 +3461,11 @@
     "players": {
       "avgPlayers30d": 116,
       "peakPlayers30d": 216,
-      "currentPlayers": 107,
-      "ccuYesterdayPeak": 197,
+      "currentPlayers": 187,
+      "ccuYesterdayPeak": 198,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "gemcraft-chasing-shadows",
@@ -3556,7 +3556,7 @@
       "ccuYesterdayPeak": 88,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "the-walking-dead-season-two",
@@ -3656,20 +3656,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 26088,
+      "positive": 26089,
       "negative": 929,
-      "total": 27017,
+      "total": 27018,
       "positivePercent": 97,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
       "avgPlayers30d": 55,
       "peakPlayers30d": 108,
-      "currentPlayers": 93,
-      "ccuYesterdayPeak": 108,
+      "currentPlayers": 55,
+      "ccuYesterdayPeak": 100,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "niche-a-genetics-survival-game",
@@ -3776,11 +3776,11 @@
     "players": {
       "avgPlayers30d": 31,
       "peakPlayers30d": 66,
-      "currentPlayers": 45,
+      "currentPlayers": 26,
       "ccuYesterdayPeak": 24,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "428-shibuya-scramble",
@@ -3842,11 +3842,11 @@
     "players": {
       "avgPlayers30d": 28,
       "peakPlayers30d": 82,
-      "currentPlayers": 16,
+      "currentPlayers": 60,
       "ccuYesterdayPeak": 9,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "trials-rising",
@@ -3908,11 +3908,11 @@
     "players": {
       "avgPlayers30d": 21,
       "peakPlayers30d": 37,
-      "currentPlayers": 30,
+      "currentPlayers": 26,
       "ccuYesterdayPeak": 17,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "dungeon-warfare",
@@ -3972,13 +3972,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 20,
-      "peakPlayers30d": 63,
-      "currentPlayers": 7,
+      "avgPlayers30d": 19,
+      "peakPlayers30d": 60,
+      "currentPlayers": 11,
       "ccuYesterdayPeak": 9,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "mass-effect-2-2010-edition",
@@ -4040,11 +4040,11 @@
     "players": {
       "avgPlayers30d": 18,
       "peakPlayers30d": 42,
-      "currentPlayers": 21,
+      "currentPlayers": 18,
       "ccuYesterdayPeak": 16,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "apico",
@@ -4129,11 +4129,11 @@
     "players": {
       "avgPlayers30d": 17,
       "peakPlayers30d": 42,
-      "currentPlayers": 26,
+      "currentPlayers": 20,
       "ccuYesterdayPeak": 32,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "recettear-an-item-shops-tale",
@@ -4242,11 +4242,11 @@
     "players": {
       "avgPlayers30d": 16,
       "peakPlayers30d": 34,
-      "currentPlayers": 23,
+      "currentPlayers": 31,
       "ccuYesterdayPeak": 18,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "poker-quest",
@@ -4306,11 +4306,11 @@
     "players": {
       "avgPlayers30d": 14,
       "peakPlayers30d": 25,
-      "currentPlayers": 22,
+      "currentPlayers": 18,
       "ccuYesterdayPeak": 16,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "transistor",
@@ -4370,13 +4370,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 14,
+      "avgPlayers30d": 13,
       "peakPlayers30d": 32,
-      "currentPlayers": 16,
+      "currentPlayers": 18,
       "ccuYesterdayPeak": 26,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "sanctum-2",
@@ -4462,11 +4462,11 @@
     "players": {
       "avgPlayers30d": 9,
       "peakPlayers30d": 30,
-      "currentPlayers": 20,
+      "currentPlayers": 15,
       "ccuYesterdayPeak": 11,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "triple-town",
@@ -4532,7 +4532,7 @@
       "ccuYesterdayPeak": 8,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "paper-trail",
@@ -4594,11 +4594,11 @@
     "players": {
       "avgPlayers30d": 4,
       "peakPlayers30d": 16,
-      "currentPlayers": 5,
-      "ccuYesterdayPeak": 4,
+      "currentPlayers": 10,
+      "ccuYesterdayPeak": 6,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "slay-the-spire",
@@ -4929,13 +4929,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 6166,
+      "avgPlayers30d": 6173,
       "peakPlayers30d": 10744,
-      "currentPlayers": 5074,
-      "ccuYesterdayPeak": 10341,
+      "currentPlayers": 9946,
+      "ccuYesterdayPeak": 10069,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "divinity-original-sin-2",
@@ -5018,13 +5018,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 4729,
+      "avgPlayers30d": 4717,
       "peakPlayers30d": 9649,
-      "currentPlayers": 5141,
+      "currentPlayers": 8151,
       "ccuYesterdayPeak": 8360,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "sea-of-thieves",
@@ -5133,13 +5133,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 4517,
+      "avgPlayers30d": 4529,
       "peakPlayers30d": 12726,
-      "currentPlayers": 7675,
+      "currentPlayers": 8104,
       "ccuYesterdayPeak": 11900,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "overcooked-2",
@@ -5269,13 +5269,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 3979,
+      "avgPlayers30d": 4016,
       "peakPlayers30d": 24239,
-      "currentPlayers": 2001,
+      "currentPlayers": 16980,
       "ccuYesterdayPeak": 18214,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "hades",
@@ -5432,13 +5432,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 3846,
-      "peakPlayers30d": 7684,
-      "currentPlayers": 4166,
+      "avgPlayers30d": 3828,
+      "peakPlayers30d": 7443,
+      "currentPlayers": 7164,
       "ccuYesterdayPeak": 7117,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "the-long-dark",
@@ -5655,13 +5655,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 3359,
+      "avgPlayers30d": 3358,
       "peakPlayers30d": 5853,
-      "currentPlayers": 2998,
+      "currentPlayers": 4923,
       "ccuYesterdayPeak": 5055,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "fallout-new-vegas",
@@ -5714,20 +5714,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 205754,
-      "negative": 8764,
-      "total": 214518,
+      "positive": 205798,
+      "negative": 8765,
+      "total": 214563,
       "positivePercent": 96,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 3118,
+      "avgPlayers30d": 3117,
       "peakPlayers30d": 5136,
-      "currentPlayers": 4621,
-      "ccuYesterdayPeak": 5138,
+      "currentPlayers": 2711,
+      "ccuYesterdayPeak": 4922,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "subnautica",
@@ -5805,20 +5805,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 336492,
-      "negative": 9837,
-      "total": 346329,
+      "positive": 336585,
+      "negative": 9840,
+      "total": 346425,
       "positivePercent": 97,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 2678,
+      "avgPlayers30d": 2692,
       "peakPlayers30d": 5694,
-      "currentPlayers": 3391,
-      "ccuYesterdayPeak": 5594,
+      "currentPlayers": 5032,
+      "ccuYesterdayPeak": 5113,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "anno-1800",
@@ -5878,13 +5878,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2010,
+      "avgPlayers30d": 1995,
       "peakPlayers30d": 4069,
-      "currentPlayers": 1744,
-      "ccuYesterdayPeak": 4093,
+      "currentPlayers": 3390,
+      "ccuYesterdayPeak": 3439,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "celeste",
@@ -6035,13 +6035,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1894,
+      "avgPlayers30d": 1888,
       "peakPlayers30d": 2949,
-      "currentPlayers": 1998,
+      "currentPlayers": 2523,
       "ccuYesterdayPeak": 2537,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "phoenix-wright-ace-attorney-trilogy",
@@ -6101,13 +6101,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1570,
+      "avgPlayers30d": 1592,
       "peakPlayers30d": 3697,
-      "currentPlayers": 1746,
-      "ccuYesterdayPeak": 3469,
+      "currentPlayers": 3092,
+      "ccuYesterdayPeak": 3227,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "planet-zoo",
@@ -6259,13 +6259,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1431,
+      "avgPlayers30d": 1423,
       "peakPlayers30d": 2468,
-      "currentPlayers": 1240,
+      "currentPlayers": 1985,
       "ccuYesterdayPeak": 2127,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "plateup",
@@ -6372,13 +6372,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1427,
+      "avgPlayers30d": 1420,
       "peakPlayers30d": 2757,
-      "currentPlayers": 1776,
+      "currentPlayers": 1746,
       "ccuYesterdayPeak": 1613,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "dont-starve",
@@ -6482,79 +6482,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1262,
+      "avgPlayers30d": 1256,
       "peakPlayers30d": 2658,
-      "currentPlayers": 810,
+      "currentPlayers": 2223,
       "ccuYesterdayPeak": 2301,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
-  },
-  {
-    "slug": "devil-may-cry-5",
-    "name": "Devil May Cry 5",
-    "nameZh": "鬼泣5",
-    "steamAppId": 601150,
-    "steamUrl": "https://store.steampowered.com/app/601150/?cc=cn",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/601150/header.jpg",
-    "systems": [
-      "combat"
-    ],
-    "tags": [
-      "dexterity",
-      "creativity",
-      "timing"
-    ],
-    "mechanicCount": 1,
-    "mechanics": [
-      {
-        "id": "combat-combo-variation",
-        "nameEn": "Combo variety rewards",
-        "nameZh": "连招变化奖励",
-        "system": "combat",
-        "tags": [
-          "dexterity",
-          "creativity",
-          "timing"
-        ],
-        "summaryEn": "Reward expressive attack variety alongside simply winning.",
-        "summaryZh": "不仅要求打赢，还用即时评价推动玩家尝试不同招式。",
-        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/combat-combo-variation/",
-        "implementationEn": "Style ratings encourage varied actions; Dante expands possible sequences through weapon and combat-style switching.",
-        "implementationZh": "风格评价鼓励动作变化；但丁可通过武器与战斗风格切换扩展连招选择。",
-        "observationEn": "System reference: inspect enemy spacing and weapon action; a still does not demonstrate a full combo.",
-        "observationZh": "系统参考图：观察敌人空间与武器动作；单张截图不能证明一整段连招。",
-        "source": "https://www.gamesradar.com/devil-may-cry-5-weapons-combo-sss-rank-how-to/",
-        "sourceLabel": "Game guide / analysis",
-        "image": "https://images.loopyhop.com/gameplayatlas/3f4b6ca9ec43221861d9292f.jpg",
-        "imageKind": "system"
-      }
-    ],
-    "priceCN": {
-      "currency": "CNY",
-      "initial": 14800,
-      "final": 3700,
-      "discountPercent": 75,
-      "initialFormatted": "¥ 148.00",
-      "finalFormatted": "¥ 37.00",
-      "isFree": false,
-      "availableInCN": true
-    },
-    "reviews": {
-      "positive": 116849,
-      "negative": 4622,
-      "total": 121471,
-      "positivePercent": 96,
-      "summaryLabel": "Overwhelmingly Positive"
-    },
-    "players": {
-      "avgPlayers30d": 963,
-      "peakPlayers30d": 2090,
-      "currentPlayers": 728,
-      "ccuYesterdayPeak": 1538,
-      "ownersEstimate": "5,000,000 .. 10,000,000"
-    },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "graveyard-keeper",
@@ -6687,13 +6621,79 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 959,
+      "avgPlayers30d": 957,
       "peakPlayers30d": 1903,
-      "currentPlayers": 1151,
+      "currentPlayers": 1502,
       "ccuYesterdayPeak": 1693,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
+  },
+  {
+    "slug": "devil-may-cry-5",
+    "name": "Devil May Cry 5",
+    "nameZh": "鬼泣5",
+    "steamAppId": 601150,
+    "steamUrl": "https://store.steampowered.com/app/601150/?cc=cn",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/601150/header.jpg",
+    "systems": [
+      "combat"
+    ],
+    "tags": [
+      "dexterity",
+      "creativity",
+      "timing"
+    ],
+    "mechanicCount": 1,
+    "mechanics": [
+      {
+        "id": "combat-combo-variation",
+        "nameEn": "Combo variety rewards",
+        "nameZh": "连招变化奖励",
+        "system": "combat",
+        "tags": [
+          "dexterity",
+          "creativity",
+          "timing"
+        ],
+        "summaryEn": "Reward expressive attack variety alongside simply winning.",
+        "summaryZh": "不仅要求打赢，还用即时评价推动玩家尝试不同招式。",
+        "atlasUrl": "https://gameplayatlas.loopyhop.com/mechanic/combat-combo-variation/",
+        "implementationEn": "Style ratings encourage varied actions; Dante expands possible sequences through weapon and combat-style switching.",
+        "implementationZh": "风格评价鼓励动作变化；但丁可通过武器与战斗风格切换扩展连招选择。",
+        "observationEn": "System reference: inspect enemy spacing and weapon action; a still does not demonstrate a full combo.",
+        "observationZh": "系统参考图：观察敌人空间与武器动作；单张截图不能证明一整段连招。",
+        "source": "https://www.gamesradar.com/devil-may-cry-5-weapons-combo-sss-rank-how-to/",
+        "sourceLabel": "Game guide / analysis",
+        "image": "https://images.loopyhop.com/gameplayatlas/3f4b6ca9ec43221861d9292f.jpg",
+        "imageKind": "system"
+      }
+    ],
+    "priceCN": {
+      "currency": "CNY",
+      "initial": 14800,
+      "final": 3700,
+      "discountPercent": 75,
+      "initialFormatted": "¥ 148.00",
+      "finalFormatted": "¥ 37.00",
+      "isFree": false,
+      "availableInCN": true
+    },
+    "reviews": {
+      "positive": 116860,
+      "negative": 4624,
+      "total": 121484,
+      "positivePercent": 96,
+      "summaryLabel": "Overwhelmingly Positive"
+    },
+    "players": {
+      "avgPlayers30d": 951,
+      "peakPlayers30d": 1964,
+      "currentPlayers": 1443,
+      "ccuYesterdayPeak": 1401,
+      "ownersEstimate": "5,000,000 .. 10,000,000"
+    },
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "dishonored",
@@ -6746,20 +6746,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 66901,
+      "positive": 66915,
       "negative": 1668,
-      "total": 68569,
+      "total": 68583,
       "positivePercent": 98,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 449,
+      "avgPlayers30d": 448,
       "peakPlayers30d": 813,
-      "currentPlayers": 579,
-      "ccuYesterdayPeak": 789,
+      "currentPlayers": 563,
+      "ccuYesterdayPeak": 775,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "ori-and-the-blind-forest",
@@ -6845,13 +6845,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 192,
-      "peakPlayers30d": 623,
-      "currentPlayers": 73,
-      "ccuYesterdayPeak": 475,
+      "avgPlayers30d": 187,
+      "peakPlayers30d": 615,
+      "currentPlayers": 412,
+      "ccuYesterdayPeak": 378,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "the-witness",
@@ -6913,11 +6913,11 @@
     "players": {
       "avgPlayers30d": 149,
       "peakPlayers30d": 276,
-      "currentPlayers": 192,
+      "currentPlayers": 225,
       "ccuYesterdayPeak": 228,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "desperados-iii",
@@ -7069,13 +7069,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 126,
+      "avgPlayers30d": 127,
       "peakPlayers30d": 267,
-      "currentPlayers": 101,
+      "currentPlayers": 226,
       "ccuYesterdayPeak": 165,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "pentiment",
@@ -7180,13 +7180,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 116,
-      "peakPlayers30d": 309,
-      "currentPlayers": 102,
+      "avgPlayers30d": 114,
+      "peakPlayers30d": 267,
+      "currentPlayers": 150,
       "ccuYesterdayPeak": 129,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "orcs-must-die-3",
@@ -7248,11 +7248,11 @@
     "players": {
       "avgPlayers30d": 105,
       "peakPlayers30d": 223,
-      "currentPlayers": 108,
+      "currentPlayers": 179,
       "ccuYesterdayPeak": 136,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "cooking-simulator",
@@ -7337,12 +7337,12 @@
     },
     "players": {
       "avgPlayers30d": 86,
-      "peakPlayers30d": 181,
-      "currentPlayers": 77,
+      "peakPlayers30d": 165,
+      "currentPlayers": 146,
       "ccuYesterdayPeak": 108,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "viewfinder",
@@ -7395,20 +7395,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 11976,
+      "positive": 11990,
       "negative": 692,
-      "total": 12668,
+      "total": 12682,
       "positivePercent": 95,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 68,
+      "avgPlayers30d": 69,
       "peakPlayers30d": 174,
-      "currentPlayers": 68,
-      "ccuYesterdayPeak": 109,
+      "currentPlayers": 119,
+      "ccuYesterdayPeak": 83,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "gears-tactics",
@@ -7513,13 +7513,13 @@
       "summaryLabel": "Mostly Positive"
     },
     "players": {
-      "avgPlayers30d": 59,
+      "avgPlayers30d": 58,
       "peakPlayers30d": 160,
-      "currentPlayers": 56,
+      "currentPlayers": 57,
       "ccuYesterdayPeak": 46,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "tyranny",
@@ -7605,11 +7605,11 @@
     "players": {
       "avgPlayers30d": 56,
       "peakPlayers30d": 131,
-      "currentPlayers": 72,
+      "currentPlayers": 87,
       "ccuYesterdayPeak": 52,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "dicey-dungeons",
@@ -7671,11 +7671,11 @@
     "players": {
       "avgPlayers30d": 52,
       "peakPlayers30d": 99,
-      "currentPlayers": 67,
+      "currentPlayers": 76,
       "ccuYesterdayPeak": 68,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "sonic-all-stars-racing-transformed-collection",
@@ -7782,11 +7782,11 @@
     "players": {
       "avgPlayers30d": 50,
       "peakPlayers30d": 137,
-      "currentPlayers": 86,
-      "ccuYesterdayPeak": 84,
+      "currentPlayers": 69,
+      "ccuYesterdayPeak": 83,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "synthetik-legion-rising",
@@ -7871,11 +7871,11 @@
     "players": {
       "avgPlayers30d": 48,
       "peakPlayers30d": 91,
-      "currentPlayers": 50,
+      "currentPlayers": 34,
       "ccuYesterdayPeak": 51,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "sable",
@@ -7960,11 +7960,11 @@
     "players": {
       "avgPlayers30d": 33,
       "peakPlayers30d": 85,
-      "currentPlayers": 45,
+      "currentPlayers": 37,
       "ccuYesterdayPeak": 26,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "patrician-iv",
@@ -8071,11 +8071,11 @@
     "players": {
       "avgPlayers30d": 26,
       "peakPlayers30d": 58,
-      "currentPlayers": 16,
+      "currentPlayers": 48,
       "ccuYesterdayPeak": 44,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "invisible-inc",
@@ -8183,11 +8183,11 @@
     "players": {
       "avgPlayers30d": 23,
       "peakPlayers30d": 48,
-      "currentPlayers": 25,
+      "currentPlayers": 28,
       "ccuYesterdayPeak": 32,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "vvvvvv",
@@ -8239,14 +8239,21 @@
       "isFree": false,
       "availableInCN": true
     },
-    "reviews": null,
+    "reviews": {
+      "positive": 6504,
+      "negative": 217,
+      "total": 6721,
+      "positivePercent": 97,
+      "summaryLabel": "Overwhelmingly Positive"
+    },
     "players": {
       "avgPlayers30d": 12,
       "peakPlayers30d": 28,
-      "currentPlayers": 16,
-      "ccuYesterdayPeak": null
+      "currentPlayers": 17,
+      "ccuYesterdayPeak": 20,
+      "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "braid-anniversary-edition",
@@ -8306,13 +8313,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 10,
+      "avgPlayers30d": 9,
       "peakPlayers30d": 28,
-      "currentPlayers": 11,
+      "currentPlayers": 15,
       "ccuYesterdayPeak": 9,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "grindstone",
@@ -8374,11 +8381,11 @@
     "players": {
       "avgPlayers30d": 5,
       "peakPlayers30d": 14,
-      "currentPlayers": 5,
+      "currentPlayers": 7,
       "ccuYesterdayPeak": 10,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "monster-hunter-world",
@@ -8462,13 +8469,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 10965,
+      "avgPlayers30d": 10951,
       "peakPlayers30d": 23198,
-      "currentPlayers": 8145,
+      "currentPlayers": 21822,
       "ccuYesterdayPeak": 21790,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "northgard",
@@ -8542,20 +8549,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 46681,
-      "negative": 8147,
-      "total": 54828,
+      "positive": 46685,
+      "negative": 8146,
+      "total": 54831,
       "positivePercent": 85,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1030,
+      "avgPlayers30d": 1026,
       "peakPlayers30d": 1801,
-      "currentPlayers": 897,
-      "ccuYesterdayPeak": 1746,
+      "currentPlayers": 1381,
+      "ccuYesterdayPeak": 1686,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "gloomhaven",
@@ -8617,11 +8624,11 @@
     "players": {
       "avgPlayers30d": 266,
       "peakPlayers30d": 528,
-      "currentPlayers": 356,
-      "ccuYesterdayPeak": 463,
+      "currentPlayers": 345,
+      "ccuYesterdayPeak": 325,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "crusader-kings-iii",
@@ -8705,13 +8712,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 15767,
-      "peakPlayers30d": 27835,
-      "currentPlayers": 14322,
+      "avgPlayers30d": 15629,
+      "peakPlayers30d": 27622,
+      "currentPlayers": 19066,
       "ccuYesterdayPeak": 19802,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "deep-rock-galactic",
@@ -8973,20 +8980,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 300106,
+      "positive": 300155,
       "negative": 8330,
-      "total": 308436,
+      "total": 308485,
       "positivePercent": 97,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 10022,
+      "avgPlayers30d": 10037,
       "peakPlayers30d": 25544,
-      "currentPlayers": 7080,
-      "ccuYesterdayPeak": 14778,
+      "currentPlayers": 13179,
+      "ccuYesterdayPeak": 13166,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "oxygen-not-included",
@@ -9132,20 +9139,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 134125,
-      "negative": 4436,
-      "total": 138561,
+      "positive": 134152,
+      "negative": 4435,
+      "total": 138587,
       "positivePercent": 97,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 8004,
-      "peakPlayers30d": 15064,
-      "currentPlayers": 5814,
-      "ccuYesterdayPeak": 13510,
+      "avgPlayers30d": 7932,
+      "peakPlayers30d": 13687,
+      "currentPlayers": 12545,
+      "ccuYesterdayPeak": 12412,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "cities-skylines",
@@ -9220,20 +9227,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 205005,
-      "negative": 16233,
-      "total": 221238,
+      "positive": 205027,
+      "negative": 16242,
+      "total": 221269,
       "positivePercent": 93,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 6378,
-      "peakPlayers30d": 11687,
-      "currentPlayers": 5235,
-      "ccuYesterdayPeak": 10089,
+      "avgPlayers30d": 6327,
+      "peakPlayers30d": 10789,
+      "currentPlayers": 9282,
+      "ccuYesterdayPeak": 9239,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "total-war-three-kingdoms",
@@ -9316,13 +9323,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 3965,
-      "peakPlayers30d": 8609,
-      "currentPlayers": 2215,
+      "avgPlayers30d": 3918,
+      "peakPlayers30d": 7993,
+      "currentPlayers": 6853,
       "ccuYesterdayPeak": 7126,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "terraforming-mars",
@@ -9382,11 +9389,11 @@
     "players": {
       "avgPlayers30d": 329,
       "peakPlayers30d": 590,
-      "currentPlayers": 339,
+      "currentPlayers": 384,
       "ccuYesterdayPeak": 210,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "bayonetta",
@@ -9446,13 +9453,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 203,
+      "avgPlayers30d": 202,
       "peakPlayers30d": 392,
-      "currentPlayers": 302,
+      "currentPlayers": 270,
       "ccuYesterdayPeak": 324,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "hardspace-shipbreaker",
@@ -9505,20 +9512,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 17598,
-      "negative": 2068,
-      "total": 19666,
+      "positive": 17600,
+      "negative": 2070,
+      "total": 19670,
       "positivePercent": 89,
       "summaryLabel": "Very Positive"
     },
     "players": {
       "avgPlayers30d": 201,
       "peakPlayers30d": 406,
-      "currentPlayers": 289,
-      "ccuYesterdayPeak": 173,
+      "currentPlayers": 211,
+      "ccuYesterdayPeak": 197,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "root",
@@ -9576,13 +9583,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 196,
+      "avgPlayers30d": 198,
       "peakPlayers30d": 503,
-      "currentPlayers": 408,
+      "currentPlayers": 289,
       "ccuYesterdayPeak": 267,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "carcassonne-tiles-tactics",
@@ -9642,11 +9649,11 @@
     "players": {
       "avgPlayers30d": 94,
       "peakPlayers30d": 190,
-      "currentPlayers": 98,
+      "currentPlayers": 114,
       "ccuYesterdayPeak": 137,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "phantom-brigade",
@@ -9708,11 +9715,11 @@
     "players": {
       "avgPlayers30d": 83,
       "peakPlayers30d": 141,
-      "currentPlayers": 116,
+      "currentPlayers": 97,
       "ccuYesterdayPeak": 94,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "dealers-life-2",
@@ -9795,13 +9802,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 59,
-      "peakPlayers30d": 137,
-      "currentPlayers": 46,
+      "avgPlayers30d": 58,
+      "peakPlayers30d": 133,
+      "currentPlayers": 74,
       "ccuYesterdayPeak": 51,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "megaquarium",
@@ -9914,7 +9921,7 @@
       "ccuYesterdayPeak": 36,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "metal-hellsinger",
@@ -10000,11 +10007,11 @@
     "players": {
       "avgPlayers30d": 27,
       "peakPlayers30d": 66,
-      "currentPlayers": 35,
+      "currentPlayers": 20,
       "ccuYesterdayPeak": 33,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "twelve-minutes",
@@ -10066,11 +10073,11 @@
     "players": {
       "avgPlayers30d": 14,
       "peakPlayers30d": 39,
-      "currentPlayers": 24,
+      "currentPlayers": 18,
       "ccuYesterdayPeak": 20,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "sagrada",
@@ -10152,11 +10159,11 @@
     "players": {
       "avgPlayers30d": 6,
       "peakPlayers30d": 26,
-      "currentPlayers": 11,
+      "currentPlayers": 12,
       "ccuYesterdayPeak": 6,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "the-bridge",
@@ -10218,11 +10225,11 @@
     "players": {
       "avgPlayers30d": 1,
       "peakPlayers30d": 6,
-      "currentPlayers": 1,
+      "currentPlayers": 3,
       "ccuYesterdayPeak": 3,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "muse-dash",
@@ -10284,11 +10291,11 @@
     "players": {
       "avgPlayers30d": null,
       "peakPlayers30d": null,
-      "currentPlayers": 392,
-      "ccuYesterdayPeak": 1398,
+      "currentPlayers": 1316,
+      "ccuYesterdayPeak": 1363,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "ftl-faster-than-light",
@@ -10341,20 +10348,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 60002,
+      "positive": 60006,
       "negative": 3294,
-      "total": 63296,
+      "total": 63300,
       "positivePercent": 95,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
       "avgPlayers30d": 745,
       "peakPlayers30d": 1131,
-      "currentPlayers": 901,
-      "ccuYesterdayPeak": 1150,
+      "currentPlayers": 780,
+      "ccuYesterdayPeak": 1098,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "into-the-breach",
@@ -10430,20 +10437,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 18139,
-      "negative": 1163,
-      "total": 19302,
+      "positive": 18146,
+      "negative": 1164,
+      "total": 19310,
       "positivePercent": 94,
       "summaryLabel": "Very Positive"
     },
     "players": {
       "avgPlayers30d": 195,
       "peakPlayers30d": 303,
-      "currentPlayers": 243,
+      "currentPlayers": 259,
       "ccuYesterdayPeak": 281,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "keep-talking-and-nobody-explodes",
@@ -10496,20 +10503,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 14071,
+      "positive": 14075,
       "negative": 382,
-      "total": 14453,
+      "total": 14457,
       "positivePercent": 97,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 107,
+      "avgPlayers30d": 108,
       "peakPlayers30d": 337,
-      "currentPlayers": 166,
-      "ccuYesterdayPeak": 231,
+      "currentPlayers": 141,
+      "ccuYesterdayPeak": 196,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "sunless-sea",
@@ -10571,11 +10578,11 @@
     "players": {
       "avgPlayers30d": 34,
       "peakPlayers30d": 68,
-      "currentPlayers": 39,
+      "currentPlayers": 47,
       "ccuYesterdayPeak": 28,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "the-gardens-between",
@@ -10637,11 +10644,11 @@
     "players": {
       "avgPlayers30d": 1,
       "peakPlayers30d": 2,
-      "currentPlayers": 0,
+      "currentPlayers": 1,
       "ccuYesterdayPeak": 0,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "bloons-td-6",
@@ -10717,20 +10724,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 347926,
-      "negative": 9884,
-      "total": 357810,
+      "positive": 347990,
+      "negative": 9889,
+      "total": 357879,
       "positivePercent": 97,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 10701,
+      "avgPlayers30d": 10684,
       "peakPlayers30d": 22073,
-      "currentPlayers": 10409,
-      "ccuYesterdayPeak": 11673,
+      "currentPlayers": 8506,
+      "ccuYesterdayPeak": 11342,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "spelunky-2",
@@ -10860,13 +10867,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 261,
+      "avgPlayers30d": 262,
       "peakPlayers30d": 470,
-      "currentPlayers": 361,
+      "currentPlayers": 279,
       "ccuYesterdayPeak": 380,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "no-mans-sky",
@@ -10969,20 +10976,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 274527,
-      "negative": 50934,
-      "total": 325461,
+      "positive": 274578,
+      "negative": 50935,
+      "total": 325513,
       "positivePercent": 84,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 7367,
+      "avgPlayers30d": 7328,
       "peakPlayers30d": 12571,
-      "currentPlayers": 8389,
-      "ccuYesterdayPeak": 11722,
+      "currentPlayers": 8709,
+      "ccuYesterdayPeak": 10502,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "kenshi",
@@ -11040,13 +11047,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 3977,
+      "avgPlayers30d": 3980,
       "peakPlayers30d": 6588,
-      "currentPlayers": 5019,
+      "currentPlayers": 5512,
       "ccuYesterdayPeak": 5919,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "melvor-idle",
@@ -11130,13 +11137,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2837,
+      "avgPlayers30d": 2835,
       "peakPlayers30d": 3687,
-      "currentPlayers": 2525,
+      "currentPlayers": 3358,
       "ccuYesterdayPeak": 3283,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "noita",
@@ -11238,20 +11245,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 78572,
-      "negative": 4019,
-      "total": 82591,
+      "positive": 78592,
+      "negative": 4020,
+      "total": 82612,
       "positivePercent": 95,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1693,
+      "avgPlayers30d": 1696,
       "peakPlayers30d": 2806,
-      "currentPlayers": 1879,
-      "ccuYesterdayPeak": 2692,
+      "currentPlayers": 2720,
+      "ccuYesterdayPeak": 2654,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "mindustry",
@@ -11304,20 +11311,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 24626,
+      "positive": 24646,
       "negative": 1069,
-      "total": 25695,
+      "total": 25715,
       "positivePercent": 96,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 670,
+      "avgPlayers30d": 669,
       "peakPlayers30d": 1345,
-      "currentPlayers": 572,
-      "ccuYesterdayPeak": 1345,
+      "currentPlayers": 1293,
+      "ccuYesterdayPeak": 1225,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "dredge",
@@ -11394,20 +11401,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 47299,
+      "positive": 47326,
       "negative": 2054,
-      "total": 49353,
+      "total": 49380,
       "positivePercent": 96,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 662,
+      "avgPlayers30d": 661,
       "peakPlayers30d": 1177,
-      "currentPlayers": 851,
-      "ccuYesterdayPeak": 1188,
+      "currentPlayers": 677,
+      "ccuYesterdayPeak": 1056,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "potion-craft-alchemist-simulator",
@@ -11494,11 +11501,11 @@
     "players": {
       "avgPlayers30d": 471,
       "peakPlayers30d": 874,
-      "currentPlayers": 560,
+      "currentPlayers": 768,
       "ccuYesterdayPeak": 838,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "rogue-legacy-2",
@@ -11575,20 +11582,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 13028,
+      "positive": 13029,
       "negative": 1301,
-      "total": 14329,
+      "total": 14330,
       "positivePercent": 91,
       "summaryLabel": "Very Positive"
     },
     "players": {
       "avgPlayers30d": 193,
       "peakPlayers30d": 344,
-      "currentPlayers": 245,
+      "currentPlayers": 244,
       "ccuYesterdayPeak": 219,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "neon-white",
@@ -11665,20 +11672,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 17233,
+      "positive": 17237,
       "negative": 353,
-      "total": 17586,
+      "total": 17590,
       "positivePercent": 98,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 133,
+      "avgPlayers30d": 132,
       "peakPlayers30d": 238,
-      "currentPlayers": 194,
-      "ccuYesterdayPeak": 108,
+      "currentPlayers": 112,
+      "ccuYesterdayPeak": 201,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "superliminal",
@@ -11738,13 +11745,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 81,
+      "avgPlayers30d": 82,
       "peakPlayers30d": 167,
-      "currentPlayers": 82,
+      "currentPlayers": 119,
       "ccuYesterdayPeak": 114,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "bread-fred",
@@ -11806,11 +11813,11 @@
     "players": {
       "avgPlayers30d": 49,
       "peakPlayers30d": 176,
-      "currentPlayers": 76,
+      "currentPlayers": 43,
       "ccuYesterdayPeak": 43,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "armello",
@@ -11872,11 +11879,11 @@
     "players": {
       "avgPlayers30d": 47,
       "peakPlayers30d": 107,
-      "currentPlayers": 58,
+      "currentPlayers": 47,
       "ccuYesterdayPeak": 44,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "defense-grid-the-awakening",
@@ -11961,11 +11968,11 @@
     "players": {
       "avgPlayers30d": 40,
       "peakPlayers30d": 76,
-      "currentPlayers": 56,
+      "currentPlayers": 43,
       "ccuYesterdayPeak": 61,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "spin-rhythm-xd",
@@ -12027,11 +12034,11 @@
     "players": {
       "avgPlayers30d": 15,
       "peakPlayers30d": 45,
-      "currentPlayers": 19,
+      "currentPlayers": 12,
       "ccuYesterdayPeak": 26,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "jusant",
@@ -12084,20 +12091,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 4649,
-      "negative": 346,
-      "total": 4995,
+      "positive": 3921,
+      "negative": 287,
+      "total": 4208,
       "positivePercent": 93,
       "summaryLabel": "Very Positive"
     },
     "players": {
       "avgPlayers30d": 11,
       "peakPlayers30d": 32,
-      "currentPlayers": 13,
-      "ccuYesterdayPeak": 19,
+      "currentPlayers": 19,
+      "ccuYesterdayPeak": 15,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "journey-of-greed",
@@ -12163,7 +12170,7 @@
       "ccuYesterdayPeak": 1,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "graze-counter-gm",
@@ -12229,7 +12236,7 @@
       "ccuYesterdayPeak": 1,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "heavens-vault",
@@ -12291,11 +12298,11 @@
     "players": {
       "avgPlayers30d": null,
       "peakPlayers30d": null,
-      "currentPlayers": 17,
+      "currentPlayers": 9,
       "ccuYesterdayPeak": 10,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "the-case-of-the-golden-idol",
@@ -12355,13 +12362,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 77,
+      "avgPlayers30d": 79,
       "peakPlayers30d": 266,
-      "currentPlayers": 126,
+      "currentPlayers": 209,
       "ccuYesterdayPeak": 156,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "rust",
@@ -12421,13 +12428,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 83242,
+      "avgPlayers30d": 83320,
       "peakPlayers30d": 136865,
-      "currentPlayers": 80770,
+      "currentPlayers": 111493,
       "ccuYesterdayPeak": 133630,
       "ownersEstimate": "50,000,000 .. 100,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "terraria",
@@ -12628,13 +12635,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 26498,
+      "avgPlayers30d": 26517,
       "peakPlayers30d": 53693,
-      "currentPlayers": 29151,
+      "currentPlayers": 49261,
       "ccuYesterdayPeak": 49027,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "dont-starve-together",
@@ -12764,13 +12771,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 25704,
+      "avgPlayers30d": 25496,
       "peakPlayers30d": 61038,
-      "currentPlayers": 12743,
+      "currentPlayers": 50928,
       "ccuYesterdayPeak": 53343,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "hollow-knight",
@@ -12965,20 +12972,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 501368,
-      "negative": 15665,
-      "total": 517033,
+      "positive": 501722,
+      "negative": 15685,
+      "total": 517407,
       "positivePercent": 97,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 10864,
+      "avgPlayers30d": 10992,
       "peakPlayers30d": 22500,
-      "currentPlayers": 13009,
-      "ccuYesterdayPeak": 21687,
+      "currentPlayers": 20787,
+      "ccuYesterdayPeak": 21220,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "cookie-clicker",
@@ -13124,20 +13131,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 86763,
-      "negative": 3226,
-      "total": 89989,
+      "positive": 86794,
+      "negative": 3229,
+      "total": 90023,
       "positivePercent": 96,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 8022,
+      "avgPlayers30d": 8032,
       "peakPlayers30d": 9790,
-      "currentPlayers": 8772,
-      "ccuYesterdayPeak": 9761,
+      "currentPlayers": 9711,
+      "ccuYesterdayPeak": 9667,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "dave-the-diver",
@@ -13197,13 +13204,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 4094,
+      "avgPlayers30d": 4134,
       "peakPlayers30d": 12896,
-      "currentPlayers": 3556,
+      "currentPlayers": 11585,
       "ccuYesterdayPeak": 12213,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "sekiro-shadows-die-twice",
@@ -13286,13 +13293,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 3787,
+      "avgPlayers30d": 3779,
       "peakPlayers30d": 8877,
-      "currentPlayers": 3525,
-      "ccuYesterdayPeak": 8467,
+      "currentPlayers": 7929,
+      "ccuYesterdayPeak": 8043,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "dead-cells",
@@ -13399,13 +13406,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 2219,
+      "avgPlayers30d": 2217,
       "peakPlayers30d": 4315,
-      "currentPlayers": 1382,
+      "currentPlayers": 3883,
       "ccuYesterdayPeak": 4221,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "outer-wilds",
@@ -13489,13 +13496,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 1163,
+      "avgPlayers30d": 1159,
       "peakPlayers30d": 2088,
-      "currentPlayers": 1471,
+      "currentPlayers": 1690,
       "ccuYesterdayPeak": 2051,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "persona-4-golden",
@@ -13548,20 +13555,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 70283,
+      "positive": 70293,
       "negative": 2085,
-      "total": 72368,
+      "total": 72378,
       "positivePercent": 97,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
       "avgPlayers30d": 890,
       "peakPlayers30d": 1343,
-      "currentPlayers": 1141,
-      "ccuYesterdayPeak": 1330,
+      "currentPlayers": 1219,
+      "ccuYesterdayPeak": 1276,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "chants-of-sennaar",
@@ -13621,13 +13628,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 442,
+      "avgPlayers30d": 439,
       "peakPlayers30d": 960,
-      "currentPlayers": 343,
+      "currentPlayers": 732,
       "ccuYesterdayPeak": 819,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "thronefall",
@@ -13710,13 +13717,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 372,
-      "peakPlayers30d": 839,
-      "currentPlayers": 311,
+      "avgPlayers30d": 367,
+      "peakPlayers30d": 724,
+      "currentPlayers": 549,
       "ccuYesterdayPeak": 578,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "tunic",
@@ -13769,20 +13776,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 15669,
-      "negative": 1538,
-      "total": 17207,
+      "positive": 15677,
+      "negative": 1539,
+      "total": 17216,
       "positivePercent": 91,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 190,
+      "avgPlayers30d": 191,
       "peakPlayers30d": 477,
-      "currentPlayers": 338,
+      "currentPlayers": 300,
       "ccuYesterdayPeak": 451,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "backpack-hero",
@@ -13857,20 +13864,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 6744,
-      "negative": 948,
-      "total": 7692,
-      "positivePercent": 88,
+      "positive": 6413,
+      "negative": 1070,
+      "total": 7483,
+      "positivePercent": 86,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 116,
+      "avgPlayers30d": 115,
       "peakPlayers30d": 161,
-      "currentPlayers": 129,
-      "ccuYesterdayPeak": 88,
+      "currentPlayers": 140,
+      "ccuYesterdayPeak": 125,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "tetris-effect-connected",
@@ -13932,11 +13939,11 @@
     "players": {
       "avgPlayers30d": 114,
       "peakPlayers30d": 196,
-      "currentPlayers": 158,
+      "currentPlayers": 109,
       "ccuYesterdayPeak": 148,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "shattered-pixel-dungeon",
@@ -13996,13 +14003,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 77,
+      "avgPlayers30d": 76,
       "peakPlayers30d": 131,
-      "currentPlayers": 69,
+      "currentPlayers": 82,
       "ccuYesterdayPeak": 71,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "coffee-talk",
@@ -14055,20 +14062,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 10846,
+      "positive": 10849,
       "negative": 619,
-      "total": 11465,
+      "total": 11468,
       "positivePercent": 95,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
       "avgPlayers30d": 29,
       "peakPlayers30d": 62,
-      "currentPlayers": 36,
-      "ccuYesterdayPeak": 25,
+      "currentPlayers": 42,
+      "ccuYesterdayPeak": 37,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "touhou-luna-nights",
@@ -14130,11 +14137,11 @@
     "players": {
       "avgPlayers30d": 29,
       "peakPlayers30d": 71,
-      "currentPlayers": 32,
+      "currentPlayers": 41,
       "ccuYesterdayPeak": 33,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "lovers-in-a-dangerous-spacetime",
@@ -14196,11 +14203,11 @@
     "players": {
       "avgPlayers30d": 20,
       "peakPlayers30d": 61,
-      "currentPlayers": 23,
+      "currentPlayers": 20,
       "ccuYesterdayPeak": 24,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "bit-trip-runner",
@@ -14266,7 +14273,7 @@
       "ccuYesterdayPeak": 4,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "frozen-synapse",
@@ -14352,11 +14359,11 @@
     "players": {
       "avgPlayers30d": 1,
       "peakPlayers30d": 4,
-      "currentPlayers": 2,
+      "currentPlayers": 1,
       "ccuYesterdayPeak": 1,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "canabalt",
@@ -14444,7 +14451,7 @@
       "ccuYesterdayPeak": 1,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "stardew-valley",
@@ -15217,20 +15224,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 900664,
-      "negative": 13388,
-      "total": 914052,
+      "positive": 900971,
+      "negative": 13394,
+      "total": 914365,
       "positivePercent": 99,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 48410,
+      "avgPlayers30d": 48467,
       "peakPlayers30d": 116827,
-      "currentPlayers": 45134,
-      "ccuYesterdayPeak": 111751,
+      "currentPlayers": 104621,
+      "ccuYesterdayPeak": 106683,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "brotato",
@@ -15290,13 +15297,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 9384,
-      "peakPlayers30d": 21176,
-      "currentPlayers": 5473,
+      "avgPlayers30d": 9265,
+      "peakPlayers30d": 19373,
+      "currentPlayers": 14624,
       "ccuYesterdayPeak": 14673,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "among-us",
@@ -15403,13 +15410,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 4768,
+      "avgPlayers30d": 4777,
       "peakPlayers30d": 10779,
-      "currentPlayers": 7363,
+      "currentPlayers": 5615,
       "ccuYesterdayPeak": 10458,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "core-keeper",
@@ -15534,20 +15541,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 48584,
-      "negative": 3702,
-      "total": 52286,
+      "positive": 48597,
+      "negative": 3705,
+      "total": 52302,
       "positivePercent": 93,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 3980,
+      "avgPlayers30d": 3960,
       "peakPlayers30d": 8026,
-      "currentPlayers": 3767,
-      "ccuYesterdayPeak": 7325,
+      "currentPlayers": 6799,
+      "ccuYesterdayPeak": 6554,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "dune-imperium",
@@ -15627,13 +15634,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 389,
+      "avgPlayers30d": 390,
       "peakPlayers30d": 724,
-      "currentPlayers": 436,
+      "currentPlayers": 587,
       "ccuYesterdayPeak": 573,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "wildfrost",
@@ -15716,11 +15723,11 @@
     "players": {
       "avgPlayers30d": 56,
       "peakPlayers30d": 101,
-      "currentPlayers": 74,
+      "currentPlayers": 59,
       "ccuYesterdayPeak": 38,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "astrea-six-sided-oracles",
@@ -15782,11 +15789,11 @@
     "players": {
       "avgPlayers30d": 18,
       "peakPlayers30d": 35,
-      "currentPlayers": 12,
+      "currentPlayers": 24,
       "ccuYesterdayPeak": 16,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "taiji",
@@ -15848,11 +15855,11 @@
     "players": {
       "avgPlayers30d": 5,
       "peakPlayers30d": 17,
-      "currentPlayers": 9,
+      "currentPlayers": 10,
       "ccuYesterdayPeak": 12,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "baldurs-gate-3",
@@ -16053,13 +16060,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 35174,
+      "avgPlayers30d": 35118,
       "peakPlayers30d": 63484,
-      "currentPlayers": 47166,
+      "currentPlayers": 49036,
       "ccuYesterdayPeak": 57399,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "elden-ring",
@@ -16182,20 +16189,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 788194,
-      "negative": 57253,
-      "total": 845447,
+      "positive": 788422,
+      "negative": 57269,
+      "total": 845691,
       "positivePercent": 93,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 23906,
+      "avgPlayers30d": 24023,
       "peakPlayers30d": 49871,
-      "currentPlayers": 30790,
-      "ccuYesterdayPeak": 49641,
+      "currentPlayers": 46561,
+      "ccuYesterdayPeak": 46280,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "kingdom-rush",
@@ -16303,13 +16310,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 545,
-      "peakPlayers30d": 1685,
-      "currentPlayers": 270,
+      "avgPlayers30d": 530,
+      "peakPlayers30d": 1550,
+      "currentPlayers": 757,
       "ccuYesterdayPeak": 293,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "project-zomboid",
@@ -16493,20 +16500,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 362920,
-      "negative": 22257,
-      "total": 385177,
+      "positive": 363122,
+      "negative": 22288,
+      "total": 385410,
       "positivePercent": 94,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 34630,
+      "avgPlayers30d": 34653,
       "peakPlayers30d": 56780,
-      "currentPlayers": 40388,
-      "ccuYesterdayPeak": 57382,
+      "currentPlayers": 49002,
+      "ccuYesterdayPeak": 50560,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "age-of-empires-ii-definitive-edition",
@@ -16586,13 +16593,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 17020,
+      "avgPlayers30d": 16973,
       "peakPlayers30d": 27795,
-      "currentPlayers": 18425,
-      "ccuYesterdayPeak": 27418,
+      "currentPlayers": 21676,
+      "ccuYesterdayPeak": 25789,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "return-of-the-obra-dinn",
@@ -16652,13 +16659,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 156,
+      "avgPlayers30d": 158,
       "peakPlayers30d": 398,
-      "currentPlayers": 270,
-      "ccuYesterdayPeak": 392,
+      "currentPlayers": 341,
+      "ccuYesterdayPeak": 350,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "va-11-hall-a-cyberpunk-bartender-action",
@@ -16741,13 +16748,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 73,
+      "avgPlayers30d": 74,
       "peakPlayers30d": 158,
-      "currentPlayers": 83,
+      "currentPlayers": 131,
       "ccuYesterdayPeak": 142,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "satisfactory",
@@ -17025,14 +17032,21 @@
       "isFree": false,
       "availableInCN": true
     },
-    "reviews": null,
-    "players": {
-      "avgPlayers30d": 15245,
-      "peakPlayers30d": 28707,
-      "currentPlayers": 19002,
-      "ccuYesterdayPeak": null
+    "reviews": {
+      "positive": 234928,
+      "negative": 6375,
+      "total": 241303,
+      "positivePercent": 97,
+      "summaryLabel": "Overwhelmingly Positive"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "players": {
+      "avgPlayers30d": 15257,
+      "peakPlayers30d": 28707,
+      "currentPlayers": 21176,
+      "ccuYesterdayPeak": 27133,
+      "ownersEstimate": "10,000,000 .. 20,000,000"
+    },
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "timberborn",
@@ -17153,20 +17167,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 39139,
-      "negative": 1580,
-      "total": 40719,
+      "positive": 39154,
+      "negative": 1581,
+      "total": 40735,
       "positivePercent": 96,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 2942,
+      "avgPlayers30d": 2935,
       "peakPlayers30d": 4580,
-      "currentPlayers": 3222,
-      "ccuYesterdayPeak": 4608,
+      "currentPlayers": 3624,
+      "ccuYesterdayPeak": 4251,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "dinkum",
@@ -17475,13 +17489,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 644,
-      "peakPlayers30d": 1279,
-      "currentPlayers": 615,
+      "avgPlayers30d": 637,
+      "peakPlayers30d": 1161,
+      "currentPlayers": 1008,
       "ccuYesterdayPeak": 1009,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "baba-is-you",
@@ -17534,20 +17548,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 20872,
-      "negative": 461,
-      "total": 21333,
+      "positive": 20876,
+      "negative": 460,
+      "total": 21336,
       "positivePercent": 98,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 198,
+      "avgPlayers30d": 200,
       "peakPlayers30d": 450,
-      "currentPlayers": 361,
-      "ccuYesterdayPeak": 418,
+      "currentPlayers": 365,
+      "ccuYesterdayPeak": 447,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "patricks-parabox",
@@ -17609,11 +17623,11 @@
     "players": {
       "avgPlayers30d": 27,
       "peakPlayers30d": 63,
-      "currentPlayers": 34,
+      "currentPlayers": 61,
       "ccuYesterdayPeak": 49,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "race-for-the-galaxy",
@@ -17673,11 +17687,11 @@
     "players": {
       "avgPlayers30d": 11,
       "peakPlayers30d": 22,
-      "currentPlayers": 9,
+      "currentPlayers": 12,
       "ccuYesterdayPeak": 12,
       "ownersEstimate": "20,000 .. 50,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "roll-for-the-galaxy",
@@ -17741,7 +17755,7 @@
       "ccuYesterdayPeak": 2,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "vampire-survivors",
@@ -17824,13 +17838,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 3021,
+      "avgPlayers30d": 3043,
       "peakPlayers30d": 5544,
-      "currentPlayers": 4434,
+      "currentPlayers": 4546,
       "ccuYesterdayPeak": 5352,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "rhythm-doctor",
@@ -17914,11 +17928,11 @@
     "players": {
       "avgPlayers30d": null,
       "peakPlayers30d": null,
-      "currentPlayers": 95,
+      "currentPlayers": 166,
       "ccuYesterdayPeak": 199,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "rimworld",
@@ -18203,13 +18217,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 25730,
+      "avgPlayers30d": 25673,
       "peakPlayers30d": 38819,
-      "currentPlayers": 26061,
+      "currentPlayers": 35127,
       "ccuYesterdayPeak": 35051,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "valheim",
@@ -18562,20 +18576,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 473562,
-      "negative": 31316,
-      "total": 504878,
+      "positive": 473622,
+      "negative": 31329,
+      "total": 504951,
       "positivePercent": 94,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 24405,
+      "avgPlayers30d": 24203,
       "peakPlayers30d": 55485,
-      "currentPlayers": 26864,
-      "ccuYesterdayPeak": 43146,
+      "currentPlayers": 26133,
+      "ccuYesterdayPeak": 39471,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "balatro",
@@ -18702,13 +18716,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 6556,
+      "avgPlayers30d": 6567,
       "peakPlayers30d": 8510,
-      "currentPlayers": 7919,
+      "currentPlayers": 8224,
       "ccuYesterdayPeak": 8386,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "chained-together",
@@ -18761,20 +18775,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 50536,
-      "negative": 5877,
-      "total": 56413,
+      "positive": 50553,
+      "negative": 5892,
+      "total": 56445,
       "positivePercent": 90,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 3239,
+      "avgPlayers30d": 3247,
       "peakPlayers30d": 16859,
-      "currentPlayers": 1073,
-      "ccuYesterdayPeak": 13372,
+      "currentPlayers": 10642,
+      "ccuYesterdayPeak": 11560,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "backpack-battles",
@@ -18857,13 +18871,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1005,
-      "peakPlayers30d": 1837,
-      "currentPlayers": 815,
+      "avgPlayers30d": 998,
+      "peakPlayers30d": 1700,
+      "currentPlayers": 1522,
       "ccuYesterdayPeak": 1289,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "caves-of-qud",
@@ -18923,13 +18937,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 609,
+      "avgPlayers30d": 617,
       "peakPlayers30d": 1558,
-      "currentPlayers": 961,
+      "currentPlayers": 546,
       "ccuYesterdayPeak": 954,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "save-room-organization-puzzle",
@@ -18991,11 +19005,11 @@
     "players": {
       "avgPlayers30d": 2,
       "peakPlayers30d": 4,
-      "currentPlayers": 2,
+      "currentPlayers": 1,
       "ccuYesterdayPeak": 2,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "factorio",
@@ -19304,13 +19318,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 13406,
+      "avgPlayers30d": 13352,
       "peakPlayers30d": 21857,
-      "currentPlayers": 14496,
+      "currentPlayers": 17161,
       "ccuYesterdayPeak": 20419,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "dark-souls-iii",
@@ -19363,20 +19377,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 266072,
-      "negative": 15804,
-      "total": 281876,
+      "positive": 266103,
+      "negative": 15803,
+      "total": 281906,
       "positivePercent": 94,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 4415,
+      "avgPlayers30d": 4375,
       "peakPlayers30d": 8183,
-      "currentPlayers": 3828,
-      "ccuYesterdayPeak": 6034,
+      "currentPlayers": 5432,
+      "ccuYesterdayPeak": 5293,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "goose-goose-duck",
@@ -19459,13 +19473,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 2957,
+      "avgPlayers30d": 2942,
       "peakPlayers30d": 10967,
-      "currentPlayers": 1887,
+      "currentPlayers": 7716,
       "ccuYesterdayPeak": 7526,
       "ownersEstimate": "20,000,000 .. 50,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "ngu-idle",
@@ -19525,13 +19539,13 @@
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
-      "avgPlayers30d": 2580,
+      "avgPlayers30d": 2575,
       "peakPlayers30d": 3084,
-      "currentPlayers": 2400,
-      "ccuYesterdayPeak": 2100,
+      "currentPlayers": 2515,
+      "ccuYesterdayPeak": 2527,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "adventure-capitalist",
@@ -19652,20 +19666,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 53011,
-      "negative": 8319,
-      "total": 61330,
+      "positive": 53010,
+      "negative": 8333,
+      "total": 61343,
       "positivePercent": 86,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1478,
+      "avgPlayers30d": 1487,
       "peakPlayers30d": 2980,
-      "currentPlayers": 1381,
-      "ccuYesterdayPeak": 1723,
+      "currentPlayers": 1233,
+      "ccuYesterdayPeak": 1667,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "clicker-heroes",
@@ -19855,20 +19869,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 55755,
-      "negative": 6499,
-      "total": 62254,
+      "positive": 55758,
+      "negative": 6500,
+      "total": 62258,
       "positivePercent": 90,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 1425,
+      "avgPlayers30d": 1421,
       "peakPlayers30d": 1910,
-      "currentPlayers": 1352,
-      "ccuYesterdayPeak": 1573,
+      "currentPlayers": 1512,
+      "ccuYesterdayPeak": 1613,
       "ownersEstimate": "5,000,000 .. 10,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "idling-to-rule-the-gods",
@@ -19928,13 +19942,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 958,
+      "avgPlayers30d": 957,
       "peakPlayers30d": 1108,
-      "currentPlayers": 990,
+      "currentPlayers": 1000,
       "ccuYesterdayPeak": 935,
       "ownersEstimate": "500,000 .. 1,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "catan-universe",
@@ -20015,13 +20029,13 @@
       "summaryLabel": "Mixed"
     },
     "players": {
-      "avgPlayers30d": 851,
+      "avgPlayers30d": 852,
       "peakPlayers30d": 1448,
-      "currentPlayers": 1112,
+      "currentPlayers": 967,
       "ccuYesterdayPeak": 935,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "dota-underlords",
@@ -20142,19 +20156,19 @@
     },
     "reviews": {
       "positive": 74817,
-      "negative": 16172,
-      "total": 90989,
+      "negative": 16174,
+      "total": 90991,
       "positivePercent": 82,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 668,
+      "avgPlayers30d": 665,
       "peakPlayers30d": 1133,
-      "currentPlayers": 496,
-      "ccuYesterdayPeak": 898,
+      "currentPlayers": 804,
+      "ccuYesterdayPeak": 840,
       "ownersEstimate": "10,000,000 .. 20,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "horizon-zero-dawn",
@@ -20238,13 +20252,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 578,
+      "avgPlayers30d": 575,
       "peakPlayers30d": 1260,
-      "currentPlayers": 672,
-      "ccuYesterdayPeak": 1103,
+      "currentPlayers": 720,
+      "ccuYesterdayPeak": 959,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "realm-grinder",
@@ -20304,13 +20318,13 @@
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 305,
+      "avgPlayers30d": 304,
       "peakPlayers30d": 463,
-      "currentPlayers": 330,
+      "currentPlayers": 368,
       "ccuYesterdayPeak": 334,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "super-auto-pets",
@@ -20370,11 +20384,11 @@
     "players": {
       "avgPlayers30d": 289,
       "peakPlayers30d": 400,
-      "currentPlayers": 330,
+      "currentPlayers": 322,
       "ccuYesterdayPeak": 343,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "holocure-save-the-fans",
@@ -20427,20 +20441,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 40661,
+      "positive": 40668,
       "negative": 419,
-      "total": 41080,
+      "total": 41087,
       "positivePercent": 99,
       "summaryLabel": "Overwhelmingly Positive"
     },
     "players": {
       "avgPlayers30d": 218,
-      "peakPlayers30d": 331,
-      "currentPlayers": 288,
-      "ccuYesterdayPeak": 274,
+      "peakPlayers30d": 377,
+      "currentPlayers": 396,
+      "ccuYesterdayPeak": 336,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "we-were-here",
@@ -20493,20 +20507,20 @@
       "availableInCN": true
     },
     "reviews": {
-      "positive": 30185,
-      "negative": 3724,
-      "total": 33909,
+      "positive": 30188,
+      "negative": 3727,
+      "total": 33915,
       "positivePercent": 89,
       "summaryLabel": "Very Positive"
     },
     "players": {
-      "avgPlayers30d": 201,
+      "avgPlayers30d": 199,
       "peakPlayers30d": 470,
-      "currentPlayers": 185,
-      "ccuYesterdayPeak": 391,
+      "currentPlayers": 242,
+      "ccuYesterdayPeak": 386,
       "ownersEstimate": "2,000,000 .. 5,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "d-d-lords-of-waterdeep",
@@ -20566,11 +20580,11 @@
     "players": {
       "avgPlayers30d": 35,
       "peakPlayers30d": 68,
-      "currentPlayers": 45,
+      "currentPlayers": 26,
       "ccuYesterdayPeak": 40,
       "ownersEstimate": "100,000 .. 200,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "oxenfree",
@@ -20677,11 +20691,11 @@
     "players": {
       "avgPlayers30d": 5,
       "peakPlayers30d": 14,
-      "currentPlayers": 6,
+      "currentPlayers": 4,
       "ccuYesterdayPeak": 8,
       "ownersEstimate": "200,000 .. 500,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "mark-of-the-ninja",
@@ -20747,7 +20761,7 @@
       "ccuYesterdayPeak": 2,
       "ownersEstimate": "1,000,000 .. 2,000,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "threes",
@@ -20809,11 +20823,11 @@
     "players": {
       "avgPlayers30d": 2,
       "peakPlayers30d": 5,
-      "currentPlayers": 2,
-      "ccuYesterdayPeak": 2,
+      "currentPlayers": 1,
+      "ccuYesterdayPeak": 1,
       "ownersEstimate": "0 .. 20,000"
     },
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "candy-crush-saga",
@@ -20949,7 +20963,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "teamfight-tactics",
@@ -21082,7 +21096,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "mario-kart-8-deluxe",
@@ -21195,7 +21209,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "rhythm-heaven-megamix",
@@ -21262,7 +21276,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "toon-blast",
@@ -21330,7 +21344,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "2048",
@@ -21375,7 +21389,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "blockudoku",
@@ -21420,7 +21434,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "gran-turismo-7",
@@ -21465,7 +21479,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "hill-climb-racing-2",
@@ -21510,7 +21524,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "homescapes",
@@ -21555,7 +21569,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "merge-dragons",
@@ -21600,7 +21614,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "pet-rescue-saga",
@@ -21645,7 +21659,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "ticket-to-ride-classic-edition",
@@ -21688,7 +21702,7 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   },
   {
     "slug": "two-dots",
@@ -21733,6 +21747,6 @@
     "priceCN": null,
     "reviews": null,
     "players": null,
-    "updatedAt": "2026-12-29T01:31:45.849Z"
+    "updatedAt": "2026-12-29T14:29:51.898Z"
   }
 ]
